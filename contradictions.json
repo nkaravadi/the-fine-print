@@ -45,14 +45,14 @@
     "doc": "privacy",
     "section": "service-providers",
     "quote": "Cinder is a content moderation and community management platform that helps identify, review, and act on harmful or policy-violating content. It processes user-generated data, such as reports, messages, and media",
-    "plain": "Bumble says a third-party moderation vendor processes messages.",
+    "plain": "Bumble names an outside moderation platform, Cinder, processing messages as its service provider.",
     "source_url": "https://bumble.com/privacy-policy/en/print",
     "verification": {
      "verified": true,
      "match_type": "exact"
     }
    },
-   "why": "The policy says message content is never shared with third parties, but a third-party vendor is described as processing messages.",
+   "why": "The promise says message content will not be shared with 'any third party'; the same policy names an outside moderation platform, Cinder, processing messages as Bumble's service provider — a tension in the wording, with the service-provider distinction noted.",
    "severity": "high",
    "snap": {
     "genuine_conflict_probability": 0.9853897094726562,
