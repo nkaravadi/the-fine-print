@@ -1,0 +1,1374 @@
+{
+ "generated_from": [
+  "demo_cache.json",
+  "sites_cache.json",
+  "contradictions.json",
+  "corpus/fineprint/docs"
+ ],
+ "preset_answers": {
+  "per_question": [
+   {
+    "question": "Who can sell my location data?",
+    "proposed": 8,
+    "verified": 8,
+    "dropped_unverified": 0,
+    "by_match_type": {
+     "exact": 8
+    },
+    "displayed": 7,
+    "verified_but_withdrawn": 1,
+    "displayed_reverified_today": 7
+   },
+   {
+    "question": "Who can change the rules without telling me?",
+    "proposed": 7,
+    "verified": 7,
+    "dropped_unverified": 0,
+    "by_match_type": {
+     "exact": 7
+    },
+    "displayed": 7,
+    "verified_but_withdrawn": 0,
+    "displayed_reverified_today": 7
+   },
+   {
+    "question": "Who forces arbitration?",
+    "proposed": 6,
+    "verified": 5,
+    "dropped_unverified": 1,
+    "by_match_type": {
+     "exact": 5,
+     "none": 1
+    },
+    "displayed": 5,
+    "verified_but_withdrawn": 0,
+    "displayed_reverified_today": 5
+   },
+   {
+    "question": "Weirdest clause you found",
+    "proposed": 8,
+    "verified": 8,
+    "dropped_unverified": 0,
+    "by_match_type": {
+     "exact": 8
+    },
+    "displayed": 8,
+    "verified_but_withdrawn": 0,
+    "displayed_reverified_today": 8
+   },
+   {
+    "question": "Who keeps my data after I delete my account?",
+    "proposed": 8,
+    "verified": 8,
+    "dropped_unverified": 0,
+    "by_match_type": {
+     "exact": 8
+    },
+    "displayed": 8,
+    "verified_but_withdrawn": 0,
+    "displayed_reverified_today": 8
+   }
+  ],
+  "totals": {
+   "proposed": 37,
+   "verified": 36,
+   "dropped_unverified": 1,
+   "displayed": 35,
+   "verified_but_withdrawn": 1,
+   "displayed_reverified_today": 35
+  },
+  "note": "verified_but_withdrawn: a verified citation removed after precompute when its site was removed from the corpus at author request (unnamed). The dropped unverified quote's text is not stored anywhere and is never shown."
+ },
+ "contradictions": {
+  "proposed_pairs": 13,
+  "pairs_both_quotes_verified": 11,
+  "dropped_unverified_pairs": [
+   {
+    "site": "uber",
+    "topic": "sale of personal information"
+   },
+   {
+    "site": "pinterest",
+    "topic": "monetizing user content"
+   }
+  ],
+  "snap_rejected_pairs": [
+   {
+    "site": "max",
+    "topic": "one-time purchase refunds",
+    "genuine_conflict_probability": 0.4177907705307007,
+    "confidence_band": "rejected"
+   },
+   {
+    "site": "the-new-york-times",
+    "topic": "notice of policy changes",
+    "genuine_conflict_probability": 0.19069857895374298,
+    "confidence_band": "rejected"
+   },
+   {
+    "site": "starbucks",
+    "topic": "notice of changes",
+    "genuine_conflict_probability": 0.10349245369434357,
+    "confidence_band": "rejected"
+   },
+   {
+    "site": "apple",
+    "topic": "final transactions vs refunds",
+    "genuine_conflict_probability": 0.35416319966316223,
+    "confidence_band": "rejected"
+   }
+  ],
+  "published_pairs": 7,
+  "published_bands": [
+   {
+    "site": "bumble",
+    "topic": "message content sharing",
+    "genuine_conflict_probability": 0.9853897094726562,
+    "confidence_band": "strong",
+    "severity_confidence": 0.5074171703308821
+   },
+   {
+    "site": "hinge",
+    "topic": "identity verification",
+    "genuine_conflict_probability": 0.9085227847099304,
+    "confidence_band": "strong",
+    "severity_confidence": 0.529705710709095
+   },
+   {
+    "site": "atandt",
+    "topic": "revoking contact consent",
+    "genuine_conflict_probability": 0.8204614520072937,
+    "confidence_band": "likely",
+    "severity_confidence": 0.6195545382797718
+   },
+   {
+    "site": "google",
+    "topic": "sharing personal information",
+    "genuine_conflict_probability": 0.7904973030090332,
+    "confidence_band": "likely",
+    "severity_confidence": 0.6703682541847229
+   },
+   {
+    "site": "temu",
+    "topic": "teen accounts",
+    "genuine_conflict_probability": 0.76115483045578,
+    "confidence_band": "likely",
+    "severity_confidence": 0.5398935824632645
+   },
+   {
+    "site": "t-mobile",
+    "topic": "withdrawing consent",
+    "genuine_conflict_probability": 0.5920717716217041,
+    "confidence_band": "leaning",
+    "severity_confidence": 0.5401580072939396
+   },
+   {
+    "site": "best-buy",
+    "topic": "notice of terms changes",
+    "genuine_conflict_probability": 0.5129241943359375,
+    "confidence_band": "borderline",
+    "severity_confidence": 0.2884472906589508
+   }
+  ],
+  "snap_gate": "publish only if P(genuine conflict) >= 0.50"
+ },
+ "snap_calibration": {
+  "calibrated": false,
+  "disclosure": "Snap probabilities are model judgments, NOT calibrated frequencies: there is no human-labeled ground-truth set, so P=0.90 does not mean Snap is right 90% of the time at that value. Read bands ordinally (strong > likely > leaning > borderline). Proxy-label agreement (below) is cross-model agreement, not accuracy. The verified quote is the evidence; the meter is a triage signal.",
+  "proxy_calibration": {
+   "is_ground_truth": false,
+   "disclosure": "PROXY labels, not ground truth. No human-labeled set exists. Labels below are derived mechanically from existing verified artifacts (Savant severity on quote-verified findings; verified-quote evidence for site gates), so every rate is agreement with that proxy -- cross-model agreement, not accuracy against reality. Small n: Wilson 95% intervals are wide and shown. Contradiction pairs have no independent stored label, so no contradiction accuracy is claimed.",
+   "risk_vs_savant_severity": {
+    "n": 35,
+    "label_source": "Savant severity (high/med/low) assigned in the same pass as the quote-verified finding; Snap saw only quote + plain-English line, not the severity label",
+    "band_mapping": "Snap risk_score 0-4 rounded: low <1.5, med 1.5-2.5, high >=2.5",
+    "exact_agree": 18,
+    "exact_rate": 0.514,
+    "exact_wilson95": [
+     0.356,
+     0.67
+    ],
+    "within_one_agree": 33,
+    "within_one_rate": 0.943,
+    "within_one_wilson95": [
+     0.814,
+     0.984
+    ],
+    "exact_agree_thirds_mapping": 18,
+    "confusion_proxy_rows_snap_cols": {
+     "low": {
+      "low": 8,
+      "med": 2,
+      "high": 0
+     },
+     "med": {
+      "low": 1,
+      "med": 4,
+      "high": 2
+     },
+     "high": {
+      "low": 2,
+      "med": 10,
+      "high": 6
+     }
+    },
+    "mean_snap_risk_by_proxy": {
+     "low": 0.83,
+     "med": 2.15,
+     "high": 2.35
+    },
+    "spearman_proxy_vs_snap_risk": 0.635,
+    "by_risk_confidence_band": [
+     {
+      "band": "strong",
+      "range": ">=0.90",
+      "n": 2,
+      "agree": 1,
+      "rate": 0.5,
+      "wilson95": [
+       0.095,
+       0.905
+      ]
+     },
+     {
+      "band": "likely",
+      "range": "0.75-0.90",
+      "n": 8,
+      "agree": 8,
+      "rate": 1.0,
+      "wilson95": [
+       0.676,
+       1.0
+      ]
+     },
+     {
+      "band": "leaning",
+      "range": "0.55-0.75",
+      "n": 3,
+      "agree": 2,
+      "rate": 0.667,
+      "wilson95": [
+       0.208,
+       0.939
+      ]
+     },
+     {
+      "band": "borderline",
+      "range": "0.50-0.55",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     {
+      "band": "below_0.50",
+      "range": "<0.50",
+      "n": 22,
+      "agree": 7,
+      "rate": 0.318,
+      "wilson95": [
+       0.164,
+       0.527
+      ]
+     }
+    ],
+    "confidence_split": {
+     "risk_confidence_gte_0.55": {
+      "n": 13,
+      "agree": 11,
+      "wilson95": [
+       0.578,
+       0.957
+      ]
+     },
+     "risk_confidence_lt_0.55": {
+      "n": 22,
+      "agree": 7,
+      "wilson95": [
+       0.164,
+       0.527
+      ]
+     }
+    },
+    "items": [
+     {
+      "question": "Who can sell my location data?",
+      "site": "sonos",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.836,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.819,
+      "risk_confidence_band": "likely",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.996,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "starbucks",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 3.048,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.876,
+      "risk_confidence_band": "likely",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.996,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "ikea",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.966,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.916,
+      "risk_confidence_band": "strong",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.997,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "walgreens",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.997,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.897,
+      "risk_confidence_band": "likely",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.995,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "cvs",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.962,
+      "snap_risk_band": "high",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.906,
+      "risk_confidence_band": "strong",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.999,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "signal",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.135,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.887,
+      "risk_confidence_band": "likely",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.998,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can sell my location data?",
+      "site": "apple",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.2,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.834,
+      "risk_confidence_band": "likely",
+      "snap_category": "data_sale",
+      "proxy_category": "data_sale",
+      "category_agree": true,
+      "category_confidence": 0.997,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "best-buy",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.412,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.407,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.945,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "ikea",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.275,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.386,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.957,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "southwest",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.184,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.884,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "starbucks",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.66,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.336,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.746,
+      "category_confidence_band": "leaning"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "jetblue",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.414,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.272,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.903,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "apple",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.459,
+      "snap_risk_band": "med",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.269,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.964,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who can change the rules without telling me?",
+      "site": "wikipedia",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.272,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.773,
+      "risk_confidence_band": "likely",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.906,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who forces arbitration?",
+      "site": "atandt",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.864,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "arbitration",
+      "proxy_category": "arbitration",
+      "category_agree": true,
+      "category_confidence": 0.999,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who forces arbitration?",
+      "site": "t-mobile",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.946,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.03,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "arbitration",
+      "proxy_category": "arbitration",
+      "category_agree": true,
+      "category_confidence": 0.999,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who forces arbitration?",
+      "site": "mcdonalds",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.374,
+      "snap_risk_band": "low",
+      "agree_exact": false,
+      "agree_within_one": false,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "arbitration",
+      "proxy_category": "arbitration",
+      "category_agree": true,
+      "category_confidence": 0.999,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who forces arbitration?",
+      "site": "hinge",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.435,
+      "snap_risk_band": "low",
+      "agree_exact": false,
+      "agree_within_one": false,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "arbitration",
+      "proxy_category": "arbitration",
+      "category_agree": true,
+      "category_confidence": 0.999,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who forces arbitration?",
+      "site": "signal",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.896,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.253,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "arbitration",
+      "proxy_category": "arbitration",
+      "category_agree": true,
+      "category_confidence": 0.403,
+      "category_confidence_band": "below_0.50"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "x",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 3.476,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.563,
+      "risk_confidence_band": "leaning",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.969,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "atandt",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.374,
+      "snap_risk_band": "med",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.391,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.822,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "chipotle",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.762,
+      "snap_risk_band": "high",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.178,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.843,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "bumble",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.95,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.976,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "temu",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.838,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.874,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "irobot",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.252,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.79,
+      "risk_confidence_band": "likely",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.952,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "apple",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.274,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.926,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Weirdest clause you found",
+      "site": "grammarly",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.178,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.018,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.993,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "ancestry",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.098,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.631,
+      "risk_confidence_band": "leaning",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.676,
+      "category_confidence_band": "leaning"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "bumble",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.872,
+      "snap_risk_band": "high",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.565,
+      "risk_confidence_band": "leaning",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.831,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "paypal",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.252,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.324,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.93,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "adobe",
+      "proxy_label": "high",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.105,
+      "snap_risk_band": "med",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.467,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.957,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "hinge",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 1.55,
+      "snap_risk_band": "med",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.359,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.946,
+      "category_confidence_band": "strong"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "github",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.906,
+      "snap_risk_band": "low",
+      "agree_exact": false,
+      "agree_within_one": true,
+      "risk_confidence": 0.245,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.84,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "airbnb",
+      "proxy_label": "med",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 2.037,
+      "snap_risk_band": "med",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.125,
+      "risk_confidence_band": "below_0.50",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.795,
+      "category_confidence_band": "likely"
+     },
+     {
+      "question": "Who keeps my data after I delete my account?",
+      "site": "signal",
+      "proxy_label": "low",
+      "proxy_source": "Savant severity on quote-verified finding",
+      "snap_risk_score": 0.275,
+      "snap_risk_band": "low",
+      "agree_exact": true,
+      "agree_within_one": true,
+      "risk_confidence": 0.771,
+      "risk_confidence_band": "likely",
+      "snap_category": "other",
+      "proxy_category": "other",
+      "category_agree": true,
+      "category_confidence": 0.905,
+      "category_confidence_band": "strong"
+     }
+    ]
+   },
+   "category_vs_question_topic": {
+    "n": 35,
+    "label_source": "question topic (data_sale / arbitration / other); weak test -- topic is usually obvious from the clause Snap saw and 'other' is a catch-all, so treat as a ceiling check",
+    "agree": 35,
+    "wilson95": [
+     0.901,
+     1.0
+    ],
+    "by_category_confidence_band": [
+     {
+      "band": "strong",
+      "range": ">=0.90",
+      "n": 25,
+      "agree": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.867,
+       1.0
+      ]
+     },
+     {
+      "band": "likely",
+      "range": "0.75-0.90",
+      "n": 7,
+      "agree": 7,
+      "rate": 1.0,
+      "wilson95": [
+       0.646,
+       1.0
+      ]
+     },
+     {
+      "band": "leaning",
+      "range": "0.55-0.75",
+      "n": 2,
+      "agree": 2,
+      "rate": 1.0,
+      "wilson95": [
+       0.342,
+       1.0
+      ]
+     },
+     {
+      "band": "borderline",
+      "range": "0.50-0.55",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     {
+      "band": "below_0.50",
+      "range": "<0.50",
+      "n": 1,
+      "agree": 1,
+      "rate": 1.0,
+      "wilson95": [
+       0.207,
+       1.0
+      ]
+     }
+    ]
+   },
+   "site_gates_vs_verified_evidence": {
+    "n": 12,
+    "label_source": "verified-quote findings on the data-sale and arbitration questions: med/high severity => practice present, low (best-behavior) => absent",
+    "agree": 12,
+    "wilson95": [
+     0.757,
+     1.0
+    ],
+    "by_confidence_band": [
+     {
+      "band": "strong",
+      "range": ">=0.90",
+      "n": 12,
+      "agree": 12,
+      "rate": 1.0,
+      "wilson95": [
+       0.757,
+       1.0
+      ]
+     },
+     {
+      "band": "likely",
+      "range": "0.75-0.90",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     {
+      "band": "leaning",
+      "range": "0.55-0.75",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     {
+      "band": "borderline",
+      "range": "0.50-0.55",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     },
+     {
+      "band": "below_0.50",
+      "range": "<0.50",
+      "n": 0,
+      "agree": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    ],
+    "caveat": "selected extremes only (worst/best findings); all 12 land in the strong band, so this says nothing about borderline gates",
+    "items": [
+     {
+      "site": "sonos",
+      "gate": "data_sale",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who can sell my location data?'",
+      "snap_probability": 0.9997,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9997,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "starbucks",
+      "gate": "data_sale",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who can sell my location data?'",
+      "snap_probability": 0.9918,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9918,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "ikea",
+      "gate": "data_sale",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who can sell my location data?'",
+      "snap_probability": 0.9996,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9996,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "walgreens",
+      "gate": "data_sale",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who can sell my location data?'",
+      "snap_probability": 0.9973,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9973,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "cvs",
+      "gate": "data_sale",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'med' on 'Who can sell my location data?'",
+      "snap_probability": 0.9991,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9991,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "signal",
+      "gate": "data_sale",
+      "proxy_yes": false,
+      "proxy_source": "verified-quote finding severity 'low' on 'Who can sell my location data?'",
+      "snap_probability": 0.0004,
+      "snap_yes": false,
+      "agree": true,
+      "confidence": 0.9996,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "apple",
+      "gate": "data_sale",
+      "proxy_yes": false,
+      "proxy_source": "verified-quote finding severity 'low' on 'Who can sell my location data?'",
+      "snap_probability": 0.0016,
+      "snap_yes": false,
+      "agree": true,
+      "confidence": 0.9984,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "atandt",
+      "gate": "arbitration",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who forces arbitration?'",
+      "snap_probability": 0.9974,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9974,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "t-mobile",
+      "gate": "arbitration",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who forces arbitration?'",
+      "snap_probability": 0.9968,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9968,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "mcdonalds",
+      "gate": "arbitration",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who forces arbitration?'",
+      "snap_probability": 0.9952,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9952,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "hinge",
+      "gate": "arbitration",
+      "proxy_yes": true,
+      "proxy_source": "verified-quote finding severity 'high' on 'Who forces arbitration?'",
+      "snap_probability": 0.9968,
+      "snap_yes": true,
+      "agree": true,
+      "confidence": 0.9968,
+      "confidence_band": "strong"
+     },
+     {
+      "site": "signal",
+      "gate": "arbitration",
+      "proxy_yes": false,
+      "proxy_source": "verified-quote finding severity 'low' on 'Who forces arbitration?'",
+      "snap_probability": 0.0004,
+      "snap_yes": false,
+      "agree": true,
+      "confidence": 0.9996,
+      "confidence_band": "strong"
+     }
+    ]
+   },
+   "contradictions": {
+    "n_verified_pairs": 11,
+    "accuracy": null,
+    "why_no_accuracy": "The only stored label for a pair is Snap's own publish/reject gate outcome; scoring Snap against it would report a tautological 11/11. Both quotes verifying proves the evidence exists, not that the conflict is genuine. Band distribution is reported instead.",
+    "items": [
+     {
+      "site": "bumble",
+      "topic": "message content sharing",
+      "genuine_conflict_probability": 0.985,
+      "band": "strong",
+      "published": true
+     },
+     {
+      "site": "hinge",
+      "topic": "identity verification",
+      "genuine_conflict_probability": 0.909,
+      "band": "strong",
+      "published": true
+     },
+     {
+      "site": "atandt",
+      "topic": "revoking contact consent",
+      "genuine_conflict_probability": 0.82,
+      "band": "likely",
+      "published": true
+     },
+     {
+      "site": "google",
+      "topic": "sharing personal information",
+      "genuine_conflict_probability": 0.79,
+      "band": "likely",
+      "published": true
+     },
+     {
+      "site": "temu",
+      "topic": "teen accounts",
+      "genuine_conflict_probability": 0.761,
+      "band": "likely",
+      "published": true
+     },
+     {
+      "site": "t-mobile",
+      "topic": "withdrawing consent",
+      "genuine_conflict_probability": 0.592,
+      "band": "leaning",
+      "published": true
+     },
+     {
+      "site": "best-buy",
+      "topic": "notice of terms changes",
+      "genuine_conflict_probability": 0.513,
+      "band": "borderline",
+      "published": true
+     },
+     {
+      "site": "max",
+      "topic": "one-time purchase refunds",
+      "genuine_conflict_probability": 0.418,
+      "band": "rejected",
+      "published": false
+     },
+     {
+      "site": "the-new-york-times",
+      "topic": "notice of policy changes",
+      "genuine_conflict_probability": 0.191,
+      "band": "rejected",
+      "published": false
+     },
+     {
+      "site": "starbucks",
+      "topic": "notice of changes",
+      "genuine_conflict_probability": 0.103,
+      "band": "rejected",
+      "published": false
+     },
+     {
+      "site": "apple",
+      "topic": "final transactions vs refunds",
+      "genuine_conflict_probability": 0.354,
+      "band": "rejected",
+      "published": false
+     }
+    ]
+   }
+  },
+  "bands": {
+   "strong": ">=0.90",
+   "likely": "0.75-0.90",
+   "leaning": "0.55-0.75",
+   "borderline": "0.50-0.55",
+   "rejected": "<0.50 (contradiction gate)"
+  },
+  "site_gates": {
+   "noul_probabilities": 380,
+   "polarized_below_0.05_or_above_0.95": 329,
+   "mid_range_0.20_to_0.80": 22
+  },
+  "site_risk_confidence": {
+   "sites": 95,
+   "median": 0.479,
+   "zero_confidence_sites": [
+    "chase",
+    "instagram",
+    "sony",
+    "starbucks"
+   ],
+   "scored_on_truncated_text_sites": [
+    "airbnb",
+    "atandt",
+    "booking-com",
+    "coinbase",
+    "ebay",
+    "microsoft",
+    "paypal",
+    "venmo"
+   ]
+  }
+ },
+ "transcript": [
+  {
+   "question": "Who can sell my location data?",
+   "mode": "recorded-precomputed",
+   "mode_note": "Produced by a live Savant pass at generation time; replayed from demo_cache.json. Not a live run.",
+   "generated": "2026-12-13",
+   "prompt_tokens": 2284945,
+   "title": "Ad-tech and analytics partners can receive your location at several companies, while Signal and Apple say they never sell or share personal data.",
+   "verdict": "The corpus does not show a straight cash sale of precise location, but location does get swept into sale or sharing for targeted advertising: Sonos and Walgreens list GPS or precise location in those disclosures, Starbucks may share each of the categories of data it collects (which includes precise geolocation) with ad and analytics providers, and IKEA and CVS also share or use location for ads. The best behavior is Signal, which says it never sells, rents or monetizes personal data or content, and Apple, which says it neither sells nor shares personal data under the Nevada and California definitions. Many other documents say nothing specific about selling location, so this corpus does not answer the question for them.",
+   "quotes_proposed": 8,
+   "quotes_verified": 8,
+   "quotes_dropped_unverified": 0,
+   "findings_displayed": 7,
+   "cited_sites": [
+    "apple",
+    "cvs",
+    "ikea",
+    "signal",
+    "sonos",
+    "starbucks",
+    "walgreens"
+   ]
+  },
+  {
+   "question": "Who can change the rules without telling me?",
+   "mode": "recorded-precomputed",
+   "mode_note": "Produced by a live Savant pass at generation time; replayed from demo_cache.json. Not a live run.",
+   "generated": "2026-12-13",
+   "prompt_tokens": 2284947,
+   "title": "Most sites can rewrite their rules unilaterally, and several say outright they can do it without telling you at all.",
+   "verdict": "Across the corpus, nearly every company reserves the right to change its terms unilaterally, and the common pattern is that posting a new version counts as notice and continued use counts as consent. The worst offenders say so explicitly: Best Buy, IKEA, Southwest and Starbucks claim the right to change terms with no notice to you, and JetBlue disclaims notice and liability for privacy-notice changes. The best behavior comes from Wikimedia, which commits to a public comment period of at least 30 days before substantial privacy-policy changes.",
+   "quotes_proposed": 7,
+   "quotes_verified": 7,
+   "quotes_dropped_unverified": 0,
+   "findings_displayed": 7,
+   "cited_sites": [
+    "apple",
+    "best-buy",
+    "ikea",
+    "jetblue",
+    "southwest",
+    "starbucks",
+    "wikipedia"
+   ]
+  },
+  {
+   "question": "Who forces arbitration?",
+   "mode": "recorded-precomputed",
+   "mode_note": "Produced by a live Savant pass at generation time; replayed from demo_cache.json. Not a live run.",
+   "generated": "2026-12-13",
+   "prompt_tokens": 2284942,
+   "title": "Major consumer brands force individual arbitration, while Signal leaves disputes to court.",
+   "verdict": "The worst pattern in the corpus is broad, mandatory individual arbitration with class-action waivers, often paired with pre-arbitration or mass-filing machinery, as seen at AT&T, T-Mobile, DoorDash, McDonald's, and Hinge. The best behavior is Signal, which sends claims to ordinary California courts rather than forcing arbitration. Where opt-outs exist elsewhere in the corpus, they are generally narrow and time-limited.",
+   "quotes_proposed": 6,
+   "quotes_verified": 5,
+   "quotes_dropped_unverified": 1,
+   "findings_displayed": 5,
+   "cited_sites": [
+    "atandt",
+    "hinge",
+    "mcdonalds",
+    "signal",
+    "t-mobile"
+   ]
+  },
+  {
+   "question": "Weirdest clause you found",
+   "mode": "recorded-precomputed",
+   "mode_note": "Produced by a live Savant pass at generation time; replayed from demo_cache.json. Not a live run.",
+   "generated": "2026-12-13",
+   "prompt_tokens": 2284945,
+   "title": "The weirdest clauses mix punitive math with whimsy: X prices bulk post viewing at $15,000 per million posts, while iRobot promises a free replacement if your robot is soiled by pet waste.",
+   "verdict": "Across the 95 sites, the strangest clauses cluster around edge cases companies try to pre-empt: X turns bulk viewing into liquidated damages, AT&T declares your consent to autodialed contact irrevocable, Chipotle disclaims privacy for suspected testers, and Bumble bans a pitch-card feature for Washington State residents. The most restrained behavior in the corpus comes from Wikipedia (you can read and edit without registering an account) and Signal (which says it does not sell, rent or monetize personal data). The whimsy is real too: iRobot will replace a robot soiled by cat or dog waste, Apple still caps CD burning at seven times, and Superhuman's force majeure list includes a zombie apocalypse.",
+   "quotes_proposed": 8,
+   "quotes_verified": 8,
+   "quotes_dropped_unverified": 0,
+   "findings_displayed": 8,
+   "cited_sites": [
+    "apple",
+    "atandt",
+    "bumble",
+    "chipotle",
+    "grammarly",
+    "irobot",
+    "temu",
+    "x"
+   ]
+  },
+  {
+   "question": "Who keeps my data after I delete my account?",
+   "mode": "recorded-precomputed",
+   "mode_note": "Produced by a live Savant pass at generation time; replayed from demo_cache.json. Not a live run.",
+   "generated": "2026-12-13",
+   "prompt_tokens": 2284948,
+   "title": "After you delete an account, many companies keep data for years: Ancestry cannot remove research DNA, Bumble keeps core identifiers for six years, and PayPal, Adobe and Hinge keep records for a decade, while Signal keeps messages only on your device.",
+   "verdict": "Across the corpus, deletion usually starts a retention schedule rather than ending it: periods range from a 90-day backup window to ten years or more, and some data (shared content, forked code, research DNA) persists outside your control indefinitely. The worst behavior is Ancestry's inability to remove de-identified DNA from research, followed by Bumble's six-year retention of core identifiers; the best is Signal, which keeps message history on your own devices rather than its servers.",
+   "quotes_proposed": 8,
+   "quotes_verified": 8,
+   "quotes_dropped_unverified": 0,
+   "findings_displayed": 8,
+   "cited_sites": [
+    "adobe",
+    "airbnb",
+    "ancestry",
+    "bumble",
+    "github",
+    "hinge",
+    "paypal",
+    "signal"
+   ]
+  }
+ ],
+ "transcript_note": "Recorded demo transcript: 5 preset questions, answers precomputed by live Savant passes on 2026-12-13 and replayed from cache. The static demo runs no model live; live mode requires SUBQ_API_KEY (see README)."
+}

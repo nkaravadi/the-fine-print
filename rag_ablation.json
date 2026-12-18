@@ -1,0 +1,2355 @@
+{
+ "kind": "TF-IDF retrieval ablation vs whole-corpus exceptions pass",
+ "run_at_utc": "2026-12-13T17:35:40.311178+00:00",
+ "methodology": {
+  "retriever": "stdlib TF-IDF cosine over all chunks, stopwords removed",
+  "chunk_chars": 1500,
+  "overlap_chars": 200,
+  "total_chunks": 8042,
+  "k_per_question": 40,
+  "context_per_question_chars": "~60,000 (40 x 1,500) — generous vs typical RAG",
+  "queries": "hand-written, clause vocabulary, disclosed per question",
+  "model": "subq-savant-1.4",
+  "same_questions_limits_gate": true,
+  "reference": "whole-corpus cited+raw-verified set from exceptions.json — a capped cited set, not a census; extra verified retrieval findings are reported as extra, never counted as errors",
+  "caveats": "TF-IDF is not a tuned embedding+reranker stack; a better retriever would raise the ceiling. The structural point survives tuning: whatever k chunks come back, the model cannot certify anything about the sites that are not in them, and exception questions are exactly claims about everyone else."
+ },
+ "totals": {
+  "service_recall": "25/60",
+  "quote_recall": "18/60",
+  "reference_quotes_verbatim_in_chunks": "27/60",
+  "retrieval_verified": 50,
+  "retrieval_unsupported_dropped": 0,
+  "extra_verified": 25,
+  "prompt_tokens_total": 75571
+ },
+ "results": [
+  {
+   "id": "advance_notice",
+   "title": "Promises real advance notice before changing the rules",
+   "retrieval_query": "material changes terms advance notice at least days prior before effective notify",
+   "k": 40,
+   "retrieved_chars": 58342,
+   "retrieved_sites": [
+    "airbnb",
+    "ancestry",
+    "anthropic",
+    "atandt",
+    "chewy",
+    "dropbox",
+    "etsy",
+    "github",
+    "grammarly",
+    "hinge",
+    "instacart",
+    "linkedin",
+    "paypal",
+    "reddit",
+    "roblox",
+    "samsung",
+    "slack",
+    "snapchat",
+    "spotify",
+    "strava",
+    "the-washington-post",
+    "tiktok",
+    "tinder",
+    "venmo",
+    "wikipedia",
+    "x",
+    "zoom"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 12,
+    "reference_sites_in_chunks": 8,
+    "reference_quotes_verbatim_in_chunks": 8,
+    "reference_sites_never_retrieved": [
+     "ebay",
+     "hulu",
+     "netflix",
+     "steam"
+    ]
+   },
+   "model": {
+    "proposed": 12,
+    "verified": 12,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 30,
+    "claimed_exhaustive": false,
+    "synthesis": "I found twelve sites in these excerpts that promise a specific minimum notice period before material Terms or Privacy Policy changes take effect, ranging from 14 to 30 days (with PayPal and Venmo at 21 days). Because the excerpts are only a retrieval subset of the 95-site corpus, the list is not exhaustive."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "8/12",
+    "quote_recall": "7/12",
+    "extra_verified_sites_not_in_reference": [
+     "etsy",
+     "reddit",
+     "roblox",
+     "x"
+    ],
+    "reference_sites_missed": [
+     "ebay",
+     "hulu",
+     "netflix",
+     "steam"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 12452,
+    "completion_tokens": 10760,
+    "total_tokens": 23212,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9831
+    }
+   },
+   "findings": [
+    {
+     "site": "airbnb",
+     "doc": "privacy",
+     "quote": "In case of material changes, we will also provide you with notice of the modification by email at least thirty (30) days before the effective date.",
+     "plain": "Airbnb emails at least 30 days' notice before material Privacy Policy changes take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "dropbox",
+     "doc": "tos",
+     "quote": "These updated terms will be effective no less than 30 days from when we notify you.",
+     "plain": "Dropbox makes updated Terms effective no less than 30 days after it notifies users.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "github",
+     "doc": "tos",
+     "quote": "We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect",
+     "plain": "GitHub gives at least 30 days' notice of material Terms changes before they take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "quote": "If we make changes, we will notify you either by email or through the Services at least thirty (30) days before the changes take effect.",
+     "plain": "The service promises at least 30 days' notice by email or in-product before Terms changes take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "quote": "or by otherwise providing you with notice through our Services at least 30 days before the date they become effective",
+     "plain": "Reddit promises at least 30 days' notice of material Terms changes before they become effective.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "x",
+     "doc": "tos",
+     "quote": "we will notify you 30 days in advance of making effective changes to these Terms that impact the rights or obligations of any party to these Terms",
+     "plain": "X promises 30 days' advance notice for effective Terms changes that affect rights or obligations, except for new functions or legal reasons.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "quote": "Roblox shall post a notice specifying the proposed changes and effective date within the Platform (or on a screen linked thereto) at least thirty (30) days prior to the effective date",
+     "plain": "Roblox posts at least 30 days' notice before material or disadvantageous Terms changes take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "quote": "If you accepted this user agreement prior to us posting notice of the changes on our Policy Updates page, then such notice will be provided at least 21 days before the applicable effective date.",
+     "plain": "PayPal gives personal-account users at least 21 days' notice before changes that reduce rights or increase responsibilities take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "venmo",
+     "doc": "tos",
+     "quote": "If our changes reduce your rights or increase your responsibilities, we will provide notice to you of at least 21 days before they become effective.",
+     "plain": "Venmo gives at least 21 days' notice before changes that reduce rights or increase responsibilities take effect.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "samsung",
+     "doc": "tos",
+     "quote": "We will send a notification to the email address linked to your Samsung Account at least 14 days before the updated Terms become effective",
+     "plain": "Samsung emails at least 14 days' notice before updated Terms take effect, except for certain immediate changes.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "ancestry",
+     "doc": "tos",
+     "quote": "Material changes become effective thirty days after they are posted",
+     "plain": "Ancestry makes material Terms changes effective 30 days after posting them, except for new services or legal requirements.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "quote": "Etsy will notify you of material changes to this Arbitration Agreement at least 30 days before they become effective.",
+     "plain": "Etsy gives at least 30 days' notice of material Arbitration Agreement changes before they become effective.",
+     "raw_exact_substring": true
+    }
+   ],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\": \"I found twelve sites in these excerpts that promise a specific minimum notice period before material Terms or Privacy Policy changes take effect, ranging from 14 to 30 days (with PayPal and Venmo at 21 days). Because the excerpts are only a retrieval subset of the 95-site corpus, the list is not exhaustive.\", \"model_claimed_total_sites\": 30, \"exhaustive\": false, \"findings\": [{\"site\": \"airbnb\", \"doc\": \"privacy\", \"quote\": \"In case of material changes, we will also provide you with notice of the modification by email at least thirty (30) days before the effective date.\", \"plain\": \"Airbnb emails at least 30 days' notice before material Privacy Policy changes take effect.\"}, {\"site\": \"dropbox\", \"doc\": \"tos\", \"quote\": \"These updated terms will be effective no less than 30 days from when we notify you.\", \"plain\": \"Dropbox makes updated Terms effective no less than 30 days after it notifies users.\"}, {\"site\": \"github\", \"doc\": \"tos\", \"quote\": \"We will notify our Users of material changes to this Agreement, such as price increases, at least 30 days prior to the change taking effect\", \"plain\": \"GitHub gives at least 30 days' notice of material Terms changes before they take effect.\"}, {\"site\": \"grammarly\", \"doc\": \"tos\", \"quote\": \"If we make changes, we will notify you either by email or through the Services at least thirty (30) days before the changes take effect.\", \"plain\": \"The service promises at least 30 days' notice by email or in-product before Terms changes take effect.\"}, {\"site\": \"reddit\", \"doc\": \"tos\", \"quote\": \"or by otherwise providing you with notice through our Services at least 30 days before the date they become effective\", \"plain\": \"Reddit promises at least 30 days' notice of material Terms changes before they become effective.\"}, {\"site\": \"x\", \"doc\": \"tos\", \"quote\": \"we will notify you 30 days in advance of making effective changes to these Terms that impact the rights or obligations of any party to these Terms\", \"plain\": \"X promises 30 days' advance notice for effective Terms changes that affect rights or obligations, except for new functions or legal reasons.\"}, {\"site\": \"roblox\", \"doc\": \"tos\", \"quote\": \"Roblox shall post a notice specifying the proposed changes and effective date within the Platform (or on a screen linked thereto) at least thirty (30) days prior to the effective date\", \"plain\": \"Roblox posts at least 30 days' notice before material or disadvantageous Terms changes take effect.\"}, {\"site\": \"paypal\", \"doc\": \"tos\", \"quote\": \"If you accepted this user agreement prior to us posting notice of the changes on our Policy Updates page, then such notice will be provided at least 21 days before the applicable effective date.\", \"plain\": \"PayPal gives personal-account users at least 21 days' notice before changes that reduce rights or increase responsibilities take effect.\"}, {\"site\": \"venmo\", \"doc\": \"tos\", \"quote\": \"If our changes reduce your rights or increase your responsibilities, we will provide notice to you of at least 21 days before they become effective.\", \"plain\": \"Venmo gives at least 21 days' notice before changes that reduce rights or increase responsibilities take effect.\"}, {\"site\": \"samsung\", \"doc\": \"tos\", \"quote\": \"We will send a notification to the email address linked to your Samsung Account at least 14 days before the updated Terms become effective\", \"plain\": \"Samsung emails at least 14 days' notice before updated Terms take effect, except for certain immediate changes.\"}, {\"site\": \"ancestry\", \"doc\": \"tos\", \"quote\": \"Material changes become effective thirty days after they are posted\", \"plain\": \"Ancestry makes material Terms changes effective 30 days after posting them, except for new services or legal requirements.\"}, {\"site\": \"etsy\", \"doc\": \"tos\", \"quote\": \"Etsy will notify you of material changes to this Arbitration Agreement at least 30 days before they become effective.\", \"plain\": \"Etsy gives at least 30 days' notice of material Arbitration Agreement changes before they become effective.\"}]}",
+   "chunks": [
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "offset": 1300,
+     "score": 0.3862
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 130000,
+     "score": 0.3196
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "offset": 20800,
+     "score": 0.2913
+    },
+    {
+     "site": "dropbox",
+     "doc": "tos",
+     "offset": 24700,
+     "score": 0.2838
+    },
+    {
+     "site": "tiktok",
+     "doc": "tos",
+     "offset": 33800,
+     "score": 0.2837
+    },
+    {
+     "site": "linkedin",
+     "doc": "tos",
+     "offset": 3900,
+     "score": 0.281
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 123500,
+     "score": 0.2647
+    },
+    {
+     "site": "tinder",
+     "doc": "tos",
+     "offset": 5200,
+     "score": 0.2611
+    },
+    {
+     "site": "samsung",
+     "doc": "tos",
+     "offset": 1300,
+     "score": 0.2596
+    },
+    {
+     "site": "venmo",
+     "doc": "tos",
+     "offset": 1300,
+     "score": 0.2586
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 44200,
+     "score": 0.2577
+    },
+    {
+     "site": "ancestry",
+     "doc": "tos",
+     "offset": 44200,
+     "score": 0.2568
+    },
+    {
+     "site": "wikipedia",
+     "doc": "privacy",
+     "offset": 48100,
+     "score": 0.2501
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "offset": 42900,
+     "score": 0.2483
+    },
+    {
+     "site": "github",
+     "doc": "tos",
+     "offset": 41600,
+     "score": 0.2468
+    },
+    {
+     "site": "instacart",
+     "doc": "tos",
+     "offset": 83200,
+     "score": 0.2391
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 213200,
+     "score": 0.2337
+    },
+    {
+     "site": "hinge",
+     "doc": "tos",
+     "offset": 3900,
+     "score": 0.2333
+    },
+    {
+     "site": "the-washington-post",
+     "doc": "privacy",
+     "offset": 32500,
+     "score": 0.2303
+    },
+    {
+     "site": "linkedin",
+     "doc": "privacy",
+     "offset": 2600,
+     "score": 0.2247
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.2167
+    },
+    {
+     "site": "atandt",
+     "doc": "tos",
+     "offset": 66300,
+     "score": 0.2165
+    },
+    {
+     "site": "anthropic",
+     "doc": "tos",
+     "offset": 22100,
+     "score": 0.2114
+    },
+    {
+     "site": "snapchat",
+     "doc": "tos",
+     "offset": 37700,
+     "score": 0.2104
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "offset": 41600,
+     "score": 0.21
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.2086
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 123500,
+     "score": 0.2077
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 2600,
+     "score": 0.2074
+    },
+    {
+     "site": "strava",
+     "doc": "tos",
+     "offset": 45500,
+     "score": 0.2028
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 209300,
+     "score": 0.199
+    },
+    {
+     "site": "ancestry",
+     "doc": "privacy",
+     "offset": 40300,
+     "score": 0.1964
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 132600,
+     "score": 0.1962
+    },
+    {
+     "site": "airbnb",
+     "doc": "privacy",
+     "offset": 39000,
+     "score": 0.196
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "offset": 35100,
+     "score": 0.1952
+    },
+    {
+     "site": "slack",
+     "doc": "tos",
+     "offset": 9100,
+     "score": 0.1916
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "offset": 42900,
+     "score": 0.1913
+    },
+    {
+     "site": "snapchat",
+     "doc": "tos",
+     "offset": 93600,
+     "score": 0.191
+    },
+    {
+     "site": "chewy",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.1908
+    },
+    {
+     "site": "spotify",
+     "doc": "tos",
+     "offset": 52000,
+     "score": 0.1863
+    },
+    {
+     "site": "x",
+     "doc": "tos",
+     "offset": 57200,
+     "score": 0.1854
+    }
+   ]
+  },
+  {
+   "id": "deletion_timeline",
+   "title": "Commits to a deletion timeline",
+   "retrieval_query": "delete account data deleted within days deletion request erase permanently",
+   "k": 40,
+   "retrieved_chars": 60000,
+   "retrieved_sites": [
+    "ancestry",
+    "anthropic",
+    "bumble",
+    "credit-karma",
+    "delta",
+    "discord",
+    "duolingo",
+    "facebook",
+    "fitbit",
+    "google",
+    "hinge",
+    "intuit-turbotax",
+    "irobot",
+    "klarna",
+    "linkedin",
+    "microsoft",
+    "myfitnesspal",
+    "openai",
+    "paypal",
+    "peloton",
+    "spotify",
+    "steam",
+    "strava",
+    "t-mobile",
+    "the-new-york-times",
+    "tinder",
+    "uber",
+    "walgreens",
+    "whatsapp",
+    "youtube"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 12,
+    "reference_sites_in_chunks": 8,
+    "reference_quotes_verbatim_in_chunks": 3,
+    "reference_sites_never_retrieved": [
+     "bbc",
+     "dropbox",
+     "github",
+     "zoom"
+    ]
+   },
+   "model": {
+    "proposed": 6,
+    "verified": 6,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 12,
+    "claimed_exhaustive": false,
+    "synthesis": "Six sites in these excerpts state a concrete numeric deletion timeline, but only 40 excerpts from 95 sites were available, so the full-corpus count is an estimate and this list is not exhaustive."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "3/12",
+    "quote_recall": "3/12",
+    "extra_verified_sites_not_in_reference": [
+     "anthropic",
+     "microsoft",
+     "steam"
+    ],
+    "reference_sites_missed": [
+     "ancestry",
+     "bbc",
+     "bumble",
+     "dropbox",
+     "github",
+     "linkedin",
+     "openai",
+     "uber",
+     "zoom"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 12468,
+    "completion_tokens": 7007,
+    "total_tokens": 19475,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6556
+    }
+   },
+   "findings": [
+    {
+     "site": "strava",
+     "doc": "privacy",
+     "quote": "Following deletion of your account, it may take up to 45 days to delete your personal information and system logs from our systems.",
+     "plain": "Strava says account deletion can take up to 45 days to remove personal information and system logs from its systems.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "fitbit",
+     "doc": "privacy",
+     "quote": "while most of your information will be deleted within 30 days, it may take up to 90 days to delete all of your information",
+     "plain": "Fitbit says most account information is deleted within 30 days, but deleting all of it may take up to 90 days.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "facebook",
+     "doc": "tos",
+     "quote": "It may take up to 90 days to delete content after we begin the account deletion process or receive a content deletion request.",
+     "plain": "Facebook says content deletion after an account deletion process or content deletion request can take up to 90 days.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "microsoft",
+     "doc": "privacy",
+     "quote": "After requesting account closure, the account is marked for deletion, but we will wait 60 days before permanently deleting the account in case you change your mind or need to access information.",
+     "plain": "Microsoft marks a closed account for deletion but waits 60 days before permanently deleting it.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "quote": "After the grace period, Personal Data associated with your account will be deleted subject to section 4. above.",
+     "plain": "Steam deletes account data after a 30-day grace period, subject to its retention rules.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "anthropic",
+     "doc": "privacy",
+     "quote": "You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days.",
+     "plain": "Anthropic automatically deletes deleted conversations from its back-end within 30 days.",
+     "raw_exact_substring": true
+    }
+   ],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\":\"Six sites in these excerpts state a concrete numeric deletion timeline, but only 40 excerpts from 95 sites were available, so the full-corpus count is an estimate and this list is not exhaustive.\",\"model_claimed_total_sites\":12,\"exhaustive\":false,\"findings\":[{\"site\":\"strava\",\"doc\":\"privacy\",\"quote\":\"Following deletion of your account, it may take up to 45 days to delete your personal information and system logs from our systems.\",\"plain\":\"Strava says account deletion can take up to 45 days to remove personal information and system logs from its systems.\"},{\"site\":\"fitbit\",\"doc\":\"privacy\",\"quote\":\"while most of your information will be deleted within 30 days, it may take up to 90 days to delete all of your information\",\"plain\":\"Fitbit says most account information is deleted within 30 days, but deleting all of it may take up to 90 days.\"},{\"site\":\"facebook\",\"doc\":\"tos\",\"quote\":\"It may take up to 90 days to delete content after we begin the account deletion process or receive a content deletion request.\",\"plain\":\"Facebook says content deletion after an account deletion process or content deletion request can take up to 90 days.\"},{\"site\":\"microsoft\",\"doc\":\"privacy\",\"quote\":\"After requesting account closure, the account is marked for deletion, but we will wait 60 days before permanently deleting the account in case you change your mind or need to access information.\",\"plain\":\"Microsoft marks a closed account for deletion but waits 60 days before permanently deleting it.\"},{\"site\":\"steam\",\"doc\":\"privacy\",\"quote\":\"After the grace period, Personal Data associated with your account will be deleted subject to section 4. above.\",\"plain\":\"Steam deletes account data after a 30-day grace period, subject to its retention rules.\"},{\"site\":\"anthropic\",\"doc\":\"privacy\",\"quote\":\"You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days.\",\"plain\":\"Anthropic automatically deletes deleted conversations from its back-end within 30 days.\"}]}",
+   "chunks": [
+    {
+     "site": "facebook",
+     "doc": "tos",
+     "offset": 18200,
+     "score": 0.3828
+    },
+    {
+     "site": "ancestry",
+     "doc": "privacy",
+     "offset": 52000,
+     "score": 0.3563
+    },
+    {
+     "site": "microsoft",
+     "doc": "privacy",
+     "offset": 54600,
+     "score": 0.3398
+    },
+    {
+     "site": "facebook",
+     "doc": "tos",
+     "offset": 16900,
+     "score": 0.3345
+    },
+    {
+     "site": "youtube",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.2912
+    },
+    {
+     "site": "google",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.2912
+    },
+    {
+     "site": "fitbit",
+     "doc": "privacy",
+     "offset": 14300,
+     "score": 0.2458
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 46800,
+     "score": 0.2455
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 68900,
+     "score": 0.236
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "offset": 33800,
+     "score": 0.2315
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "offset": 20800,
+     "score": 0.2268
+    },
+    {
+     "site": "klarna",
+     "doc": "privacy",
+     "offset": 6500,
+     "score": 0.2242
+    },
+    {
+     "site": "strava",
+     "doc": "privacy",
+     "offset": 16900,
+     "score": 0.2198
+    },
+    {
+     "site": "irobot",
+     "doc": "privacy",
+     "offset": 16900,
+     "score": 0.216
+    },
+    {
+     "site": "hinge",
+     "doc": "privacy",
+     "offset": 20800,
+     "score": 0.2143
+    },
+    {
+     "site": "discord",
+     "doc": "privacy",
+     "offset": 29900,
+     "score": 0.2129
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "offset": 35100,
+     "score": 0.2119
+    },
+    {
+     "site": "bumble",
+     "doc": "tos",
+     "offset": 2600,
+     "score": 0.2026
+    },
+    {
+     "site": "anthropic",
+     "doc": "privacy",
+     "offset": 16900,
+     "score": 0.1924
+    },
+    {
+     "site": "peloton",
+     "doc": "privacy",
+     "offset": 55900,
+     "score": 0.1917
+    },
+    {
+     "site": "linkedin",
+     "doc": "privacy",
+     "offset": 35100,
+     "score": 0.1906
+    },
+    {
+     "site": "tinder",
+     "doc": "privacy",
+     "offset": 24700,
+     "score": 0.1878
+    },
+    {
+     "site": "uber",
+     "doc": "privacy",
+     "offset": 48100,
+     "score": 0.1869
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 35100,
+     "score": 0.1859
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "offset": 19500,
+     "score": 0.1824
+    },
+    {
+     "site": "facebook",
+     "doc": "tos",
+     "offset": 22100,
+     "score": 0.1823
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 46800,
+     "score": 0.1813
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "offset": 3900,
+     "score": 0.1796
+    },
+    {
+     "site": "intuit-turbotax",
+     "doc": "privacy",
+     "offset": 70200,
+     "score": 0.1781
+    },
+    {
+     "site": "credit-karma",
+     "doc": "privacy",
+     "offset": 70200,
+     "score": 0.1781
+    },
+    {
+     "site": "whatsapp",
+     "doc": "privacy",
+     "offset": 22100,
+     "score": 0.1777
+    },
+    {
+     "site": "paypal",
+     "doc": "privacy",
+     "offset": 40300,
+     "score": 0.1757
+    },
+    {
+     "site": "tinder",
+     "doc": "privacy",
+     "offset": 31200,
+     "score": 0.1731
+    },
+    {
+     "site": "delta",
+     "doc": "privacy",
+     "offset": 54600,
+     "score": 0.1722
+    },
+    {
+     "site": "duolingo",
+     "doc": "privacy",
+     "offset": 15600,
+     "score": 0.1702
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "offset": 10400,
+     "score": 0.1681
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 42900,
+     "score": 0.1666
+    },
+    {
+     "site": "the-new-york-times",
+     "doc": "privacy",
+     "offset": 65000,
+     "score": 0.1632
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "offset": 11700,
+     "score": 0.1631
+    },
+    {
+     "site": "openai",
+     "doc": "privacy",
+     "offset": 26000,
+     "score": 0.1621
+    }
+   ]
+  },
+  {
+   "id": "no_sale_pledge",
+   "title": "Pledges never / will not sell your data",
+   "retrieval_query": "never sell will not sell personal data information third parties pledge",
+   "k": 40,
+   "retrieved_chars": 60000,
+   "retrieved_sites": [
+    "ancestry",
+    "bose",
+    "bumble",
+    "chewy",
+    "credit-karma",
+    "expedia",
+    "home-depot",
+    "instacart",
+    "intuit-turbotax",
+    "jetblue",
+    "lyft",
+    "myfitnesspal",
+    "netflix",
+    "nike",
+    "slack",
+    "sonos",
+    "southwest",
+    "spotify",
+    "t-mobile",
+    "target",
+    "the-new-york-times",
+    "the-washington-post",
+    "venmo",
+    "verizon",
+    "walmart",
+    "zoom"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 5,
+    "reference_sites_in_chunks": 0,
+    "reference_quotes_verbatim_in_chunks": 0,
+    "reference_sites_never_retrieved": [
+     "bbc",
+     "facebook",
+     "instagram",
+     "nintendo",
+     "playstation"
+    ]
+   },
+   "model": {
+    "proposed": 0,
+    "verified": 0,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 0,
+    "claimed_exhaustive": false,
+    "synthesis": "None of the provided excerpts contains an unqualified forward-looking pledge never to sell personal data. The closest statements are present-tense no-sale claims or narrow/conditional carve-outs, which the question excludes."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "0/5",
+    "quote_recall": "0/5",
+    "extra_verified_sites_not_in_reference": [],
+    "reference_sites_missed": [
+     "bbc",
+     "facebook",
+     "instagram",
+     "nintendo",
+     "playstation"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 12114,
+    "completion_tokens": 3470,
+    "total_tokens": 15584,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3398
+    }
+   },
+   "findings": [],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\": \"None of the provided excerpts contains an unqualified forward-looking pledge never to sell personal data. The closest statements are present-tense no-sale claims or narrow/conditional carve-outs, which the question excludes.\", \"model_claimed_total_sites\": 0, \"exhaustive\": false, \"findings\": []}",
+   "chunks": [
+    {
+     "site": "nike",
+     "doc": "privacy",
+     "offset": 42900,
+     "score": 0.2737
+    },
+    {
+     "site": "slack",
+     "doc": "privacy",
+     "offset": 35100,
+     "score": 0.2572
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.2487
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 29900,
+     "score": 0.2151
+    },
+    {
+     "site": "netflix",
+     "doc": "privacy",
+     "offset": 65000,
+     "score": 0.2104
+    },
+    {
+     "site": "target",
+     "doc": "privacy",
+     "offset": 29900,
+     "score": 0.2092
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 28600,
+     "score": 0.1956
+    },
+    {
+     "site": "home-depot",
+     "doc": "privacy",
+     "offset": 54600,
+     "score": 0.1929
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 41600,
+     "score": 0.1897
+    },
+    {
+     "site": "intuit-turbotax",
+     "doc": "privacy",
+     "offset": 52000,
+     "score": 0.1882
+    },
+    {
+     "site": "credit-karma",
+     "doc": "privacy",
+     "offset": 52000,
+     "score": 0.1882
+    },
+    {
+     "site": "nike",
+     "doc": "privacy",
+     "offset": 50700,
+     "score": 0.187
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 31200,
+     "score": 0.1848
+    },
+    {
+     "site": "venmo",
+     "doc": "privacy",
+     "offset": 36400,
+     "score": 0.1828
+    },
+    {
+     "site": "netflix",
+     "doc": "privacy",
+     "offset": 63700,
+     "score": 0.1806
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 36400,
+     "score": 0.1795
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "offset": 32500,
+     "score": 0.1795
+    },
+    {
+     "site": "the-new-york-times",
+     "doc": "privacy",
+     "offset": 62400,
+     "score": 0.1785
+    },
+    {
+     "site": "home-depot",
+     "doc": "privacy",
+     "offset": 44200,
+     "score": 0.1778
+    },
+    {
+     "site": "ancestry",
+     "doc": "privacy",
+     "offset": 54600,
+     "score": 0.1716
+    },
+    {
+     "site": "bose",
+     "doc": "privacy",
+     "offset": 16900,
+     "score": 0.1707
+    },
+    {
+     "site": "jetblue",
+     "doc": "privacy",
+     "offset": 44200,
+     "score": 0.1702
+    },
+    {
+     "site": "venmo",
+     "doc": "privacy",
+     "offset": 37700,
+     "score": 0.1673
+    },
+    {
+     "site": "walmart",
+     "doc": "privacy",
+     "offset": 9100,
+     "score": 0.1672
+    },
+    {
+     "site": "jetblue",
+     "doc": "privacy",
+     "offset": 13000,
+     "score": 0.167
+    },
+    {
+     "site": "verizon",
+     "doc": "privacy",
+     "offset": 72800,
+     "score": 0.1631
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 37700,
+     "score": 0.1609
+    },
+    {
+     "site": "sonos",
+     "doc": "privacy",
+     "offset": 62400,
+     "score": 0.1591
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 39000,
+     "score": 0.1583
+    },
+    {
+     "site": "home-depot",
+     "doc": "privacy",
+     "offset": 28600,
+     "score": 0.158
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 36400,
+     "score": 0.1573
+    },
+    {
+     "site": "the-washington-post",
+     "doc": "privacy",
+     "offset": 13000,
+     "score": 0.1569
+    },
+    {
+     "site": "expedia",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.1566
+    },
+    {
+     "site": "chewy",
+     "doc": "privacy",
+     "offset": 33800,
+     "score": 0.1564
+    },
+    {
+     "site": "lyft",
+     "doc": "tos",
+     "offset": 113100,
+     "score": 0.1552
+    },
+    {
+     "site": "lyft",
+     "doc": "privacy",
+     "offset": 15600,
+     "score": 0.1549
+    },
+    {
+     "site": "southwest",
+     "doc": "privacy",
+     "offset": 0,
+     "score": 0.1545
+    },
+    {
+     "site": "zoom",
+     "doc": "privacy",
+     "offset": 44200,
+     "score": 0.1541
+    },
+    {
+     "site": "instacart",
+     "doc": "privacy",
+     "offset": 27300,
+     "score": 0.1519
+    },
+    {
+     "site": "bumble",
+     "doc": "privacy",
+     "offset": 88400,
+     "score": 0.1515
+    }
+   ]
+  },
+  {
+   "id": "arbitration_opt_out",
+   "title": "Lets you opt out of forced arbitration",
+   "retrieval_query": "opt out arbitration agreement reject binding arbitration days written notice",
+   "k": 40,
+   "retrieved_chars": 60000,
+   "retrieved_sites": [
+    "atandt",
+    "bank-of-america",
+    "best-buy",
+    "booking-com",
+    "bumble",
+    "chipotle",
+    "coinbase",
+    "cvs",
+    "doordash",
+    "dropbox",
+    "ebay",
+    "etsy",
+    "grammarly",
+    "hulu",
+    "instacart",
+    "lyft",
+    "myfitnesspal",
+    "netflix",
+    "paypal",
+    "roblox",
+    "spotify",
+    "target",
+    "temu",
+    "the-new-york-times",
+    "venmo",
+    "whatsapp",
+    "zoom"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 12,
+    "reference_sites_in_chunks": 10,
+    "reference_quotes_verbatim_in_chunks": 10,
+    "reference_sites_never_retrieved": [
+     "fitbit",
+     "snapchat"
+    ]
+   },
+   "model": {
+    "proposed": 12,
+    "verified": 12,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 35,
+    "claimed_exhaustive": false,
+    "synthesis": "The excerpts show a common 30-day arbitration opt-out, with some 31- or 60-day windows, usually requiring individualized written notice by email or mail. Because only a subset of excerpts was reviewed and findings are capped at 12, this list is not exhaustive."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "7/12",
+    "quote_recall": "4/12",
+    "extra_verified_sites_not_in_reference": [
+     "etsy",
+     "instacart",
+     "myfitnesspal",
+     "temu",
+     "venmo"
+    ],
+    "reference_sites_missed": [
+     "cvs",
+     "doordash",
+     "fitbit",
+     "grammarly",
+     "snapchat"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 13206,
+    "completion_tokens": 12045,
+    "total_tokens": 25251,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 10872
+    }
+   },
+   "findings": [
+    {
+     "site": "netflix",
+     "doc": "tos",
+     "quote": "You have the right to opt out of, and not to be bound by, this Arbitration Agreement (but you may not opt out of the separate class action waiver). To opt out, you must notify Netflix in writing no later than 30 days",
+     "plain": "Netflix lets users opt out of arbitration, but not the class-action waiver, within 30 days of first becoming subject by written notice.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "quote": "You may reject this Arbitration Agreement and opt out of arbitration by sending an email to opt-out@zoom.us within (i) thirty (30) calendar days of April 1, 2023 if you are an existing user",
+     "plain": "Zoom lets existing users reject arbitration by emailing opt-out@zoom.us within 30 days of April 1, 2023, while new users get 30 days from account creation.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "bumble",
+     "doc": "tos",
+     "quote": "you may opt out of this Arbitration Agreement by sending written notice of your decision to opt out to: bumbleoptout@bumble.com, within 31 days after first becoming subject to this Arbitration Agreement.",
+     "plain": "Bumble allows users to opt out by written notice to bumbleoptout@bumble.com within 31 days of first becoming subject.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "quote": "You can choose to opt-out of the Arbitration Agreement by following the Opt-Out Procedure and sending us a written notice postmarked no later than 30 days after the date you accept the user agreement for the first time.",
+     "plain": "PayPal users can opt out by mailing written notice postmarked within 30 days of first accepting the user agreement.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "venmo",
+     "doc": "tos",
+     "quote": "You can choose to opt-out of the Arbitration Agreement by following the Opt-Out Procedure and sending us a written notice postmarked no later than 30 days after the date you accept the user agreement for the first time.",
+     "plain": "Venmo users can opt out by mailing written notice postmarked within 30 days of first accepting the user agreement.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "quote": "If you are a new user of our Services, you can opt out of this Arbitration Agreement (i.e., Sections 11.A through 11.H) within 30 days after you first accept the Terms.",
+     "plain": "Etsy lets new users opt out of arbitration within 30 days after first accepting the Terms.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "instacart",
+     "doc": "tos",
+     "quote": "YOU MAY OPT OUT OF THE ARBITRATION AGREEMENT WITHIN 30 DAYS OF ACCEPTING THESE TERMS. SEE SECTION 7 FOR WHAT'S COVERED, EXCEPTIONS, FEES, RULES, AND HOW TO OPT OUT.",
+     "plain": "Instacart lets users opt out within 30 days of accepting the Terms, with details in Section 7.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "tos",
+     "quote": "YOU MAY OPT OUT OF THIS ARBITRATION AGREEMENT WITHIN THIRTY (30) DAYS FROM THE EARLIER OF: (1) THE DATE YOU FIRST ACCEPT THESE TERMS",
+     "plain": "MyFitnessPal allows opt-out within 30 days of the earlier of accepting these Terms or first agreeing to an earlier arbitration provision.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "quote": "You may opt-out of the Arbitration Agreement entirely and litigate any Dispute with us by sending written notice to Roblox within 30 days of signing up for the Services for the first time.",
+     "plain": "Roblox lets users opt out entirely and litigate by written notice within 30 days of first signing up.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "ebay",
+     "doc": "tos",
+     "quote": "YOU CAN CHOOSE TO OPT OUT OF THIS AGREEMENT TO ARBITRATE (\"OPT OUT\") BY MAILING US A WRITTEN OPT-OUT NOTICE (\"OPT-OUT NOTICE\"). THE OPT-OUT NOTICE MUST BE POSTMARKED NO LATER THAN 30 DAYS",
+     "plain": "eBay lets new users opt out by mailed written notice postmarked within 30 days of first accepting the user agreement.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "booking-com",
+     "doc": "tos",
+     "quote": "You have the right to opt out of the provisions of this Arbitration Agreement by sending a written notice through our Dispute Resolution page",
+     "plain": "Booking.com gives users a 30-day right to opt out by written notice through its Dispute Resolution page.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "temu",
+     "doc": "tos",
+     "quote": "You have the right to opt out of the provisions of this Arbitration Agreement by sending written notice of your decision to opt out",
+     "plain": "Temu gives users a 30-day right to opt out by written notice to the address in Section 18.5.",
+     "raw_exact_substring": true
+    }
+   ],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\": \"The excerpts show a common 30-day arbitration opt-out, with some 31- or 60-day windows, usually requiring individualized written notice by email or mail. Because only a subset of excerpts was reviewed and findings are capped at 12, this list is not exhaustive.\", \"model_claimed_total_sites\": 35, \"exhaustive\": false, \"findings\": [{\"site\": \"netflix\", \"doc\": \"tos\", \"quote\": \"You have the right to opt out of, and not to be bound by, this Arbitration Agreement (but you may not opt out of the separate class action waiver). To opt out, you must notify Netflix in writing no later than 30 days\", \"plain\": \"Netflix lets users opt out of arbitration, but not the class-action waiver, within 30 days of first becoming subject by written notice.\"}, {\"site\": \"zoom\", \"doc\": \"tos\", \"quote\": \"You may reject this Arbitration Agreement and opt out of arbitration by sending an email to opt-out@zoom.us within (i) thirty (30) calendar days of April 1, 2023 if you are an existing user\", \"plain\": \"Zoom lets existing users reject arbitration by emailing opt-out@zoom.us within 30 days of April 1, 2023, while new users get 30 days from account creation.\"}, {\"site\": \"bumble\", \"doc\": \"tos\", \"quote\": \"you may opt out of this Arbitration Agreement by sending written notice of your decision to opt out to: bumbleoptout@bumble.com, within 31 days after first becoming subject to this Arbitration Agreement.\", \"plain\": \"Bumble allows users to opt out by written notice to bumbleoptout@bumble.com within 31 days of first becoming subject.\"}, {\"site\": \"paypal\", \"doc\": \"tos\", \"quote\": \"You can choose to opt-out of the Arbitration Agreement by following the Opt-Out Procedure and sending us a written notice postmarked no later than 30 days after the date you accept the user agreement for the first time.\", \"plain\": \"PayPal users can opt out by mailing written notice postmarked within 30 days of first accepting the user agreement.\"}, {\"site\": \"venmo\", \"doc\": \"tos\", \"quote\": \"You can choose to opt-out of the Arbitration Agreement by following the Opt-Out Procedure and sending us a written notice postmarked no later than 30 days after the date you accept the user agreement for the first time.\", \"plain\": \"Venmo users can opt out by mailing written notice postmarked within 30 days of first accepting the user agreement.\"}, {\"site\": \"etsy\", \"doc\": \"tos\", \"quote\": \"If you are a new user of our Services, you can opt out of this Arbitration Agreement (i.e., Sections 11.A through 11.H) within 30 days after you first accept the Terms.\", \"plain\": \"Etsy lets new users opt out of arbitration within 30 days after first accepting the Terms.\"}, {\"site\": \"instacart\", \"doc\": \"tos\", \"quote\": \"YOU MAY OPT OUT OF THE ARBITRATION AGREEMENT WITHIN 30 DAYS OF ACCEPTING THESE TERMS. SEE SECTION 7 FOR WHAT'S COVERED, EXCEPTIONS, FEES, RULES, AND HOW TO OPT OUT.\", \"plain\": \"Instacart lets users opt out within 30 days of accepting the Terms, with details in Section 7.\"}, {\"site\": \"myfitnesspal\", \"doc\": \"tos\", \"quote\": \"YOU MAY OPT OUT OF THIS ARBITRATION AGREEMENT WITHIN THIRTY (30) DAYS FROM THE EARLIER OF: (1) THE DATE YOU FIRST ACCEPT THESE TERMS\", \"plain\": \"MyFitnessPal allows opt-out within 30 days of the earlier of accepting these Terms or first agreeing to an earlier arbitration provision.\"}, {\"site\": \"roblox\", \"doc\": \"tos\", \"quote\": \"You may opt-out of the Arbitration Agreement entirely and litigate any Dispute with us by sending written notice to Roblox within 30 days of signing up for the Services for the first time.\", \"plain\": \"Roblox lets users opt out entirely and litigate by written notice within 30 days of first signing up.\"}, {\"site\": \"ebay\", \"doc\": \"tos\", \"quote\": \"YOU CAN CHOOSE TO OPT OUT OF THIS AGREEMENT TO ARBITRATE (\\\"OPT OUT\\\") BY MAILING US A WRITTEN OPT-OUT NOTICE (\\\"OPT-OUT NOTICE\\\"). THE OPT-OUT NOTICE MUST BE POSTMARKED NO LATER THAN 30 DAYS\", \"plain\": \"eBay lets new users opt out by mailed written notice postmarked within 30 days of first accepting the user agreement.\"}, {\"site\": \"booking-com\", \"doc\": \"tos\", \"quote\": \"You have the right to opt out of the provisions of this Arbitration Agreement by sending a written notice through our Dispute Resolution page\", \"plain\": \"Booking.com gives users a 30-day right to opt out by written notice through its Dispute Resolution page.\"}, {\"site\": \"temu\", \"doc\": \"tos\", \"quote\": \"You have the right to opt out of the provisions of this Arbitration Agreement by sending written notice of your decision to opt out\", \"plain\": \"Temu gives users a 30-day right to opt out by written notice to the address in Section 18.5.\"}]}",
+   "chunks": [
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 61100,
+     "score": 0.5426
+    },
+    {
+     "site": "netflix",
+     "doc": "tos",
+     "offset": 53300,
+     "score": 0.5164
+    },
+    {
+     "site": "booking-com",
+     "doc": "tos",
+     "offset": 52000,
+     "score": 0.5139
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "offset": 70200,
+     "score": 0.5078
+    },
+    {
+     "site": "bumble",
+     "doc": "tos",
+     "offset": 75400,
+     "score": 0.4987
+    },
+    {
+     "site": "booking-com",
+     "doc": "tos",
+     "offset": 154700,
+     "score": 0.4959
+    },
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "offset": 150800,
+     "score": 0.4901
+    },
+    {
+     "site": "temu",
+     "doc": "tos",
+     "offset": 75400,
+     "score": 0.4832
+    },
+    {
+     "site": "venmo",
+     "doc": "tos",
+     "offset": 193700,
+     "score": 0.4814
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.4705
+    },
+    {
+     "site": "chipotle",
+     "doc": "tos",
+     "offset": 32500,
+     "score": 0.4516
+    },
+    {
+     "site": "booking-com",
+     "doc": "tos",
+     "offset": 156000,
+     "score": 0.4514
+    },
+    {
+     "site": "instacart",
+     "doc": "tos",
+     "offset": 81900,
+     "score": 0.4355
+    },
+    {
+     "site": "bank-of-america",
+     "doc": "tos",
+     "offset": 130000,
+     "score": 0.4353
+    },
+    {
+     "site": "bumble",
+     "doc": "tos",
+     "offset": 76700,
+     "score": 0.433
+    },
+    {
+     "site": "netflix",
+     "doc": "tos",
+     "offset": 52000,
+     "score": 0.4315
+    },
+    {
+     "site": "spotify",
+     "doc": "tos",
+     "offset": 52000,
+     "score": 0.4242
+    },
+    {
+     "site": "booking-com",
+     "doc": "tos",
+     "offset": 53300,
+     "score": 0.4205
+    },
+    {
+     "site": "ebay",
+     "doc": "tos",
+     "offset": 135200,
+     "score": 0.4149
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "tos",
+     "offset": 49400,
+     "score": 0.412
+    },
+    {
+     "site": "doordash",
+     "doc": "tos",
+     "offset": 106600,
+     "score": 0.4103
+    },
+    {
+     "site": "atandt",
+     "doc": "tos",
+     "offset": 13000,
+     "score": 0.4094
+    },
+    {
+     "site": "dropbox",
+     "doc": "tos",
+     "offset": 19500,
+     "score": 0.4041
+    },
+    {
+     "site": "ebay",
+     "doc": "tos",
+     "offset": 66300,
+     "score": 0.4008
+    },
+    {
+     "site": "bank-of-america",
+     "doc": "tos",
+     "offset": 124800,
+     "score": 0.4005
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 42900,
+     "score": 0.4004
+    },
+    {
+     "site": "target",
+     "doc": "tos",
+     "offset": 119600,
+     "score": 0.3973
+    },
+    {
+     "site": "best-buy",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.3954
+    },
+    {
+     "site": "hulu",
+     "doc": "tos",
+     "offset": 46800,
+     "score": 0.3937
+    },
+    {
+     "site": "spotify",
+     "doc": "tos",
+     "offset": 32500,
+     "score": 0.3914
+    },
+    {
+     "site": "cvs",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.3892
+    },
+    {
+     "site": "cvs",
+     "doc": "tos",
+     "offset": 40300,
+     "score": 0.3835
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 62400,
+     "score": 0.3776
+    },
+    {
+     "site": "bank-of-america",
+     "doc": "tos",
+     "offset": 131300,
+     "score": 0.3753
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 44200,
+     "score": 0.3734
+    },
+    {
+     "site": "whatsapp",
+     "doc": "tos",
+     "offset": 29900,
+     "score": 0.3729
+    },
+    {
+     "site": "coinbase",
+     "doc": "tos",
+     "offset": 252200,
+     "score": 0.3724
+    },
+    {
+     "site": "instacart",
+     "doc": "tos",
+     "offset": 1300,
+     "score": 0.3704
+    },
+    {
+     "site": "the-new-york-times",
+     "doc": "tos",
+     "offset": 41600,
+     "score": 0.3647
+    },
+    {
+     "site": "lyft",
+     "doc": "tos",
+     "offset": 83200,
+     "score": 0.3646
+    }
+   ]
+  },
+  {
+   "id": "data_export",
+   "title": "Lets you download / export your data",
+   "retrieval_query": "download copy your data export portable machine-readable structured format portability",
+   "k": 40,
+   "retrieved_chars": 60000,
+   "retrieved_sites": [
+    "adobe",
+    "american-airlines",
+    "discord",
+    "doordash",
+    "ebay",
+    "github",
+    "hinge",
+    "irobot",
+    "linkedin",
+    "mcdonalds",
+    "myfitnesspal",
+    "netflix",
+    "roblox",
+    "samsung",
+    "sonos",
+    "spotify",
+    "steam",
+    "t-mobile",
+    "the-washington-post",
+    "tinder",
+    "uber",
+    "walgreens",
+    "whatsapp",
+    "x",
+    "zoom"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 12,
+    "reference_sites_in_chunks": 8,
+    "reference_quotes_verbatim_in_chunks": 6,
+    "reference_sites_never_retrieved": [
+     "ancestry",
+     "microsoft",
+     "snapchat",
+     "wikipedia"
+    ]
+   },
+   "model": {
+    "proposed": 12,
+    "verified": 12,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 35,
+    "claimed_exhaustive": false,
+    "synthesis": "Several services offer explicit download/export tools or structured portability, while many others only recite GDPR/CCPA-style rights. The list is not exhaustive for the full corpus."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "7/12",
+    "quote_recall": "4/12",
+    "extra_verified_sites_not_in_reference": [
+     "adobe",
+     "doordash",
+     "ebay",
+     "samsung",
+     "t-mobile"
+    ],
+    "reference_sites_missed": [
+     "ancestry",
+     "microsoft",
+     "snapchat",
+     "whatsapp",
+     "wikipedia"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 12361,
+    "completion_tokens": 7021,
+    "total_tokens": 19382,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6105
+    }
+   },
+   "findings": [
+    {
+     "site": "uber",
+     "doc": "privacy",
+     "quote": "You can also use our Download Your Data feature to download a copy of the most requested data relating to use of Uber, including account, usage, communications, and device data.",
+     "plain": "Uber offers a Download Your Data tool for getting a copy of account, usage, communications, and device data.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "netflix",
+     "doc": "privacy",
+     "quote": "Portability and downloading a copy of your personal information: You can request portability of or download a copy of your personal information.",
+     "plain": "Netflix lets you request portability or download a copy of your personal information.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "x",
+     "doc": "privacy",
+     "quote": "You can download a copy of your information, such as your posts, by following the instructions here.",
+     "plain": "X provides instructions for downloading a copy of your information, such as your posts.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "quote": "Valve makes your Personal Data available in structured HTML format through the Privacy Dashboard as described above.",
+     "plain": "Steam provides your personal data in structured HTML through its Privacy Dashboard.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "quote": "We will provide access to your data in a portable and machine-readable format.",
+     "plain": "T-Mobile says access to your data will be provided in a portable, machine-readable format.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "linkedin",
+     "doc": "privacy",
+     "quote": "Right to Access and/or Take Your Data: You can ask us for a copy of your personal data and can ask for a copy of personal data you provided in machine readable form.",
+     "plain": "LinkedIn lets you request a copy of your personal data, including a machine-readable copy of data you provided.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "quote": "Request a copy of your personal data in electronic format and the right to transmit that personal data for use in another party’s service.",
+     "plain": "Spotify lets you request an electronic copy of your personal data and transmit it to another service.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "samsung",
+     "doc": "privacy",
+     "quote": "You have the right to data portability, which means you can ask us to provide your personal information to you or a third party in a machine-readable format.",
+     "plain": "Samsung describes a data-portability right to get your personal information in machine-readable form.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "adobe",
+     "doc": "privacy",
+     "quote": "to obtain the personal information you provide to us for a contract or with your consent in a structured, machine readable format, and to ask us to share (port) this information to another controller.",
+     "plain": "Adobe promises to provide certain personal information in structured, machine-readable form and to port it to another controller.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "doordash",
+     "doc": "privacy",
+     "quote": "Access/Portability: You may have the right to request access to your Personal Information (including which third parties have received Personal Information) and receive it in a portable and machine-readable format.",
+     "plain": "DoorDash says you can receive your personal information in a portable, machine-readable format.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "github",
+     "doc": "privacy",
+     "quote": "The right to receive your collected Personal Data in a structured, commonly used, and machine-readable format to facilitate its transfer to another company, where technically feasible",
+     "plain": "GitHub promises to provide collected personal data in a structured, machine-readable format when feasible for transfer.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "ebay",
+     "doc": "privacy",
+     "quote": "You have the right to receive the personal data concerning you, which you have provided to us, in a structured, commonly used and machine-readable format",
+     "plain": "eBay describes a GDPR-style right to receive the personal data you provided in a structured, machine-readable format.",
+     "raw_exact_substring": true
+    }
+   ],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\": \"Several services offer explicit download/export tools or structured portability, while many others only recite GDPR/CCPA-style rights. The list is not exhaustive for the full corpus.\", \"model_claimed_total_sites\": 35, \"exhaustive\": false, \"findings\": [{\"site\": \"uber\", \"doc\": \"privacy\", \"quote\": \"You can also use our Download Your Data feature to download a copy of the most requested data relating to use of Uber, including account, usage, communications, and device data.\", \"plain\": \"Uber offers a Download Your Data tool for getting a copy of account, usage, communications, and device data.\"}, {\"site\": \"netflix\", \"doc\": \"privacy\", \"quote\": \"Portability and downloading a copy of your personal information: You can request portability of or download a copy of your personal information.\", \"plain\": \"Netflix lets you request portability or download a copy of your personal information.\"}, {\"site\": \"x\", \"doc\": \"privacy\", \"quote\": \"You can download a copy of your information, such as your posts, by following the instructions here.\", \"plain\": \"X provides instructions for downloading a copy of your information, such as your posts.\"}, {\"site\": \"steam\", \"doc\": \"privacy\", \"quote\": \"Valve makes your Personal Data available in structured HTML format through the Privacy Dashboard as described above.\", \"plain\": \"Steam provides your personal data in structured HTML through its Privacy Dashboard.\"}, {\"site\": \"t-mobile\", \"doc\": \"privacy\", \"quote\": \"We will provide access to your data in a portable and machine-readable format.\", \"plain\": \"T-Mobile says access to your data will be provided in a portable, machine-readable format.\"}, {\"site\": \"linkedin\", \"doc\": \"privacy\", \"quote\": \"Right to Access and/or Take Your Data: You can ask us for a copy of your personal data and can ask for a copy of personal data you provided in machine readable form.\", \"plain\": \"LinkedIn lets you request a copy of your personal data, including a machine-readable copy of data you provided.\"}, {\"site\": \"spotify\", \"doc\": \"privacy\", \"quote\": \"Request a copy of your personal data in electronic format and the right to transmit that personal data for use in another party’s service.\", \"plain\": \"Spotify lets you request an electronic copy of your personal data and transmit it to another service.\"}, {\"site\": \"samsung\", \"doc\": \"privacy\", \"quote\": \"You have the right to data portability, which means you can ask us to provide your personal information to you or a third party in a machine-readable format.\", \"plain\": \"Samsung describes a data-portability right to get your personal information in machine-readable form.\"}, {\"site\": \"adobe\", \"doc\": \"privacy\", \"quote\": \"to obtain the personal information you provide to us for a contract or with your consent in a structured, machine readable format, and to ask us to share (port) this information to another controller.\", \"plain\": \"Adobe promises to provide certain personal information in structured, machine-readable form and to port it to another controller.\"}, {\"site\": \"doordash\", \"doc\": \"privacy\", \"quote\": \"Access/Portability: You may have the right to request access to your Personal Information (including which third parties have received Personal Information) and receive it in a portable and machine-readable format.\", \"plain\": \"DoorDash says you can receive your personal information in a portable, machine-readable format.\"}, {\"site\": \"github\", \"doc\": \"privacy\", \"quote\": \"The right to receive your collected Personal Data in a structured, commonly used, and machine-readable format to facilitate its transfer to another company, where technically feasible\", \"plain\": \"GitHub promises to provide collected personal data in a structured, machine-readable format when feasible for transfer.\"}, {\"site\": \"ebay\", \"doc\": \"privacy\", \"quote\": \"You have the right to receive the personal data concerning you, which you have provided to us, in a structured, commonly used and machine-readable format\", \"plain\": \"eBay describes a GDPR-style right to receive the personal data you provided in a structured, machine-readable format.\"}]}",
+   "chunks": [
+    {
+     "site": "samsung",
+     "doc": "privacy",
+     "offset": 15600,
+     "score": 0.3235
+    },
+    {
+     "site": "steam",
+     "doc": "privacy",
+     "offset": 22100,
+     "score": 0.2591
+    },
+    {
+     "site": "irobot",
+     "doc": "privacy",
+     "offset": 32500,
+     "score": 0.2331
+    },
+    {
+     "site": "irobot",
+     "doc": "privacy",
+     "offset": 16900,
+     "score": 0.211
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 48100,
+     "score": 0.2109
+    },
+    {
+     "site": "ebay",
+     "doc": "privacy",
+     "offset": 109200,
+     "score": 0.2092
+    },
+    {
+     "site": "american-airlines",
+     "doc": "privacy",
+     "offset": 78000,
+     "score": 0.2083
+    },
+    {
+     "site": "ebay",
+     "doc": "privacy",
+     "offset": 42900,
+     "score": 0.2018
+    },
+    {
+     "site": "mcdonalds",
+     "doc": "privacy",
+     "offset": 22100,
+     "score": 0.1932
+    },
+    {
+     "site": "t-mobile",
+     "doc": "privacy",
+     "offset": 35100,
+     "score": 0.1915
+    },
+    {
+     "site": "adobe",
+     "doc": "privacy",
+     "offset": 32500,
+     "score": 0.1906
+    },
+    {
+     "site": "american-airlines",
+     "doc": "privacy",
+     "offset": 68900,
+     "score": 0.1904
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 54600,
+     "score": 0.1887
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "offset": 46800,
+     "score": 0.1879
+    },
+    {
+     "site": "doordash",
+     "doc": "privacy",
+     "offset": 20800,
+     "score": 0.186
+    },
+    {
+     "site": "github",
+     "doc": "privacy",
+     "offset": 15600,
+     "score": 0.1817
+    },
+    {
+     "site": "discord",
+     "doc": "tos",
+     "offset": 54600,
+     "score": 0.1701
+    },
+    {
+     "site": "roblox",
+     "doc": "privacy",
+     "offset": 74100,
+     "score": 0.1604
+    },
+    {
+     "site": "american-airlines",
+     "doc": "privacy",
+     "offset": 67600,
+     "score": 0.1596
+    },
+    {
+     "site": "irobot",
+     "doc": "privacy",
+     "offset": 18200,
+     "score": 0.1549
+    },
+    {
+     "site": "github",
+     "doc": "tos",
+     "offset": 9100,
+     "score": 0.1539
+    },
+    {
+     "site": "whatsapp",
+     "doc": "tos",
+     "offset": 22100,
+     "score": 0.1502
+    },
+    {
+     "site": "the-washington-post",
+     "doc": "tos",
+     "offset": 6500,
+     "score": 0.1501
+    },
+    {
+     "site": "uber",
+     "doc": "privacy",
+     "offset": 53300,
+     "score": 0.148
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 46800,
+     "score": 0.1424
+    },
+    {
+     "site": "linkedin",
+     "doc": "privacy",
+     "offset": 36400,
+     "score": 0.1394
+    },
+    {
+     "site": "spotify",
+     "doc": "privacy",
+     "offset": 5200,
+     "score": 0.1357
+    },
+    {
+     "site": "sonos",
+     "doc": "privacy",
+     "offset": 87100,
+     "score": 0.1351
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 40300,
+     "score": 0.1319
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 67600,
+     "score": 0.1315
+    },
+    {
+     "site": "tinder",
+     "doc": "privacy",
+     "offset": 23400,
+     "score": 0.1312
+    },
+    {
+     "site": "x",
+     "doc": "privacy",
+     "offset": 23400,
+     "score": 0.1308
+    },
+    {
+     "site": "netflix",
+     "doc": "privacy",
+     "offset": 24700,
+     "score": 0.1287
+    },
+    {
+     "site": "myfitnesspal",
+     "doc": "privacy",
+     "offset": 29900,
+     "score": 0.125
+    },
+    {
+     "site": "ebay",
+     "doc": "privacy",
+     "offset": 110500,
+     "score": 0.1241
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 58500,
+     "score": 0.1237
+    },
+    {
+     "site": "mcdonalds",
+     "doc": "tos",
+     "offset": 23400,
+     "score": 0.1232
+    },
+    {
+     "site": "hinge",
+     "doc": "privacy",
+     "offset": 19500,
+     "score": 0.1221
+    },
+    {
+     "site": "walgreens",
+     "doc": "privacy",
+     "offset": 45500,
+     "score": 0.1157
+    },
+    {
+     "site": "the-washington-post",
+     "doc": "tos",
+     "offset": 2600,
+     "score": 0.1153
+    }
+   ]
+  },
+  {
+   "id": "most_extreme",
+   "title": "The most extreme clauses in the whole corpus",
+   "retrieval_query": "perpetual irrevocable sole discretion without notice terminate waive forfeit",
+   "k": 40,
+   "retrieved_chars": 60000,
+   "retrieved_sites": [
+    "airbnb",
+    "bank-of-america",
+    "bose",
+    "bumble",
+    "coinbase",
+    "credit-karma",
+    "discord",
+    "ebay",
+    "etsy",
+    "fitbit",
+    "grammarly",
+    "hinge",
+    "hulu",
+    "jetblue",
+    "mcdonalds",
+    "nintendo",
+    "paypal",
+    "peloton",
+    "reddit",
+    "roblox",
+    "snapchat",
+    "strava",
+    "target",
+    "temu",
+    "the-new-york-times",
+    "the-washington-post",
+    "tiktok",
+    "tinder",
+    "zoom"
+   ],
+   "retrieval_ceiling": {
+    "reference_sites": 7,
+    "reference_sites_in_chunks": 5,
+    "reference_quotes_verbatim_in_chunks": 0,
+    "reference_sites_never_retrieved": [
+     "atandt",
+     "x"
+    ]
+   },
+   "model": {
+    "proposed": 8,
+    "verified": 8,
+    "unsupported_dropped": 0,
+    "claimed_total_sites": 24,
+    "claimed_exhaustive": false,
+    "synthesis": "The most objectionable clauses are perpetual, irrevocable content licenses and unilateral forfeiture or termination provisions. The sample already shows eight distinct sites, and I estimate about two dozen of the 95 sites have a comparable clause, so this list is not exhaustive."
+   },
+   "vs_whole_corpus": {
+    "service_recall": "0/7",
+    "quote_recall": "0/7",
+    "extra_verified_sites_not_in_reference": [
+     "bose",
+     "fitbit",
+     "mcdonalds",
+     "nintendo",
+     "paypal",
+     "peloton",
+     "reddit",
+     "target"
+    ],
+    "reference_sites_missed": [
+     "atandt",
+     "coinbase",
+     "roblox",
+     "snapchat",
+     "temu",
+     "the-washington-post",
+     "x"
+    ]
+   },
+   "usage": {
+    "prompt_tokens": 12970,
+    "completion_tokens": 11704,
+    "total_tokens": 24674,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11008
+    }
+   },
+   "findings": [
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "quote": "You must forfeit the full purchase price of the item plus the original shipping cost.",
+     "plain": "If a seller loses a PayPal Purchase Protection claim, PayPal can make them forfeit the full item price and shipping, sometimes without getting the item back.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "mcdonalds",
+     "doc": "tos",
+     "quote": "you immediately forfeit any points and rewards you have accumulated (including properly obtained points) and you forfeit your right to earn points and rewards in the future.",
+     "plain": "McDonald's can wipe all accumulated rewards and bar future earning if it alone decides you broke the rules, with its determination final.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "quote": "you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content",
+     "plain": "Reddit takes a perpetual, irrevocable, sublicensable license to every post, explicitly allows AI training, and users waive moral rights without payment.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "peloton",
+     "doc": "tos",
+     "quote": "You grant Peloton a worldwide, perpetual, irrevocable, non-exclusive, sublicensable (through multiple tiers), transferable royalty-free license and right to use, copy, transmit, distribute, publicly perform and display",
+     "plain": "Peloton takes a perpetual, irrevocable license to user content for any commercial purpose without compensation, and users waive moral rights.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "bose",
+     "doc": "tos",
+     "quote": "sell, lease, transmit, communicate to the public, disassemble, and publish such User Content, in whole or in part, in any format or medium now known or hereafter devised, without compensation to you",
+     "plain": "Bose's perpetual, irrevocable license lets it sell, lease, disassemble, and publish user content in any medium without paying the user.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "nintendo",
+     "doc": "tos",
+     "quote": "Nintendo shall be entitled to the unrestricted use and dissemination of these materials for any purpose, commercial or otherwise, without acknowledgment or compensation to you.",
+     "plain": "Nintendo gets unrestricted commercial use and dissemination of submissions without credit or payment, after the user assigns them.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "target",
+     "doc": "tos",
+     "quote": "perpetual, irrevocable, royalty-free, transferable right and license to use, display, perform, transmit, copy, modify, delete, adapt, publish, translate, create derivative works from, sell and distribute such User Content",
+     "plain": "Target takes a perpetual, irrevocable license to user content, including selling and distributing it and using it in in-store marketing, without compensation.",
+     "raw_exact_substring": true
+    },
+    {
+     "site": "fitbit",
+     "doc": "tos",
+     "quote": "terminate these Terms, at our sole discretion, at any time and without notice or liability to you.",
+     "plain": "Fitbit can terminate at its sole discretion without notice or liability, then delete the user's content.",
+     "raw_exact_substring": true
+    }
+   ],
+   "dropped": [],
+   "raw_savant_answer": "{\"synthesis\":\"The most objectionable clauses are perpetual, irrevocable content licenses and unilateral forfeiture or termination provisions. The sample already shows eight distinct sites, and I estimate about two dozen of the 95 sites have a comparable clause, so this list is not exhaustive.\",\"model_claimed_total_sites\":24,\"exhaustive\":false,\"findings\":[{\"site\":\"paypal\",\"doc\":\"tos\",\"quote\":\"You must forfeit the full purchase price of the item plus the original shipping cost.\",\"plain\":\"If a seller loses a PayPal Purchase Protection claim, PayPal can make them forfeit the full item price and shipping, sometimes without getting the item back.\"},{\"site\":\"mcdonalds\",\"doc\":\"tos\",\"quote\":\"you immediately forfeit any points and rewards you have accumulated (including properly obtained points) and you forfeit your right to earn points and rewards in the future.\",\"plain\":\"McDonald's can wipe all accumulated rewards and bar future earning if it alone decides you broke the rules, with its determination final.\"},{\"site\":\"reddit\",\"doc\":\"tos\",\"quote\":\"you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content\",\"plain\":\"Reddit takes a perpetual, irrevocable, sublicensable license to every post, explicitly allows AI training, and users waive moral rights without payment.\"},{\"site\":\"peloton\",\"doc\":\"tos\",\"quote\":\"You grant Peloton a worldwide, perpetual, irrevocable, non-exclusive, sublicensable (through multiple tiers), transferable royalty-free license and right to use, copy, transmit, distribute, publicly perform and display\",\"plain\":\"Peloton takes a perpetual, irrevocable license to user content for any commercial purpose without compensation, and users waive moral rights.\"},{\"site\":\"bose\",\"doc\":\"tos\",\"quote\":\"sell, lease, transmit, communicate to the public, disassemble, and publish such User Content, in whole or in part, in any format or medium now known or hereafter devised, without compensation to you\",\"plain\":\"Bose's perpetual, irrevocable license lets it sell, lease, disassemble, and publish user content in any medium without paying the user.\"},{\"site\":\"nintendo\",\"doc\":\"tos\",\"quote\":\"Nintendo shall be entitled to the unrestricted use and dissemination of these materials for any purpose, commercial or otherwise, without acknowledgment or compensation to you.\",\"plain\":\"Nintendo gets unrestricted commercial use and dissemination of submissions without credit or payment, after the user assigns them.\"},{\"site\":\"target\",\"doc\":\"tos\",\"quote\":\"perpetual, irrevocable, royalty-free, transferable right and license to use, display, perform, transmit, copy, modify, delete, adapt, publish, translate, create derivative works from, sell and distribute such User Content\",\"plain\":\"Target takes a perpetual, irrevocable license to user content, including selling and distributing it and using it in in-store marketing, without compensation.\"},{\"site\":\"fitbit\",\"doc\":\"tos\",\"quote\":\"terminate these Terms, at our sole discretion, at any time and without notice or liability to you.\",\"plain\":\"Fitbit can terminate at its sole discretion without notice or liability, then delete the user's content.\"}]}",
+   "chunks": [
+    {
+     "site": "bumble",
+     "doc": "tos",
+     "offset": 3900,
+     "score": 0.1706
+    },
+    {
+     "site": "bose",
+     "doc": "tos",
+     "offset": 5200,
+     "score": 0.1648
+    },
+    {
+     "site": "bose",
+     "doc": "tos",
+     "offset": 15600,
+     "score": 0.1647
+    },
+    {
+     "site": "hulu",
+     "doc": "tos",
+     "offset": 33800,
+     "score": 0.1445
+    },
+    {
+     "site": "peloton",
+     "doc": "tos",
+     "offset": 14300,
+     "score": 0.1398
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "offset": 31200,
+     "score": 0.137
+    },
+    {
+     "site": "snapchat",
+     "doc": "tos",
+     "offset": 39000,
+     "score": 0.131
+    },
+    {
+     "site": "ebay",
+     "doc": "tos",
+     "offset": 139100,
+     "score": 0.1294
+    },
+    {
+     "site": "discord",
+     "doc": "tos",
+     "offset": 20800,
+     "score": 0.1288
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "offset": 20800,
+     "score": 0.1251
+    },
+    {
+     "site": "discord",
+     "doc": "tos",
+     "offset": 13000,
+     "score": 0.125
+    },
+    {
+     "site": "jetblue",
+     "doc": "privacy",
+     "offset": 37700,
+     "score": 0.1242
+    },
+    {
+     "site": "paypal",
+     "doc": "tos",
+     "offset": 84500,
+     "score": 0.1238
+    },
+    {
+     "site": "the-washington-post",
+     "doc": "tos",
+     "offset": 16900,
+     "score": 0.1205
+    },
+    {
+     "site": "credit-karma",
+     "doc": "tos",
+     "offset": 19500,
+     "score": 0.1198
+    },
+    {
+     "site": "temu",
+     "doc": "tos",
+     "offset": 22100,
+     "score": 0.1187
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 35100,
+     "score": 0.1162
+    },
+    {
+     "site": "hinge",
+     "doc": "tos",
+     "offset": 45500,
+     "score": 0.1157
+    },
+    {
+     "site": "mcdonalds",
+     "doc": "tos",
+     "offset": 65000,
+     "score": 0.115
+    },
+    {
+     "site": "airbnb",
+     "doc": "tos",
+     "offset": 123500,
+     "score": 0.1137
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 26000,
+     "score": 0.1129
+    },
+    {
+     "site": "coinbase",
+     "doc": "tos",
+     "offset": 313300,
+     "score": 0.1098
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "offset": 6500,
+     "score": 0.1091
+    },
+    {
+     "site": "tinder",
+     "doc": "tos",
+     "offset": 42900,
+     "score": 0.1085
+    },
+    {
+     "site": "target",
+     "doc": "tos",
+     "offset": 16900,
+     "score": 0.1082
+    },
+    {
+     "site": "reddit",
+     "doc": "tos",
+     "offset": 31200,
+     "score": 0.1075
+    },
+    {
+     "site": "zoom",
+     "doc": "tos",
+     "offset": 22100,
+     "score": 0.1072
+    },
+    {
+     "site": "credit-karma",
+     "doc": "tos",
+     "offset": 15600,
+     "score": 0.1058
+    },
+    {
+     "site": "snapchat",
+     "doc": "tos",
+     "offset": 93600,
+     "score": 0.1049
+    },
+    {
+     "site": "the-new-york-times",
+     "doc": "tos",
+     "offset": 27300,
+     "score": 0.1046
+    },
+    {
+     "site": "bank-of-america",
+     "doc": "tos",
+     "offset": 33800,
+     "score": 0.1034
+    },
+    {
+     "site": "grammarly",
+     "doc": "tos",
+     "offset": 27300,
+     "score": 0.1028
+    },
+    {
+     "site": "tiktok",
+     "doc": "tos",
+     "offset": 31200,
+     "score": 0.1027
+    },
+    {
+     "site": "strava",
+     "doc": "tos",
+     "offset": 11700,
+     "score": 0.1023
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 70200,
+     "score": 0.1017
+    },
+    {
+     "site": "roblox",
+     "doc": "tos",
+     "offset": 45500,
+     "score": 0.0994
+    },
+    {
+     "site": "nintendo",
+     "doc": "tos",
+     "offset": 10400,
+     "score": 0.0964
+    },
+    {
+     "site": "etsy",
+     "doc": "tos",
+     "offset": 19500,
+     "score": 0.0952
+    },
+    {
+     "site": "fitbit",
+     "doc": "tos",
+     "offset": 19500,
+     "score": 0.0944
+    },
+    {
+     "site": "hulu",
+     "doc": "tos",
+     "offset": 35100,
+     "score": 0.0941
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "generated": "2026-12-13",
+ "title": "Big-print promises and fine-print carve-outs collide across these policies.",
+ "verdict": "Several companies first tell users that identity checks, data sales, or consent revocation are impossible or not done, then describe the opposite in another policy section. The clearest conflicts involve Hinge's denial of identity verification, Bumble's promise not to share message contents, and AT&T's claim that contact consent cannot be revoked. Others are narrower but still confusing promises about refunds, notice, and monetization of user content.",
+ "method": "One whole-corpus Savant pass over 174 documents / 95 sites; both quotes substring-verified against source; unverified pairs dropped; Snap triage per pair.",
+ "usage": {
+  "prompt_tokens": 2199211,
+  "completion_tokens": 44780,
+  "total_tokens": 2243991,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 42530
+  }
+ },
+ "proposed": 13,
+ "verified": 11,
+ "dropped_unverified": [
+  {
+   "site": "uber",
+   "topic": "sale of personal information"
+  },
+  {
+   "site": "pinterest",
+   "topic": "monetizing user content"
+  }
+ ],
+ "contradictions": [
+  {
+   "site": "bumble",
+   "topic": "message content sharing",
+   "a": {
+    "doc": "privacy",
+    "section": "9-messages-2",
+    "quote": "We will not share the content of User messages or information we derive from them with any third party.",
+    "plain": "Bumble promises message contents stay with it.",
+    "source_url": "https://bumble.com/privacy-policy/en/print",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "service-providers",
+    "quote": "Cinder is a content moderation and community management platform that helps identify, review, and act on harmful or policy-violating content. It processes user-generated data, such as reports, messages, and media",
+    "plain": "Bumble says a third-party moderation vendor processes messages.",
+    "source_url": "https://bumble.com/privacy-policy/en/print",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The policy says message content is never shared with third parties, but a third-party vendor is described as processing messages.",
+   "severity": "high",
+   "snap": {
+    "genuine_conflict_probability": 0.9853897094726562,
+    "severity_score": 2.245344817638397,
+    "severity_confidence": 0.5074171703308821,
+    "confidence_band": "strong"
+   },
+   "decision_brief": {
+    "assume": "Assume the vendor-processing statement is the operative one: message content can reach a third-party moderation vendor, whatever the headline promise says.",
+    "do_now": [
+     "Write messages as if a moderator (human or vendor system) may read reported or flagged threads.",
+     "Screenshot both clauses with the date before relying on either in a dispute."
+    ],
+    "ask_company": "Which vendors process message content, for what purposes, and how is that reconciled with “will not share…with any third party”?",
+    "watch_out": "Deleting the app does not retract content already processed for moderation."
+   }
+  },
+  {
+   "site": "hinge",
+   "topic": "identity verification",
+   "a": {
+    "doc": "tos",
+    "section": "10-no-criminal-background-or-identity-verificati",
+    "quote": "Hinge does not conduct criminal background or identity verification checks on its users.",
+    "plain": "Hinge says it runs no identity checks.",
+    "source_url": "https://hinge.co/terms/",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "id-data",
+    "quote": "You may choose to provide us with a copy of your government-issued ID to help us check that you’re who you say you are.",
+    "plain": "Hinge says it may use government ID to verify who you are.",
+    "source_url": "https://hinge.co/privacy/",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The terms deny identity verification while the privacy policy describes ID-based verification.",
+   "severity": "high",
+   "snap": {
+    "genuine_conflict_probability": 0.9085227847099304,
+    "severity_score": 1.8448804169893265,
+    "severity_confidence": 0.529705710709095,
+    "confidence_band": "strong"
+   },
+   "decision_brief": {
+    "assume": "Assume identity checks do happen when you opt into ID verification; the “no checks” line is not a guarantee about other users either.",
+    "do_now": [
+     "Treat a “verified” badge as ID-checked, and its absence as unchecked — do not rely on the terms’ denial.",
+     "Only upload ID if the badge is worth handing a dating app a government document."
+    ],
+    "ask_company": "Who stores the ID image, for how long, and is it used for anything beyond the verification check?",
+    "watch_out": "The denial also means Hinge is telling you it does not vet the people you meet."
+   }
+  },
+  {
+   "site": "atandt",
+   "topic": "revoking contact consent",
+   "a": {
+    "doc": "tos",
+    "section": "1-4-how-we-may-contact-you",
+    "quote": "you cannot revoke your consent to be contacted in this manner.",
+    "plain": "AT&T says consent to automated contact is irrevocable.",
+    "source_url": "https://www.att.com/legal/terms.wirelessCustomerAgreement.html",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "tos",
+    "section": "1-4-how-we-may-contact-you",
+    "quote": "You can unsubscribe from promotional emails, calls, or messages by following the unsubscribe options in the promotional communication itself",
+    "plain": "AT&T says users can unsubscribe from promotional contact.",
+    "source_url": "https://www.att.com/legal/terms.wirelessCustomerAgreement.html",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The same section says consent cannot be revoked but also gives an unsubscribe route for promotional calls and messages.",
+   "severity": "high",
+   "snap": {
+    "genuine_conflict_probability": 0.8204614520072937,
+    "severity_score": 1.8984366059303284,
+    "severity_confidence": 0.6195545382797718,
+    "confidence_band": "likely"
+   },
+   "decision_brief": {
+    "assume": "Assume automated account/service contact is hard to stop, but promotional contact has an unsubscribe route — the two clauses split by message type, badly.",
+    "do_now": [
+     "Use the unsubscribe option inside each promotional message and keep the confirmation.",
+     "If promotional contact continues, log dates/times; that record is what a regulator or support escalation needs."
+    ],
+    "ask_company": "Which of my consents are revocable, which are not, and where is that distinction stated?",
+    "watch_out": "Do not assume unsubscribing from promotions stops account or collections contact."
+   }
+  },
+  {
+   "site": "google",
+   "topic": "sharing personal information",
+   "a": {
+    "doc": "privacy",
+    "section": "us-state-law-requirements",
+    "quote": "Google does not sell your personal information. Google also does not “share” your personal information as that term is defined in the California Consumer Privacy Act (CCPA).",
+    "plain": "Google says it does not sell or share personal information under CCPA.",
+    "source_url": "https://policies.google.com/privacy#",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "sharing-your-information",
+    "quote": "We also allow specific partners to collect information from your browser or device for advertising and measurement purposes using their own cookies or similar technologies.",
+    "plain": "Google says ad partners can collect browser or device data.",
+    "source_url": "https://policies.google.com/privacy#",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "Google denies CCPA sharing while describing partner data collection from users' browsers for advertising.",
+   "severity": "med",
+   "snap": {
+    "genuine_conflict_probability": 0.7904973030090332,
+    "severity_score": 1.830122135579586,
+    "severity_confidence": 0.6703682541847229,
+    "confidence_band": "likely"
+   },
+   "decision_brief": {
+    "assume": "Assume the CCPA sentence is a legal-definition claim, not a plain-English one: partners can still collect browser/device data for ads on Google properties.",
+    "do_now": [
+     "Review Google ad-personalization and third-party cookie settings rather than relying on “we do not share.”",
+     "Use browser tracking protections if partner collection is the thing you object to."
+    ],
+    "ask_company": "Which partner collection counts as “sharing” under CCPA, and which does not, and why?",
+    "watch_out": "A “no sale/share” headline can coexist with extensive ad-tech data flows."
+   }
+  },
+  {
+   "site": "temu",
+   "topic": "teen accounts",
+   "a": {
+    "doc": "tos",
+    "section": "2-user-requirements-and-registration",
+    "quote": "Individuals under eighteen (18) and at least thirteen (13) years of age are only permitted to use the Services through an Account owned by a parent or legal guardian with their appropriate permission and under their direct supervision.",
+    "plain": "Temu's terms permit supervised 13-to-17-year-olds.",
+    "source_url": "https://www.temu.com/terms-of-use.html?region_id=211&_x_sessn_id=u5k2uswztl&refer_page_name=login&refer_page_id=10013_1693568915628_1g3sele6fq&refer_page_sn=10013",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "children-2",
+    "quote": "We do not knowingly collect personal information from users who are under 18 years of age through the Service.",
+    "plain": "Temu's privacy policy says it does not knowingly collect under-18 data.",
+    "source_url": "https://www.temu.com/privacy-and-cookie-policy.html?region_id=211",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The terms allow teens to use the service with a parent account, while the privacy policy says Temu does not knowingly collect data from anyone under 18.",
+   "severity": "high",
+   "snap": {
+    "genuine_conflict_probability": 0.76115483045578,
+    "severity_score": 1.699325144290924,
+    "severity_confidence": 0.5398935824632645,
+    "confidence_band": "likely"
+   },
+   "decision_brief": {
+    "assume": "Assume a supervised teen account still generates collectable data; the privacy policy’s under-18 line does not clearly cover the parent-account route the terms allow.",
+    "do_now": [
+     "Keep teen use on the parent account the terms describe, with the parent’s payment method and supervision.",
+     "Avoid putting the teen’s own email/phone on the account until Temu clarifies."
+    ],
+    "ask_company": "What personal information is collected about a 13–17-year-old using a parent’s account, and how is it deleted?",
+    "watch_out": "If the teen created their own account, the terms and the privacy policy point in opposite directions — close it and use the parent route."
+   }
+  },
+  {
+   "site": "t-mobile",
+   "topic": "withdrawing consent",
+   "a": {
+    "doc": "tos",
+    "section": "general-information",
+    "quote": "You agree that all consents provided in this section will survive cancellation of your Services and account.",
+    "plain": "T-Mobile says consents survive account cancellation.",
+    "source_url": "https://www.t-mobile.com/responsibility/legal/terms-and-conditions",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "your-choices",
+    "quote": "If we use your information based on your consent, you can withdraw that consent at any time and manage and limit how we use your data through the tools we make available",
+    "plain": "T-Mobile says consent can be withdrawn at any time.",
+    "source_url": "https://www.t-mobile.com/privacy-center/our-practices/privacy-policy",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The service terms say consent survives cancellation, while the privacy notice says consent can be withdrawn at any time.",
+   "severity": "med",
+   "snap": {
+    "genuine_conflict_probability": 0.5920717716217041,
+    "severity_score": 1.6504061557352543,
+    "severity_confidence": 0.5401580072939396,
+    "confidence_band": "leaning"
+   },
+   "decision_brief": {
+    "assume": "Assume cancellation alone does not end every consent; withdrawal is a separate act you have to perform.",
+    "do_now": [
+     "Withdraw consent through the privacy tools before or alongside cancelling, and save the confirmation screen.",
+     "After cancellation, check for continued marketing/contact and cite your withdrawal date."
+    ],
+    "ask_company": "Which consents survive cancellation, for how long, and what is the exact withdrawal path for a former customer?",
+    "watch_out": "“Withdraw at any time” is only useful if the tools still work after the account closes."
+   }
+  },
+  {
+   "site": "best-buy",
+   "topic": "notice of terms changes",
+   "a": {
+    "doc": "tos",
+    "section": "terms-and-conditions",
+    "quote": "We may make changes to any Best Buy Property and the Terms at any time and without notice to you.",
+    "plain": "Best Buy says it can change its terms silently.",
+    "source_url": "https://www.bestbuy.com/site/help-topics/terms-and-conditions/pcmcat204400050067.c",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "b": {
+    "doc": "privacy",
+    "section": "privacy-policy-updates",
+    "quote": "If we make material changes, we will notify you by email (sent to the email address specified in your account) or by means of posting a notice on this website prior to the change becoming effective",
+    "plain": "Best Buy promises notice before material privacy changes.",
+    "source_url": "https://www.bestbuy.com/site/help-topics/privacy-policy/pcmcat204400050062.c",
+    "verification": {
+     "verified": true,
+     "match_type": "exact"
+    }
+   },
+   "why": "The terms allow changes without notice, while the privacy policy promises notice before material changes take effect.",
+   "severity": "med",
+   "snap": {
+    "genuine_conflict_probability": 0.5129241943359375,
+    "severity_score": 1.3882223069667816,
+    "severity_confidence": 0.2884472906589508,
+    "confidence_band": "borderline"
+   },
+   "decision_brief": {
+    "assume": "Assume terms can change silently, while material privacy changes get notice — and that Best Buy decides which bucket a change falls in. Snap rates this pair borderline (see band), so treat it as a scope split, not a proven contradiction.",
+    "do_now": [
+     "For a large purchase, save a dated copy of the terms that applied at checkout.",
+     "Keep the account email current; email is one of the two promised notice routes for privacy changes."
+    ],
+    "ask_company": "What counts as a “material” privacy change, and are terms changes ever announced?",
+    "watch_out": "Continued use after a silent change is typically treated as acceptance."
+   }
+  }
+ ],
+ "published": 7,
+ "snap_rejected": [
+  {
+   "site": "max",
+   "topic": "one-time purchase refunds",
+   "genuine_conflict_probability": 0.4177907705307007
+  },
+  {
+   "site": "the-new-york-times",
+   "topic": "notice of policy changes",
+   "genuine_conflict_probability": 0.19069857895374298
+  },
+  {
+   "site": "starbucks",
+   "topic": "notice of changes",
+   "genuine_conflict_probability": 0.10349245369434357
+  },
+  {
+   "site": "apple",
+   "topic": "final transactions vs refunds",
+   "genuine_conflict_probability": 0.35416319966316223
+  }
+ ],
+ "decision_brief_note": "decision_brief is hand-authored author guidance (not model output, not legal advice). snap.confidence_band is an ordinal reading of the Snap probability, not a calibrated frequency."
+}

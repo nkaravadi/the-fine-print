@@ -1,0 +1,331 @@
+{
+ "kind": "recorded novel free-text query (not a preset, not live typing)",
+ "question": "I upload original photos, writing, and voice recordings. Across all these services, who can use what I upload to train AI models, who explicitly promises not to, and where can I opt out?",
+ "preset_questions_at_run_time": [
+  "Who can sell my location data?",
+  "Who can change the rules without telling me?",
+  "Who forces arbitration?",
+  "Weirdest clause you found",
+  "Who keeps my data after I delete my account?"
+ ],
+ "run_at_utc": "2026-12-13T06:12:17.639450+00:00",
+ "models": {
+  "savant": "subq-savant-1.4",
+  "snap": "subq-snap-1.3"
+ },
+ "corpus": {
+  "sites": 95,
+  "documents": 174,
+  "chars": 10372522,
+  "est_tokens": 2593130
+ },
+ "prompt_chars": 10801932,
+ "usage": {
+  "prompt_tokens": 2199057,
+  "completion_tokens": 13221,
+  "total_tokens": 2212278,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12434
+  }
+ },
+ "raw_savant_answer": "{\"title\":\"Most services reserve broad AI-training rights over uploads, a few offer account-setting opt-outs, and Apple and iRobot explicitly say they do not train on your data.\",\"verdict\":\"The corpus is dominated by broad content licenses that expressly include AI or machine-learning training, often with no user-facing opt-out in the quoted clause. Where opt-outs exist, they are typically buried in account settings or data controls, as with Anthropic and Grammarly. The clearest counterexamples are Apple and iRobot, which state that private personal data is not used to train their AI models.\",\"findings\":[{\"site\":\"github\",\"doc\":\"tos\",\"section\":\"github:tos:4-license-grant-to-us\",\"quote\":\"including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.\",\"plain\":\"Content you upload can be used to train GitHub's AI features and its affiliates' AI and machine-learning models.\",\"severity\":\"high\"},{\"site\":\"dropbox\",\"doc\":\"privacy\",\"section\":\"dropbox:privacy:2-what-are-dropbox-s-lawful-bases-for-processing\",\"quote\":\"These models may be trained on your documents and metadata, and power features within Dropbox such as improved search relevance, auto-sorting and organization features, and document summaries.\",\"plain\":\"Dropbox says its models may be trained on your documents and metadata, so your writing can feed its AI features.\",\"severity\":\"high\"},{\"site\":\"reddit\",\"doc\":\"tos\",\"section\":\"reddit:tos:5-your-content\",\"quote\":\"For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy.\",\"plain\":\"Reddit's license over your posts expressly includes training AI and machine-learning models.\",\"severity\":\"high\"},{\"site\":\"x\",\"doc\":\"tos\",\"section\":\"x:tos:3-content-on-the-services-2\",\"quote\":\"for use with and training of our machine learning and artificial intelligence models, whether generative or another type\",\"plain\":\"X's content license expressly covers training its machine-learning and AI models.\",\"severity\":\"high\"},{\"site\":\"anthropic\",\"doc\":\"privacy\",\"section\":\"anthropic:privacy:2-uses-of-personal-data-permitted-under-applicab\",\"quote\":\"We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings.\",\"plain\":\"Anthropic may train on your uploads unless you opt out in account settings.\",\"severity\":\"high\"},{\"site\":\"grammarly\",\"doc\":\"privacy\",\"section\":\"grammarly:privacy:how-we-use-information-we-collect-2\",\"quote\":\"We also use information we collect to train our AI models. You can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings.\",\"plain\":\"Superhuman trains AI models on collected information, but you can opt out of user-content training in account settings.\",\"severity\":\"high\"},{\"site\":\"apple\",\"doc\":\"privacy\",\"section\":\"apple:privacy:personal-data-apple-receives-from-other-sources\",\"quote\":\"Your private personal data is not used to train our foundational AI models.\",\"plain\":\"Apple says private personal data is not used to train its foundational AI models.\",\"severity\":\"low\"},{\"site\":\"irobot\",\"doc\":\"privacy\",\"section\":\"irobot:privacy:artificial-intelligence\",\"quote\":\"We do not use your personal data to train AI models.\",\"plain\":\"iRobot says it does not train AI models on your personal data.\",\"severity\":\"low\"}]}",
+ "title": "Most services reserve broad AI-training rights over uploads, a few offer account-setting opt-outs, and Apple and iRobot explicitly say they do not train on your data.",
+ "verdict": "The corpus is dominated by broad content licenses that expressly include AI or machine-learning training, often with no user-facing opt-out in the quoted clause. Where opt-outs exist, they are typically buried in account settings or data controls, as with Anthropic and Grammarly. The clearest counterexamples are Apple and iRobot, which state that private personal data is not used to train their AI models.",
+ "verification": {
+  "total": 8,
+  "verified": 8,
+  "dropped": 0,
+  "by_match_type": {
+   "exact": 8
+  }
+ },
+ "raw_exact_substring_count": 8,
+ "kept_findings": [
+  {
+   "site": "github",
+   "doc": "tos",
+   "section": "github:tos:4-license-grant-to-us",
+   "quote": "including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+   "plain": "Content you upload can be used to train GitHub's AI features and its affiliates' AI and machine-learning models.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "content_license",
+    "category_probabilities": {
+     "data_sale": 0.06890416890382767,
+     "arbitration": 0.0018100851448252797,
+     "auto_renew": 0.004649610258638859,
+     "content_license": 0.7319779992103577,
+     "other": 0.19265814125537872
+    },
+    "category_confidence": 0.6649724990129471,
+    "risk_score": 2.432317465543747,
+    "risk_probabilities": {
+     "0": 0.003812766633927822,
+     "1": 0.01914769411087036,
+     "2": 0.6205509901046753,
+     "3": 0.25388646125793457,
+     "4": 0.10260210186243057
+    },
+    "risk_confidence": 0.5951134230320652
+   }
+  },
+  {
+   "site": "dropbox",
+   "doc": "privacy",
+   "section": "dropbox:privacy:2-what-are-dropbox-s-lawful-bases-for-processing",
+   "quote": "These models may be trained on your documents and metadata, and power features within Dropbox such as improved search relevance, auto-sorting and organization features, and document summaries.",
+   "plain": "Dropbox says its models may be trained on your documents and metadata, so your writing can feed its AI features.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "These models may be trained on your documents and metadata, and power features within Dropbox such as improved search relevance, auto-sorting and organization features, and document summaries."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "other",
+    "category_probabilities": {
+     "data_sale": 0.06990239769220352,
+     "arbitration": 0.0017929935129359365,
+     "auto_renew": 0.006261060480028391,
+     "content_license": 0.19732874631881714,
+     "other": 0.7247148156166077
+    },
+    "category_confidence": 0.6558935195207596,
+    "risk_score": 2.411340579390526,
+    "risk_probabilities": {
+     "0": 0.00427308538928628,
+     "1": 0.05716894567012787,
+     "2": 0.6574344038963318,
+     "3": 0.08519154787063599,
+     "4": 0.1959320455789566
+    },
+    "risk_confidence": 0.5476910371022919
+   }
+  },
+  {
+   "site": "reddit",
+   "doc": "tos",
+   "section": "reddit:tos:5-your-content",
+   "quote": "For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy.",
+   "plain": "Reddit's license over your posts expressly includes training AI and machine-learning models.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "content_license",
+    "category_probabilities": {
+     "data_sale": 0.00462559936568141,
+     "arbitration": 0.0001643105351831764,
+     "auto_renew": 0.0002537502150516957,
+     "content_license": 0.9870849251747131,
+     "other": 0.007871437817811966
+    },
+    "category_confidence": 0.9838561564683914,
+    "risk_score": 2.1829261323437095,
+    "risk_probabilities": {
+     "0": 0.0033365823328495026,
+     "1": 0.013177021406590939,
+     "2": 0.8185901045799255,
+     "3": 0.12701596319675446,
+     "4": 0.03788025304675102
+    },
+    "risk_confidence": 0.8144777871978779
+   }
+  },
+  {
+   "site": "x",
+   "doc": "tos",
+   "section": "x:tos:3-content-on-the-services-2",
+   "quote": "for use with and training of our machine learning and artificial intelligence models, whether generative or another type",
+   "plain": "X's content license expressly covers training its machine-learning and AI models.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "for use with and training of our machine learning and artificial intelligence models, whether generative or another type"
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "content_license",
+    "category_probabilities": {
+     "data_sale": 0.010982140898704529,
+     "arbitration": 0.00044053452438674867,
+     "auto_renew": 0.0007821214967407286,
+     "content_license": 0.95494145154953,
+     "other": 0.03285372257232666
+    },
+    "category_confidence": 0.9436768144369125,
+    "risk_score": 2.3594318702816963,
+    "risk_probabilities": {
+     "0": 0.0037127616815268993,
+     "1": 0.01300089806318283,
+     "2": 0.676426351070404,
+     "3": 0.23386169970035553,
+     "4": 0.0729982927441597
+    },
+    "risk_confidence": 0.6664294111542404
+   }
+  },
+  {
+   "site": "anthropic",
+   "doc": "privacy",
+   "section": "anthropic:privacy:2-uses-of-personal-data-permitted-under-applicab",
+   "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings.",
+   "plain": "Anthropic may train on your uploads unless you opt out in account settings.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "other",
+    "category_probabilities": {
+     "data_sale": 0.06886965036392212,
+     "arbitration": 0.001979231368750334,
+     "auto_renew": 0.011508680880069733,
+     "content_license": 0.43759605288505554,
+     "other": 0.4800463914871216
+    },
+    "category_confidence": 0.3500579893589019,
+    "risk_score": 2.26337468624115,
+    "risk_probabilities": {
+     "0": 0.0032542177941650152,
+     "1": 0.03961463272571564,
+     "2": 0.7495841383934021,
+     "3": 0.10559611022472382,
+     "4": 0.10195086151361465
+    },
+    "risk_confidence": 0.703649248695001
+   }
+  },
+  {
+   "site": "grammarly",
+   "doc": "privacy",
+   "section": "grammarly:privacy:how-we-use-information-we-collect-2",
+   "quote": "We also use information we collect to train our AI models. You can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings.",
+   "plain": "Superhuman trains AI models on collected information, but you can opt out of user-content training in account settings.",
+   "severity": "high",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "We also use information we collect to train our AI models. You can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "other",
+    "category_probabilities": {
+     "data_sale": 0.01738438755273819,
+     "arbitration": 0.001610215287655592,
+     "auto_renew": 0.015391428954899311,
+     "content_license": 0.05036978796124458,
+     "other": 0.9152441620826721
+    },
+    "category_confidence": 0.8940552026033401,
+    "risk_score": 2.0990500282496214,
+    "risk_probabilities": {
+     "0": 0.024376358836889267,
+     "1": 0.3851405382156372,
+     "2": 0.313634991645813,
+     "3": 0.02075290121138096,
+     "4": 0.25609520077705383
+    },
+    "risk_confidence": 0.04349770396947861
+   }
+  },
+  {
+   "site": "apple",
+   "doc": "privacy",
+   "section": "apple:privacy:personal-data-apple-receives-from-other-sources",
+   "quote": "Your private personal data is not used to train our foundational AI models.",
+   "plain": "Apple says private personal data is not used to train its foundational AI models.",
+   "severity": "low",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "Your private personal data is not used to train our foundational AI models."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "other",
+    "category_probabilities": {
+     "data_sale": 0.02759217470884323,
+     "arbitration": 0.05322146415710449,
+     "auto_renew": 0.0037951746489852667,
+     "content_license": 0.0032828431576490402,
+     "other": 0.9121084213256836
+    },
+    "category_confidence": 0.8901355266571045,
+    "risk_score": 0.31207251735031605,
+    "risk_probabilities": {
+     "0": 0.9056131839752197,
+     "1": 0.017861822620034218,
+     "2": 0.0031361733563244343,
+     "3": 0.005617079325020313,
+     "4": 0.067771777510643
+    },
+    "risk_confidence": 0.7399395688747366
+   }
+  },
+  {
+   "site": "irobot",
+   "doc": "privacy",
+   "section": "irobot:privacy:artificial-intelligence",
+   "quote": "We do not use your personal data to train AI models.",
+   "plain": "iRobot says it does not train AI models on your personal data.",
+   "severity": "low",
+   "verification": {
+    "verified": true,
+    "match_type": "exact",
+    "matched_text": "We do not use your personal data to train AI models."
+   },
+   "raw_exact_substring": true,
+   "matched_text_in_source": true,
+   "snap": {
+    "category": "other",
+    "category_probabilities": {
+     "data_sale": 0.02523135021328926,
+     "arbitration": 0.020580485463142395,
+     "auto_renew": 0.002816492225974798,
+     "content_license": 0.001840568264015019,
+     "other": 0.9495311379432678
+    },
+    "category_confidence": 0.9369139224290848,
+    "risk_score": 0.14879078697413206,
+    "risk_probabilities": {
+     "0": 0.9546376466751099,
+     "1": 0.009656009264290333,
+     "2": 0.0009096540743485093,
+     "3": 0.0018716661725193262,
+     "4": 0.03292511776089668
+    },
+    "risk_confidence": 0.8760076775215566
+   }
+  }
+ ],
+ "dropped_unverified_findings": [],
+ "passes": 1,
+ "note": "Single pass, saved as returned. Unverified findings are recorded here for audit and are never displayed in the app."
+}

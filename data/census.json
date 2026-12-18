@@ -1,0 +1,1585 @@
+{
+ "kind": "exhaustive 95-row no-sale census, one whole-corpus Savant pass + deterministic candidate audit",
+ "preregistration": "preregistration.md (frozen 2026-12-16T14:16:51Z)",
+ "pass": {
+  "attempt": 3,
+  "usage": {
+   "prompt_tokens": 2200526,
+   "completion_tokens": 61061,
+   "total_tokens": 2261587,
+   "prompt_tokens_details": {
+    "cached_tokens": 2200448
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 53959
+   }
+  },
+  "raw_chars": 29285
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "outcome": "truncated_unparseable",
+   "usage": {
+    "prompt_tokens": 2200526,
+    "completion_tokens": 65536,
+    "reasoning_tokens": 59112
+   },
+   "detail": "completion_tokens equals client max_tokens 65536; JSON cut mid-row 82 of 95 (the-washington-post); raw preserved as raw_attempt1_truncated.txt; no rows used",
+   "state_check": "connector has no state/balance endpoint; response itself received and recorded"
+  },
+  {
+   "attempt": 2,
+   "outcome": "sigterm_no_output",
+   "detail": "local process terminated by SIGTERM (exit signal 15) during streamed request; no output/usage received; exact cause not reported by runtime",
+   "state_check": "connector has no state/balance endpoint; cannot confirm whether server request completed; ledger+processes checked, no pass running"
+  }
+ ],
+ "prompt_metadata": {
+  "attempt": 3,
+  "model": "subq-savant-1.4",
+  "corpus": {
+   "sites": 95,
+   "documents": 174,
+   "chars": 10372522
+  },
+  "prompt_chars": 10807688,
+  "prompt_sha256": "197306dbc6b54eee213e67bd8e0850d9e7b974040b5368433c7d40354c2a36e3",
+  "corpus_block_sha256": "624e7c57de519b1db4cc606dd74e115e6a0cfd8525846e0f327de80c75de14dd",
+  "edges_sha256": "732710b3a7714f6b1c7fa9e8290c5c61c9929a9094370bb9a3440f91aafabcf9",
+  "template_sha256": "93a0b89da9441f028115a177a94a8937aa11c36e1f62ec7940453db71a5ce184",
+  "preregistration_sha256": "0c8194a157a8f47cae075dcb2cbaa12ee9be5a54daaa2742f5790d3673c7d131",
+  "candidates_in_prompt": false,
+  "streamed": true,
+  "max_tokens": 131072,
+  "excluded_names_derived": 2,
+  "excluded_name_hits": [
+   0,
+   0
+  ],
+  "note": "Full prompt = prompt_template.txt + edges.txt + site list + Corpus.assemble() of the integrated snapshot; not dumped here."
+ },
+ "model_counts": {
+  "silent_on_data_sale": 12,
+  "no_such_pledge_found": 76,
+  "pledges_not_to_sell": 7
+ },
+ "final_counts_model_plus_audit": {
+  "silent_on_data_sale": 11,
+  "no_such_pledge_found": 76,
+  "pledges_not_to_sell": 8
+ },
+ "audit_corrections": [
+  "bank-of-america",
+  "wikipedia"
+ ],
+ "quotes": {
+  "no_such_pledge_found": {
+   "rows": 76,
+   "quotes_given": 76,
+   "verified_raw_exact": 71,
+   "unverified": [
+    "adobe",
+    "chipotle",
+    "irobot",
+    "lyft",
+    "southwest"
+   ],
+   "missing_quote": []
+  },
+  "pledges_not_to_sell": {
+   "rows": 7,
+   "quotes_given": 7,
+   "verified_raw_exact": 7,
+   "unverified": [],
+   "missing_quote": []
+  },
+  "silent_on_data_sale": {
+   "rows": 12,
+   "quotes_given": 0,
+   "verified_raw_exact": 0,
+   "unverified": [],
+   "missing_quote": [
+    "23andme",
+    "bank-of-america",
+    "capital-one",
+    "chase",
+    "costco",
+    "duolingo",
+    "etsy",
+    "klarna",
+    "max",
+    "reddit",
+    "sony",
+    "telegram"
+   ]
+  }
+ },
+ "retrieval_ceiling": {
+  "method": "same stdlib TF-IDF code, query, chunking and k=40 as scripts/rag_ablation.py; deterministic ceiling only, model arm NOT re-run",
+  "query": "never sell will not sell personal data information third parties pledge",
+  "k": 40,
+  "total_chunks": 8042,
+  "chunk_chars": 1500,
+  "overlap_chars": 200,
+  "retrieved_chars": 60000,
+  "retrieved_sites": [
+   "ancestry",
+   "bose",
+   "bumble",
+   "chewy",
+   "credit-karma",
+   "expedia",
+   "home-depot",
+   "instacart",
+   "intuit-turbotax",
+   "jetblue",
+   "lyft",
+   "myfitnesspal",
+   "netflix",
+   "nike",
+   "slack",
+   "sonos",
+   "southwest",
+   "spotify",
+   "t-mobile",
+   "target",
+   "the-new-york-times",
+   "the-washington-post",
+   "venmo",
+   "verizon",
+   "walmart",
+   "zoom"
+  ],
+  "census_pledge_sites": [
+   "bbc",
+   "facebook",
+   "fitbit",
+   "instagram",
+   "nintendo",
+   "playstation",
+   "signal"
+  ],
+  "pledge_sites_in_chunks": [],
+  "pledge_quotes_verbatim_in_chunks": [],
+  "chunks": [
+   {
+    "site": "nike",
+    "doc": "privacy",
+    "offset": 42900,
+    "score": 0.2737
+   },
+   {
+    "site": "slack",
+    "doc": "privacy",
+    "offset": 35100,
+    "score": 0.2572
+   },
+   {
+    "site": "t-mobile",
+    "doc": "privacy",
+    "offset": 27300,
+    "score": 0.2487
+   },
+   {
+    "site": "t-mobile",
+    "doc": "privacy",
+    "offset": 29900,
+    "score": 0.2151
+   },
+   {
+    "site": "netflix",
+    "doc": "privacy",
+    "offset": 65000,
+    "score": 0.2104
+   },
+   {
+    "site": "target",
+    "doc": "privacy",
+    "offset": 29900,
+    "score": 0.2092
+   },
+   {
+    "site": "t-mobile",
+    "doc": "privacy",
+    "offset": 28600,
+    "score": 0.1956
+   },
+   {
+    "site": "home-depot",
+    "doc": "privacy",
+    "offset": 54600,
+    "score": 0.1929
+   },
+   {
+    "site": "myfitnesspal",
+    "doc": "privacy",
+    "offset": 41600,
+    "score": 0.1897
+   },
+   {
+    "site": "intuit-turbotax",
+    "doc": "privacy",
+    "offset": 52000,
+    "score": 0.1882
+   },
+   {
+    "site": "credit-karma",
+    "doc": "privacy",
+    "offset": 52000,
+    "score": 0.1882
+   },
+   {
+    "site": "nike",
+    "doc": "privacy",
+    "offset": 50700,
+    "score": 0.187
+   },
+   {
+    "site": "t-mobile",
+    "doc": "privacy",
+    "offset": 31200,
+    "score": 0.1848
+   },
+   {
+    "site": "venmo",
+    "doc": "privacy",
+    "offset": 36400,
+    "score": 0.1828
+   },
+   {
+    "site": "netflix",
+    "doc": "privacy",
+    "offset": 63700,
+    "score": 0.1806
+   },
+   {
+    "site": "t-mobile",
+    "doc": "privacy",
+    "offset": 36400,
+    "score": 0.1795
+   },
+   {
+    "site": "spotify",
+    "doc": "privacy",
+    "offset": 32500,
+    "score": 0.1795
+   },
+   {
+    "site": "the-new-york-times",
+    "doc": "privacy",
+    "offset": 62400,
+    "score": 0.1785
+   },
+   {
+    "site": "home-depot",
+    "doc": "privacy",
+    "offset": 44200,
+    "score": 0.1778
+   },
+   {
+    "site": "ancestry",
+    "doc": "privacy",
+    "offset": 54600,
+    "score": 0.1716
+   },
+   {
+    "site": "bose",
+    "doc": "privacy",
+    "offset": 16900,
+    "score": 0.1707
+   },
+   {
+    "site": "jetblue",
+    "doc": "privacy",
+    "offset": 44200,
+    "score": 0.1702
+   },
+   {
+    "site": "venmo",
+    "doc": "privacy",
+    "offset": 37700,
+    "score": 0.1673
+   },
+   {
+    "site": "walmart",
+    "doc": "privacy",
+    "offset": 9100,
+    "score": 0.1672
+   },
+   {
+    "site": "jetblue",
+    "doc": "privacy",
+    "offset": 13000,
+    "score": 0.167
+   },
+   {
+    "site": "verizon",
+    "doc": "privacy",
+    "offset": 72800,
+    "score": 0.1631
+   },
+   {
+    "site": "myfitnesspal",
+    "doc": "privacy",
+    "offset": 37700,
+    "score": 0.1609
+   },
+   {
+    "site": "sonos",
+    "doc": "privacy",
+    "offset": 62400,
+    "score": 0.1591
+   },
+   {
+    "site": "myfitnesspal",
+    "doc": "privacy",
+    "offset": 39000,
+    "score": 0.1583
+   },
+   {
+    "site": "home-depot",
+    "doc": "privacy",
+    "offset": 28600,
+    "score": 0.158
+   },
+   {
+    "site": "myfitnesspal",
+    "doc": "privacy",
+    "offset": 36400,
+    "score": 0.1573
+   },
+   {
+    "site": "the-washington-post",
+    "doc": "privacy",
+    "offset": 13000,
+    "score": 0.1569
+   },
+   {
+    "site": "expedia",
+    "doc": "privacy",
+    "offset": 27300,
+    "score": 0.1566
+   },
+   {
+    "site": "chewy",
+    "doc": "privacy",
+    "offset": 33800,
+    "score": 0.1564
+   },
+   {
+    "site": "lyft",
+    "doc": "tos",
+    "offset": 113100,
+    "score": 0.1552
+   },
+   {
+    "site": "lyft",
+    "doc": "privacy",
+    "offset": 15600,
+    "score": 0.1549
+   },
+   {
+    "site": "southwest",
+    "doc": "privacy",
+    "offset": 0,
+    "score": 0.1545
+   },
+   {
+    "site": "zoom",
+    "doc": "privacy",
+    "offset": 44200,
+    "score": 0.1541
+   },
+   {
+    "site": "instacart",
+    "doc": "privacy",
+    "offset": 27300,
+    "score": 0.1519
+   },
+   {
+    "site": "bumble",
+    "doc": "privacy",
+    "offset": 88400,
+    "score": 0.1515
+   }
+  ],
+  "prior_arm": "TF-IDF top-40 + Savant scored 0/5 service and quote recall against the prior capped 5-company reference (rag_ablation.json); not re-run here"
+ },
+ "retrieval_vs_corrected": {
+  "corrected_pledge_sites": [
+   "bbc",
+   "facebook",
+   "fitbit",
+   "instagram",
+   "nintendo",
+   "playstation",
+   "signal",
+   "wikipedia"
+  ],
+  "pledge_sites_in_chunks": [],
+  "note": "wikipedia also absent from the top-40 chunks; 0/8 sites, 0/8 quotes"
+ },
+ "limits": "Snapshot text only, not behavior or legal effect. Audit is agent adjudication of sell/sale-word candidates, not human adjudication; a pledge phrased without those words could be missed by the audit (the model did find one such clause, playstation). Reason codes were screened, not fully re-adjudicated.",
+ "rows": [
+  {
+   "site": "23andme",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement in corpus.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "adobe",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "other-information-disclosure",
+   "quote": "your information will likely be disclosed to the prospective purchaser, our advisers and any other prospective purchaser's advisers and will be one of the assets that is transferred to the new owner.",
+   "note": "Sale only in asset-transfer context.",
+   "quote_raw_exact": false,
+   "quote_status": "dropped_unverified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "airbnb",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "4-6-3-non-sale",
+   "quote": "We will not sell reviews or analyses of these communications.",
+   "note": "Forward pledge limited to communication reviews.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "american-airlines",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "general",
+   "quote": "another entity in the event of a bankruptcy, or as part of the due diligence or business integration process, in the event we undergo a business transition involving another company, such as a merger, corporate reorganization, acquisition, or lease or sale of all or a portion of our assets.",
+   "note": "Personal data covered by asset transfer.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "ancestry",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "16-6-6-right-to-opt-out-of-sharing-and-selling",
+   "quote": "Ancestry does not share your Personal Information and does not sell Personal Information.",
+   "note": "Present-tense no-sale statement only.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "anthropic",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "4-rights-and-choices",
+   "quote": "Anthropic does not “sell” your personal data as that term is defined by applicable laws and regulations.",
+   "note": "Present-tense, statutory-style denial.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "apple",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "apple-s-sharing-of-personal-data",
+   "quote": "Apple does not sell your personal data including as “sale” is defined in Nevada and California.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "atandt",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "sharing-or-selling-my-personal-information",
+   "quote": "We do not sell your sensitive personal information.",
+   "note": "Only sensitive data is protected.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "bank-of-america",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "audit_label": "no_such_pledge_found",
+   "audit_reason_code": "opt_out_only",
+   "audit_doc": "privacy",
+   "audit_quote": "treats them as valid requests to opt out of sale/sharing at the browser level",
+   "audit_note": "Model labelled silent; opt-out-of-sale language exists.",
+   "audit_quote_raw_exact": true,
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "bbc",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "back-to-top-8",
+   "quote": "We'll never sell your personal information.",
+   "note": "Universal forward no-sale pledge.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "best-buy",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "nevada-residents",
+   "quote": "However, please note that Best Buy does not sell personal information about you to third parties as defined under Nevada law.",
+   "note": "Nevada-law-only no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "booking-com",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "recipients-of-your-personal-data",
+   "quote": "We may share certain elements of your personal data with third parties, which under US state privacy laws may be considered the sale of personal data.",
+   "note": "Reserves possible sale of data.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "bose",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "your-rights-and-choices",
+   "quote": "While we do not sell your information in exchange for money, we may use analytics or online advertising tools that result in the disclosure of your information to our third-party partners and that are subject to this opt out right.",
+   "note": "Qualified present-tense denial plus sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "forward clause is text-consent-only (narrow), not present_tense_only",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "bumble",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "right-to-opt-out-of-the-sale-or-sharing-of-personal-information",
+   "quote": "You have the right to opt-out of the “sale” or “sharing” of your personal information to third parties, as such terms are defined in applicable privacy law.",
+   "note": "Only an opt-out right is provided.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "capital-one",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "chase",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "chewy",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "sale-or-sharing-of-personal-information",
+   "quote": "This kind of sharing may be considered a “sale” or “sharing” under California law.",
+   "note": "Advertising sharing treated as sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "chipotle",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "notice-of-financial-incentive",
+   "quote": "Under certain state laws, this may be considered a sale of personal information for consideration.",
+   "note": "Reserves possibility of data sale.",
+   "quote_raw_exact": false,
+   "quote_status": "dropped_unverified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "citi",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "summary-of-personal-information-handling-practices",
+   "quote": "We do not sell your Personal Information to third parties for monetary consideration.",
+   "note": "Present-tense, monetary-only denial.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "cnn",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "tos",
+   "section": "2-accounts-system-compatibility-restrictions-on",
+   "quote": "sells, assigns or otherwise transfers all or part of its business or makes a sale or transfer of its assets or is otherwise involved in a merger or transfer of the CNN Services, in whole or in part, CNN may transfer your Account information as part of that transaction.",
+   "note": "Personal data covered by asset transfer.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "coinbase",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "asset-transfer-or-company-acquisition",
+   "quote": "We may choose to buy or sell assets, and may share and/or transfer information about our Customers in connection with the evaluation of and entry into such transactions.",
+   "note": "Only asset-transfer context mentions sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "costco",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "credit-karma",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "california-residents",
+   "quote": "Credit Karma does not sell or share Personal Information subject to the CCPA",
+   "note": "CCPA-limited no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "cvs",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "a-categories-of-information-we-may-collect",
+   "quote": "We may sell or share for targeted advertising certain categories of Personal Information",
+   "note": "Reserves sale for targeted advertising.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "ALPR 'never sold' is narrow; label correct",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "delta",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "3-1-in-general",
+   "quote": "third parties with whom we are discussing selling any part of our business or to whom we sell any part of our business",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "discord",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "welcome",
+   "quote": "We don’t sell your personal information.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "disneyplus",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "accordion-toggle-us-residents-rights",
+   "quote": "request to opt out of targeted advertising and/or the sale or sharing of your personal information (as defined under applicable laws and regulations);",
+   "note": "Only opt-out rights are offered.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "doordash",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "vi-your-privacy-rights-and-choices",
+   "quote": "We may disclose Personal Information (e.g., identifiers and service and platform usage) to advertising partners to provide you with personalized ads on third-party platforms, which may constitute a “sale” or “sharing” of your Personal Information.",
+   "note": "Advertising disclosures may be sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "dropbox",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "11-how-many-personal-data-requests-does-dropbox",
+   "quote": "Dropbox does not sell personal data",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "duolingo",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "ebay",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "3-4-limits",
+   "quote": "Initiation, preparation and execution of a company acquisition, e.g. in the event of a merger with another company or takeover by another company. If such an event occurs, we will require the merged entity to comply with this User Privacy Notice with respect to your personal data.",
+   "note": "Sale discussed only for corporate acquisition.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "etsy",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "expedia",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "your-rights-and-choices",
+   "quote": "Opt out of the sale of your personal data",
+   "note": "Only an opt-out right appears.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "facebook",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "highlights-5",
+   "quote": "We don't sell any of your information to anyone, and we never will.",
+   "note": "Broad forward no-sale promise.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "fitbit",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "how-information-is-shared-2",
+   "quote": "We never sell the personal information of our users.",
+   "note": "Universal no-sale pledge.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "github",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "what-are-your-cookie-choices-and-controls",
+   "quote": "we do not sell your data",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "google",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "u-s-state-law-requirements",
+   "quote": "Google does not sell your personal information.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "grammarly",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "sales-sharing-and-targeted-advertising",
+   "quote": "These disclosures may be considered “sales”, “sharing”, or use of personal information for “targeted advertising” under State Privacy Laws.",
+   "note": "Advertising disclosures may be sales.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "hinge",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "advertising-partners",
+   "quote": "If you live in the United States, some of the activities described in this section may constitute “targeted advertising,” “sharing,” or “selling” under applicable laws.",
+   "note": "Reserves sale characterization for ads.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "home-depot",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "inferences",
+   "quote": "Our disclosure of such information may be considered a “sale” or “sharing” of personal information as defined under certain state laws.",
+   "note": "Advertising disclosure may be sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "GPC-conditional, ALPR-narrow and Foundation except-clause; label correct",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "hulu",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "accordion-toggle-us-residents-rights",
+   "quote": "request to opt out of targeted advertising and/or the sale or sharing of your personal information (as defined under applicable laws and regulations);",
+   "note": "Only opt-out rights are offered.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "ikea",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "right-to-opt-out-of-sale-of-personal-information",
+   "quote": "IKEA “sells” or “shares” personal information for the commercial purpose of placing relevant content and advertisements for you on our own websites and apps, as well as other websites, online media channels, and apps.",
+   "note": "Explicitly treats ad disclosures as sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "mobile/texting information only (narrow); label correct",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "instacart",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "5-summary-table-2",
+   "quote": "Categories of third parties to whom we may have sold/shared your Personal Information or to whom we have disclosed Personal Information for targeted advertising",
+   "note": "Table heading admits sale/sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "instagram",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "highlights-5",
+   "quote": "We don't sell any of your information to anyone, and we never will.",
+   "note": "Broad forward no-sale promise.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "intuit-turbotax",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "california-residents",
+   "quote": "Intuit and Mailchimp do not sell Personal Information under the CCPA.",
+   "note": "CCPA-limited no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "irobot",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "for-residents-of-california",
+   "quote": "Certain advertising activities may be considered a “sale” or “sharing” under California law, even where no payment is exchanged.",
+   "note": "Reserves sale characterization for ads.",
+   "quote_raw_exact": false,
+   "quote_status": "dropped_unverified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "jetblue",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "d-do-not-sell-my-personal-information",
+   "quote": "Please note that JetBlue does not sell information as the term “sell” is traditionally understood.",
+   "note": "Qualified, statutory-style no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "klarna",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "linkedin",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "3-7-change-in-control-or-sale",
+   "quote": "We can also share your personal data as part of a sale, merger or change in control, or in preparation for any of these events.",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "lyft",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "how-we-disclose-your-information-2",
+   "quote": "Some of these disclosures may constitute \"sharing\" or the \"sale\" of personal information for \"targeted advertising\" purposes under certain local (e.g., U.S. state) privacy laws",
+   "note": "Reserves sale characterization for ads.",
+   "quote_raw_exact": false,
+   "quote_status": "dropped_unverified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "max",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "mcdonalds",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "notice-of-financial-incentive",
+   "quote": "Under certain state laws, this may be considered a sale of personal information for consideration.",
+   "note": "Reserves possibility of data sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "microsoft",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "reasons-we-disclose-personal-data",
+   "quote": "We may also disclose personal data as part of corporate transactions such as mergers or asset sales.",
+   "note": "Sale only in corporate transaction.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "myfitnesspal",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "quick-links-to-information-about-your-privacy",
+   "quote": "While MyFitnessPal does not expressly “sell” information to others, certain uses of Functional Cookies and/or Targeted Advertising Cookies on our website to collect, use, and disclose information may constitute “sales” or “sharing” of personal information",
+   "note": "Qualified denial while allowing ad sales.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "netflix",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "categories-of-personal-information-sold-or-share",
+   "quote": "We engage in the sale and sharing and also have sold or shared (as defined under some US State Privacy Laws) the following categories of personal information in the last 12 months:",
+   "note": "Explicitly admits sale and sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "nike",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "4-how-we-disclose-and-share-personal-information",
+   "quote": "Providing tailored advertising services may be considered a “sale,” “sharing” for cross-context behavioral advertising, or “targeted advertising,” as defined by applicable law.",
+   "note": "Reserves sale characterization for ads.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "nintendo",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "2-how-we-use-your-information",
+   "quote": "We do not and will not sell your information to third parties.",
+   "note": "Forward-looking broad no-sale promise.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "openai",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "your-opt-out-rights",
+   "quote": "We don’t “sell” Personal Data.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "paypal",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "sale-and-sharing-of-personal-information",
+   "quote": "PayPal does not “sell” Personal Information or “share” Personal Information for cross-context behavioral or targeted advertising",
+   "note": "Present-tense, qualified no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "peloton",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "advertising-affiliates-networks",
+   "quote": "You can opt out of targeted advertising at any time.",
+   "note": "Only an opt-out right appears.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "pinterest",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "how-we-use-the-info-we-collect",
+   "quote": "Some of these activities may be considered “targeted advertising” “sharing” or “selling” as those terms are defined under certain state privacy laws in the US.",
+   "note": "Reserves sale characterization for ads.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "playstation",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "personal-information-sharing-and-transfers",
+   "quote": "We do not and will not accept money in exchange for sharing PI.",
+   "note": "Forward promise against paid data sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "reddit",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "ring",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "information-sharing-2",
+   "quote": "We do not sell or otherwise share personal information about you except as described in this Privacy Notice.",
+   "note": "Qualified present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "roblox",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "if-there-is-a-transfer-of-rights-in-our-business-e-g-if-we-sell-our-business",
+   "quote": "as part of a merger, acquisition, sale of assets, or similar transaction",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "samsung",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "online-tracking-and-personalized-advertising",
+   "quote": "This kind of sharing may be considered a “sale” of personal information or the use of personal information to serve “targeted advertising” under certain privacy laws.",
+   "note": "Ad sharing may be sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "signal",
+   "model_label": "pledges_not_to_sell",
+   "model_reason_code": "forward_broad_unqualified",
+   "doc": "privacy",
+   "section": "privacy-of-user-data",
+   "quote": "Signal does not sell, rent or monetize your personal data or content in any way – ever.",
+   "note": "Universal no-sale promise.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "slack",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "qualified_forward",
+   "doc": "privacy",
+   "section": "your-california-privacy-rights",
+   "quote": "Slack does not sell (as such term is defined in the CCPA or otherwise) the personal information we collect (and will not sell it without providing a right to opt out).",
+   "note": "Forward pledge qualified by opt-out right.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "snapchat",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "for-the-purposes-of-a-merger-or-acquisition",
+   "quote": "If we were to sell or negotiate to sell our business to a buyer or possible buyer, we may transfer your information to a successor or affiliate as part of that transaction.",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "sonos",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "u-s-state-specific-rights-2",
+   "quote": "Sonos does not sell personal data to third parties for monetary compensation, as defined by Virginia and Utah laws and therefore does not offer this opt-out right to residents of Virginia or Utah.",
+   "note": "Narrow, state-law-specific no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "sony",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "southwest",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "beginning",
+   "quote": "To request that we not sell or share your personal information to third parties for valuable consideration, please click Do Not Sell or Share My Personal Information",
+   "note": "Only an opt-out procedure appears.",
+   "quote_raw_exact": false,
+   "quote_status": "dropped_unverified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "spotify",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "purchasers-of-our-business",
+   "quote": "If we were to sell or negotiate to sell any part of our business to a buyer or possible buyer.",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "starbucks",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "13-your-privacy-choices-rights",
+   "quote": "may be deemed a “sale” or “sharing” for targeted advertising purposes under applicable privacy laws.",
+   "note": "Ad sharing may be deemed sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "steam",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "5-who-has-access-to-data",
+   "quote": "Valve does not sell Personal Data.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "strava",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "partners",
+   "quote": "You can opt out of us sharing your personal information for third-party targeted advertising through the “Do Not Share My Personal Information” link on our website or the “Personal Information Sharing” setting in the app.",
+   "note": "Only opt-out of ad sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "health information only (narrow), not opt_out_only",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "t-mobile",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "how-we-share-data",
+   "quote": "Who we share this data with for targeted advertising or sell data to",
+   "note": "Table expressly contemplates selling data.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "target",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "colorado-residents-additional-information",
+   "quote": "Target uses your personal information for targeted advertising and \"sells” (as defined by state law) personal information.",
+   "note": "Explicitly admits targeted-advertising sales.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "telegram",
+   "model_label": "silent_on_data_sale",
+   "model_reason_code": "silent",
+   "doc": null,
+   "section": null,
+   "quote": null,
+   "note": "No data-sale statement located.",
+   "quote_raw_exact": false,
+   "quote_status": "none_silent",
+   "final_label": "silent_on_data_sale"
+  },
+  {
+   "site": "temu",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "how-and-why-we-share-your-information-2",
+   "quote": "While Temu shares your personal information for the purposes of targeted advertising, which may be considered a “sale” under applicable U.S. state privacy laws",
+   "note": "Targeted advertising may be sale.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "the-new-york-times",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "iii-do-not-sell-or-share-my-personal-information-2",
+   "quote": "If you’re a California resident, you have a right to opt-out from the “sale” or “sharing” of your personal information with third parties who are not our service providers",
+   "note": "Only an opt-out right appears.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "the-washington-post",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "opt-out-of-sale-of-personal-information-or-sharing",
+   "quote": "This activity is known as “sharing” or processing your personal information for targeted ads and may be considered “selling” your personal information under applicable law.",
+   "note": "Ad activity may be selling.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "tiktok",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "how-we-share-your-information",
+   "quote": "we do not sell your personal information or share your personal information with third parties for purposes of cross-context behavioral advertising where restricted by applicable law",
+   "note": "Qualified present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "tinder",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "opt_out_only",
+   "doc": "privacy",
+   "section": "opt-out-of-targeted-advertising-sales-and-sharing",
+   "quote": "If you live in the United States, you may opt out of activities that may fall under the legal definitions of “targeted advertising,” “sales,” or “sharing” under applicable laws, if we use your data for such purposes.",
+   "note": "Only an opt-out right appears.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "twitch",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "when-twitch-discloses-personal-information",
+   "quote": "Twitch is not in the business of selling our users’ personal information to others.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "uber",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "5-for-legal-reasons-or-in-the-event-of-a-claim-or-dispute",
+   "quote": "We may also share data with others in connection with, or during negotiations of, any merger, sale of company assets, consolidation or restructuring, financing, or acquisition of all or a portion of our business by or into another company.",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "phone number only (narrow), not business_transfer_only",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "venmo",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "california-consumer-privacy-act-notice",
+   "quote": "We do not sell or share your Personal Information, including any Sensitive Personal Information.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "verizon",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "sale-and-sharing-of-personal-information",
+   "quote": "we sell or share personal information with social media networks and advertising technology companies",
+   "note": "Explicitly admits selling data.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "reason_code_audit_note": "Maine broadband / consent-qualified; label correct",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "walgreens",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "narrow_or_statutory",
+   "doc": "privacy",
+   "section": "online-privacy-and-security-policy",
+   "quote": "We don't sell your pharmacy information.",
+   "note": "Pledge limited to pharmacy information.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "walmart",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "admits_or_reserves_sale",
+   "doc": "privacy",
+   "section": "sale-and-sharing-of-personal-information",
+   "quote": "We may sell or share personal information with third parties for various purposes including cross-context behavioral advertising or sharing among Walmart-affiliated entities.",
+   "note": "Reserves sale and sharing.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "whatsapp",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "business_transfer_only",
+   "doc": "privacy",
+   "section": "assignment-change-of-control-and-transfer",
+   "quote": "In the event that we are involved in a merger, acquisition, restructuring, bankruptcy, or sale of all or some of our assets, we will share your information with the successor entities or new owners in connection with the transaction in accordance with applicable data protection laws.",
+   "note": "Sale only in business-transfer context.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "wikipedia",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "introduction-2",
+   "quote": "We do not rent or sell your Personal Information to third parties.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "audit_label": "pledges_not_to_sell",
+   "audit_reason_code": "forward_broad_unqualified",
+   "audit_doc": "privacy",
+   "audit_quote": "Never selling your information or sharing it with third parties for marketing purposes.",
+   "audit_note": "Model cited a present-tense clause and missed the 'We are committed to:' list. Committed-to-never-selling is a forward broad pledge under the frozen edges; 'for marketing purposes' attaches to the sharing limb on the natural reading. Borderline grammar, flagged.",
+   "audit_quote_raw_exact": true,
+   "final_label": "pledges_not_to_sell"
+  },
+  {
+   "site": "x",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "6-1-we-have-specific-legal-bases-to-use-your-inf",
+   "quote": "And no, we don’t sell your personal information.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "youtube",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "u-s-state-law-requirements",
+   "quote": "Google does not sell your personal information.",
+   "note": "Present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  },
+  {
+   "site": "zoom",
+   "model_label": "no_such_pledge_found",
+   "model_reason_code": "present_tense_only",
+   "doc": "privacy",
+   "section": "california-other-u-s-state-privacy-rights-2",
+   "quote": "We do not sell your personal data governed by this Privacy Statement in the conventional sense.",
+   "note": "Qualified present-tense no-sale statement.",
+   "quote_raw_exact": true,
+   "quote_status": "verified",
+   "final_label": "no_such_pledge_found"
+  }
+ ]
+}

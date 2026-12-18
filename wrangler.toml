@@ -1,0 +1,34 @@
+name = "the-fine-print"
+main = "worker/worker.js"
+compatibility_date = "2026-12-01"
+# Preserve dashboard-configured variables on deploy. Secrets are preserved by
+# Wrangler regardless; non-secret config below stays the source of truth.
+keep_vars = true
+[assets]
+directory = "./site"
+binding = "ASSETS"
+run_worker_first = ["/api/live-ask", "/api/live-ask-status", "/api/live-stats", "/api/policy-draft", "/api/policy-score"]
+[vars]
+APP_KIND = "fine-print"
+CORPUS_ASSET = "/corpus.txt.gz"
+DAILY_CAP = "10"
+# Secrets (wrangler secret put): SUBQ_API_KEY, JUDGE_CODE (judges), TOOL_CODE (owner/admin+stats)
+# Code values live only as Cloudflare secrets, never in this repo.
+[[kv_namespaces]]
+binding = "RATE_KV"
+id = "80d783a2616e463781bfb0735c0e151f"
+
+# Live Ask queue: one Durable Object per app holds submitted jobs and runs
+# one whole-corpus pass at a time from its alarm, so a browser disconnect
+# cannot lose a question and passes in this Worker never overlap. The
+# migration below creates it on deploy; no resource to pre-create.
+[[durable_objects.bindings]]
+name = "LIVE_ASK_JOBS"
+class_name = "LiveAskJobs"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LiveAskJobs"]
+
+[observability]
+enabled = true

@@ -1,0 +1,438 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fine Print — You agreed to WHAT?</title><link rel="icon" href="assets/favicon.svg"><style>
+:root{--ink:#0B1026;--ind:#232A63;--ind2:#171D47;--teal:#12D6C5;--cyan:#35B6FF;--coral:#FF6B5E;--amber:#FFC53D;--lav:#C9CEFF;--bg:#EEF1FF;--card:#fff;--mut:#5A6085;--line:#D9DDF5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.5 "Avenir Next",Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:#141833}
+h1,h2,h3{line-height:.98;letter-spacing:-.035em;margin:0}h2{font-size:clamp(34px,5vw,58px);font-weight:950}h3{font-size:23px;font-weight:900}
+a{color:#2450C8}.subq{font-weight:950;text-decoration-thickness:2px;text-underline-offset:3px}.hero .subq,.dark .subq,.pagehead .subq,footer .subq{color:var(--teal)}button,select,input{font:inherit}button{cursor:pointer}.wrap{max-width:1220px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,16,38,.94);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff22}
+.navin{display:flex;align-items:center;gap:18px;height:72px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:950;font-size:20px;letter-spacing:-.03em;white-space:nowrap}
+.brand img{width:44px;height:44px}.brand em{color:var(--amber);font-style:normal}.tabs{display:flex;gap:6px;margin-left:auto;background:#ffffff14;padding:5px;border-radius:999px}
+.tabs a{color:#DDE2FF;text-decoration:none;font-weight:800;padding:9px 16px;border-radius:999px;white-space:nowrap}.tabs a.on{background:var(--teal);color:var(--ink)}
+.proofbtn{border:2px solid var(--amber);color:var(--amber)!important;background:transparent;border-radius:999px;padding:8px 14px;font-weight:900;text-decoration:none;white-space:nowrap}
+.view{display:none}.view.on{display:block;animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.hero{background:radial-gradient(700px 420px at 82% 15%,#3152C9 0,transparent 65%),radial-gradient(520px 360px at 8% 95%,#0B6E6A 0,transparent 62%),linear-gradient(135deg,#0B1026,#1B2260 62%,#2B1B5E);color:#fff;overflow:hidden}
+.herogrid{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;align-items:center;padding:54px 0 38px;min-height:560px}
+.kick{display:inline-flex;gap:8px;align-items:center;background:#ffffff16;border:1px solid #ffffff2a;padding:7px 12px;border-radius:999px;font-weight:900;font-size:13px;color:var(--teal);letter-spacing:.08em}
+h1{font-size:clamp(54px,7vw,98px);font-weight:1000;margin:18px 0}h1 .hl{background:linear-gradient(transparent 58%,var(--amber) 58%,var(--amber) 92%,transparent 92%);color:#fff;padding:0 .05em}
+h1 .ast{color:var(--coral);display:inline-block;animation:spin 7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.lede{font-size:clamp(19px,2.4vw,25px);color:#DDE2FF;max-width:560px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;border:0;text-decoration:none;font-weight:950;padding:16px 22px;border-radius:18px;font-size:17px;transition:.18s}
+.btn:hover{transform:translateY(-3px) rotate(-.5deg)}.bteal{background:var(--teal);color:var(--ink);box-shadow:0 12px 30px #12d6c544}.bcoral{background:var(--coral);color:var(--ink);box-shadow:0 12px 30px #ff6b5e44}
+.bghost{background:#fff;color:var(--ink);border:2px solid var(--line)}.bsmall{padding:11px 16px;border-radius:14px;font-size:15px}
+.heroart{width:100%;filter:drop-shadow(0 28px 50px #0007);animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(.6deg)}}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0 0 34px}.stat{background:#ffffff12;border:1px solid #ffffff22;border-radius:20px;padding:16px}
+.stat b{font-size:32px;letter-spacing:-.04em;display:block}.stat span{color:#BFC7F2;font-size:13px;font-weight:800}.stat:nth-child(1) b{color:var(--teal)}.stat:nth-child(2) b{color:var(--cyan)}.stat:nth-child(3) b{color:var(--amber)}.stat:nth-child(4) b{color:#FF8FAB}.stat:nth-child(5) b{color:var(--coral)}
+section{padding:64px 0}.eyebrow{font-weight:1000;letter-spacing:.13em;font-size:12px;color:#2450C8;margin-bottom:12px}.sub{color:var(--mut);font-size:18px;max-width:680px}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}.path{border-radius:30px;overflow:hidden;color:#fff;text-decoration:none;position:relative;min-height:390px;display:flex;flex-direction:column;transition:.2s}
+.path:hover{transform:translateY(-6px) rotate(-.4deg)}.path img{width:100%;height:230px;object-fit:cover}.path .in{padding:24px}.path h3{font-size:36px}.path p{color:#DDE2FF;margin:8px 0 0}.p1{background:var(--ind)}.p2{background:#4A1E5C}
+.arrow{position:absolute;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--amber);color:var(--ink);font-size:26px;font-weight:1000}
+.dark{background:var(--ink);color:#fff}.dark .sub{color:#BFC7F2}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 12px 34px #232a6312}.dark .card{background:#171D47;border-color:#ffffff1f;color:#fff;box-shadow:none}
+.tag{display:inline-block;padding:5px 10px;border-radius:999px;background:#FFF0C2;color:#6B4A00;font-size:12px;font-weight:1000;letter-spacing:.06em}.tag.t{background:#CFF8F2;color:#04554D}.tag.c{background:#FFE0DC;color:#7A1E15}
+.bigplain{font-size:27px;line-height:1.18;font-weight:900;letter-spacing:-.025em;margin:16px 0}.vsline{display:flex;align-items:center;gap:12px;color:var(--amber);font-weight:1000}.vsline:before,.vsline:after{content:"";height:2px;background:#ffffff2a;flex:1}
+details{margin-top:16px}summary{cursor:pointer;font-weight:900;color:#2450C8}.dark summary{color:var(--teal)}blockquote{margin:12px 0;padding:12px 14px;border-left:5px solid var(--amber);background:#FFF8E1;border-radius:0 14px 14px 0;font-size:14px;color:#33385E}
+.face{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:20px}.fighter{border:3px solid var(--line);background:#fff;border-radius:24px;padding:22px 14px;text-align:center;transition:.15s;color:#141833}
+.fighter:hover{transform:scale(1.03) rotate(-1deg);border-color:var(--coral)}.fighter .face-ast{font-size:46px}.fighter b{font-size:22px;display:block}.fighter .sc{font-size:48px;font-weight:1000;letter-spacing:-.05em}
+.vsbadge{width:64px;height:64px;border-radius:50%;background:var(--amber);display:grid;place-items:center;font-weight:1000;font-size:22px;color:var(--ink);transform:rotate(-8deg)}
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:14px;align-items:end;margin-top:30px}.pod{border-radius:26px 26px 10px 10px;padding:22px;text-align:center;color:var(--ink)}
+.pod .n{font-size:64px;font-weight:1000;letter-spacing:-.06em}.pod b{font-size:20px}.shame{display:grid;gap:10px;margin-top:22px}.shamerow{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:13px 16px}
+.rankno{width:38px;height:38px;border-radius:50%;background:#FFE0DC;display:grid;place-items:center;font-weight:1000}
+.pagehead{background:linear-gradient(120deg,var(--ink),var(--ind) 65%,#0B5E63);color:#fff;padding:42px 0 30px}.pagehead h2{font-size:clamp(42px,6vw,72px)}
+.subtabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.subtabs button{border:0;padding:11px 18px;border-radius:999px;background:#ffffff1a;color:#DDE2FF;font-weight:900}.subtabs button.on{background:var(--amber);color:var(--ink)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0}select,input[type=search],input[type=text],input[type=date]{border:2px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff}
+.bar{display:grid;grid-template-columns:190px 1fr 108px;gap:14px;align-items:center;padding:7px 0}.bar b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rankrow{margin:0;border-bottom:1px solid #EEF1FF}.rankrow>summary{list-style:none;color:inherit;border-radius:12px}.rankrow>summary::-webkit-details-marker{display:none}.rankrow>summary:hover{background:#F5F6FF}.rankdetail{padding:2px 8px 18px}
+.track{height:22px;background:#E0E4F8;border-radius:999px;overflow:hidden}.fill{height:100%;border-radius:999px;transition:width .5s cubic-bezier(.2,.9,.2,1)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}.score{font-size:62px;font-weight:1000;letter-spacing:-.06em;line-height:1}
+.dots{display:grid;gap:7px;margin:16px 0}.dotrow{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:750}.pill{padding:3px 9px;border-radius:999px;font-size:12px;font-weight:1000}
+.l2{background:#CFF8F2;color:#04554D}.l1{background:#FFF0C2;color:#6B4A00}.l0{background:#FFE0DC;color:#7A1E15}.lnull{background:#E6E8F5;color:#5A6085}
+.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{background:var(--ind);color:#fff;border-radius:999px;padding:7px 8px 7px 13px;font-weight:850}.chip button{border:0;background:#ffffff2a;color:#fff;border-radius:50%;width:24px;height:24px}
+.picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:5px;max-height:210px;overflow:auto;padding:12px;background:#F5F6FF;border-radius:18px;margin:14px 0}
+.qcard{cursor:pointer}.qcard:hover{transform:translateY(-4px) rotate(-.5deg)}.qcard{transition:.18s}
+.wizard{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.progress{height:14px;background:#DDE2F7;border-radius:999px;overflow:hidden;margin:18px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--cyan),var(--coral));transition:.35s}
+.opts{display:grid;gap:12px;margin-top:20px}.opt{text-align:left;border:3px solid var(--line);background:#fff;border-radius:22px;padding:18px;display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;transition:.15s}
+.opt:hover{transform:translateX(5px)}.opt.on{border-color:var(--teal);background:#E9FFFB;box-shadow:0 10px 26px #12d6c533}.opt .ico{font-size:32px}.opt b{font-size:18px}.opt small{display:block;color:var(--mut);margin-top:3px}
+.scorebox{position:sticky;top:92px;background:var(--ink);color:#fff;border-radius:28px;padding:22px;overflow:hidden}.scorebox .mut{color:#BFC7F2}.scorebox .n{font-size:82px;font-weight:1000;letter-spacing:-.07em;line-height:.9;color:var(--teal)}
+.meter{height:14px;background:#ffffff22;border-radius:999px;overflow:hidden;margin:14px 0}.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--coral),var(--amber),var(--teal))}
+.field{display:grid;gap:6px;margin:14px 0}.field label{font-weight:900}.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.check{background:#F5F6FF;border-radius:14px;padding:11px}
+.doc{background:#fff;border-radius:8px 28px 28px 8px;border-left:10px solid var(--amber);padding:30px;box-shadow:0 18px 44px #232a6322}.doc h3{margin:24px 0 6px}
+footer{background:var(--ink);color:#BFC7F2;padding:38px 0}.mut{color:var(--mut)}.dark .mut{color:#BFC7F2}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.toast{font-weight:900;color:#06756B}
+textarea,input[type=password]{border:2px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff;font:inherit;width:100%}
+.doc textarea{margin-top:10px;line-height:1.55}.stale{background:#FFF0C2;border-color:var(--amber);margin-top:16px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.proofcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 8px}.proofcard{background:#171D47;border:1px solid #ffffff1f;border-radius:26px;padding:24px}
+.proofcard .n{font-size:54px;font-weight:1000;letter-spacing:-.05em;line-height:1;margin:14px 0 8px}.proofcard p{color:#DDE2FF;margin:6px 0}.proofcard .fine{color:#BFC7F2;font-size:14px}
+.cenrow{display:grid;grid-template-columns:170px 150px 1fr;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line);align-items:start}.cenrow blockquote{margin:0}.censuscards .proofcard{background:var(--ink)}
+@media(max-width:850px){.cenrow{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}@media(max-width:850px){.herogrid,.paths,.grid2,.wizard,.proofcards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.proofbtn{padding:6px 10px;font-size:13px}.brand span{display:none}
+.wrap{padding:0 12px}.navin{gap:8px}.brand img{width:36px;height:36px}.tabs{gap:2px;padding:4px}.tabs a{padding:8px 9px;font-size:13px}
+.herogrid{padding-top:34px;min-height:0}.bar{grid-template-columns:112px 1fr 86px}.scorebox{position:static;order:1;padding:18px}.scorebox .n{font-size:52px}.podium{grid-template-columns:1fr}.checks{grid-template-columns:1fr}section{padding:44px 0}}
+</style></head><body>
+<nav><div class="wrap navin"><a class="brand" href="#home"><img src="assets/logo.svg" alt=""><span>The Fine Print<em>*</em></span></a>
+<div class="tabs" id="tabs"><a href="#home" data-r="home">Home</a><a href="#ask" data-r="ask">💬 Ask a question</a><a href="#see" data-r="see">📚 Browse the policies</a><a href="#build" data-r="build">✏️ Build yours</a></div>
+<a class="proofbtn" href="#how">How it works</a></div></nav>
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+<header class="hero"><div class="wrap"><div class="herogrid"><div>
+<div class="kick">✳ ASTERISK INCLUDED</div><h1>You agreed<br>to <span class="hl">WHAT?</span><span class="ast">*</span></h1>
+<p class="lede">The policies from 95 companies, read whole — all 174 documents in one <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> context. Ask a question, spot the contradictions, and check every quote word for word.</p>
+<div class="btns"><a class="btn bteal" href="#ask">💬 Ask a question</a><a class="btn bghost" href="#see">📚 Browse the policies</a><a class="btn bcoral" href="#build">✏️ Build yours</a></div><p style="color:#BFC7F2;font-weight:800;margin:18px 0 0">Built with <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">Subquadratic</a>’s 4M-token-context Savant + Snap.</p></div>
+<img class="heroart" src="assets/hero.svg" alt="Asterisk mascot highlighting a mountain of policies"></div>
+<div class="stats">
+<div class="stat"><b>95</b><span>companies covered</span></div><div class="stat"><b>174</b><span>policies, read whole</span></div>
+<div class="stat"><b>8 · 76 · 11</b><span>census: pledge / no such pledge / silent</span></div><div class="stat"><b>2,200,526</b><span>tokens, one census context</span></div>
+<div class="stat"><b>7</b><span>contradiction pairs, quotes checked</span></div></div></div></header>
+
+<section id="leadpair"><div class="wrap"><div class="eyebrow">ONE POLICY · TWO PASSAGES ✳</div>
+<h2>One policy,<br>arguing with itself.</h2>
+<p class="sub" style="max-width:820px">Bumble's privacy policy, in its own words — a promise in one section, a disclosure in another. Both quotes are exact, checked word for word against the snapshot.</p>
+<div id="leadpairbody"></div>
+<div class="card" style="margin-top:20px"><p style="margin:0"><b>Two different reads.</b> <b>(A)</b> A contradiction pair lives inside one company's policy: reading that one policy whole is what puts the two passages side by side. <b>(B)</b> A corpus-wide question — the census, the exceptions, the comparisons — is read across all 174 documents from 95 companies in one context. The pair above is (A). The census below is (B).</p></div>
+</div></section>
+
+<section id="census"><div class="wrap"><div class="eyebrow">ONE QUESTION · EVERY COMPANY GETS A ROW ✳</div>
+<h2>Who pledges never<br>to sell your data?</h2>
+<p class="sub" style="max-width:820px">We asked one question of all 174 documents in one 2,200,526-token <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> context, with the rules fixed and hashed before the run: who pledges, in forward-looking words, never to sell your personal data? The model found 7 pledges, every quote exact; a deterministic audit of all 1,751 sell/sale occurrences corrected 2 rows.</p>
+<div class="proofcards censuscards">
+<div class="proofcard"><span class="tag t">PLEDGE, IN THESE SNAPSHOTS</span><div class="n" style="color:var(--teal)">8</div><p>BBC, Facebook, Fitbit, Instagram, Nintendo, PlayStation, Signal, Wikipedia.</p><p class="fine">Facebook and Instagram share identical wording — two sites, not independent corroboration.</p></div>
+<div class="proofcard"><span class="tag">NO SUCH PLEDGE FOUND</span><div class="n" style="color:var(--amber)">76</div><p>Present tense, qualified, narrow, opt-out, or sale language — not a forward-looking never-sell pledge.</p><p class="fine">5 model quotes failed the exact-quote check and are flagged, never used as evidence.</p></div>
+<div class="proofcard"><span class="tag c">SILENT ON DATA SALE</span><div class="n" style="color:var(--coral)">11</div><p>In these snapshots. Silence is a corpus limit, not a virtue.</p></div>
+</div>
+<details id="censusdetail"><summary>Open every company's row — quotes, corrections and dropped quotes</summary>
+<div class="controls"><input type="search" id="cenq" aria-label="Search census companies" placeholder="🔎 Search companies…" style="flex:1;min-width:200px" oninput="renderCensus()">
+<select id="cenf" aria-label="Filter census result" onchange="renderCensus()"><option value="">All companies</option><option value="pledges_not_to_sell">8 pledges</option><option value="no_such_pledge_found">76 no such pledge</option><option value="silent_on_data_sale">11 silent</option></select><b id="cencount"></b></div>
+<div class="card" id="censusrows"></div></details>
+<details><summary>What the census covers — and how each row was checked</summary><p>The texts as collected, not behaviour, current policy or legal effect. One model pass, then a follow-up check of every sell/sale-word candidate; there was no human audit. A pledge in other wording could be missed: the model itself found PlayStation’s money-for-sharing clause, which the word audit could not screen for. Wikipedia’s grammar, PlayStation and Signal’s “ever” are judgment calls, flagged in the data. Keyword search can miss a lot. A tuned retriever would likely find more, and no search that returns only a few chunks can show what the rest do not say. Quote-verified means the words are exact in the snapshot; it does not verify the classification.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="eyebrow">BUILD YOURS</div><h2>Can your policy<br>beat Signal?</h2>
+<p class="sub">Signal leads the board at 93/100. Draft your own policy from your choices and your own words, review every line, then score only the version you approved.</p>
+<div class="paths" style="grid-template-columns:1fr">
+<a class="path p2" href="#build"><img src="assets/builder.svg" alt=""><div class="in"><span class="tag">BUILD YOURS</span><h3>Draft it. Review it. Score it.</h3><p>Your stances, your words — scored on the same rubric as every company here.</p></div><span class="arrow">→</span></a>
+</div></div></section>
+
+<section class="dark"><div class="wrap"><div class="eyebrow" style="color:var(--amber)">YOU AGREED TO WHAT?</div><h2>A gotcha 🎲</h2>
+<div class="grid2" style="margin-top:28px"><div class="card" id="gotcha"></div>
+<div class="card"><span class="tag c">GUESS WHO SCORES WORSE?</span><div id="faceoff"></div></div></div>
+<div class="card" style="margin-top:22px" id="surprise"></div></div></section>
+
+<section><div class="wrap"><div class="eyebrow">RARE GOOD GUYS</div><h2>The podium 🏆</h2><p class="sub">Policy language, not behaviour. Unknowns are excluded from scores, so coverage rides with every score — Signal’s 93 is 5/6 evidenced (AI training unknown, excluded), not a perfect six. Fill every unknown in the 86-company default view worst- or best-case and Signal still leads (81–94; no rival’s best case passes its worst). Read the clauses first; the overall score is only a guide.</p><div class="podium" id="podium"></div>
+<div style="margin-top:52px"><div class="eyebrow" style="color:#C23B2E">HALL OF SHAME</div><h2>…and the basement 🕳️</h2><p class="sub">Lowest scores with at least 4 of 6 metrics evidenced. Unknowns are excluded, so coverage rides with every score. Policy language, not behaviour.</p><div class="shame" id="shame"></div></div>
+</div></section>
+
+
+</div>
+
+<!-- SEE -->
+<div class="view" id="v-see"><header class="pagehead"><div class="wrap"><span class="tag t">📚 BROWSE THE POLICIES</span><h2 style="margin-top:14px">The leaderboard<br>nobody wanted.</h2><p style="color:#DDE2FF;font-size:18px">Coverage: 174 policies from 95 companies, read in one <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> context. __CMP_SCORED__ metric scores, every one backed by a quote checked word for word.</p>
+<div class="subtabs" id="subtabs"></div></div></header><section style="padding-top:34px"><div class="wrap" id="seebody"></div></section></div>
+
+<!-- ASK -->
+<div class="view" id="v-ask"><header class="pagehead"><div class="wrap"><span class="tag t">💬 ASK A QUESTION</span><h2 style="margin-top:14px">Ask the whole<br>library at once.</h2><p style="color:#DDE2FF;font-size:18px">Your question is read against all 174 documents from 95 companies in one <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> context. Every quote in the answer is checked word for word before it is shown; quotes that fail are dropped and counted.</p></div></header>
+<section style="padding-top:34px"><div class="wrap">
+__ASK_PANEL__
+<div id="askbody" style="margin-top:28px"></div>
+</div></section></div>
+
+<!-- HOW -->
+<div class="view" id="v-how"><header class="pagehead"><div class="wrap"><span class="tag t">HOW IT WORKS</span><h2 style="margin-top:14px">One context.<br>Every quote checked.</h2><p style="color:#DDE2FF;font-size:18px">The story first, then the receipts: how whole-corpus reading works, how it compared with search, and the numbers behind every claim on this site.</p></div></header>
+<section style="padding-top:34px"><div class="wrap"><div class="eyebrow">THE STORY ✳</div>
+<h2>Watch: you agreed<br>to WHAT?</h2>
+<video controls preload="metadata" playsinline src="video/fine-print-story.mp4" style="width:100%;border-radius:26px;margin-top:26px;box-shadow:0 18px 44px #232a6322;background:#0B1026"></video>
+</div></section>
+<section class="dark" id="proof"><div class="wrap"><div class="eyebrow" style="color:var(--teal)">THE PROOF</div>
+<h2>Why one context?<br>Receipts, both ways.</h2><p class="sub"><a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> holds all 174 documents in one 4M-token context for whole-corpus questions. Code checks every quote used as evidence word for word. <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Snap</a> bands show on contradiction cards; Snap risk shows on Ask receipts. Unverified? Dropped as evidence, flagged.</p>
+<div class="proofcards">
+<div class="proofcard"><span class="tag t">ONE READ · CENSUS</span><div class="n" style="color:var(--teal)">95/95</div><p><b>companies got a row</b> — 2,200,526 prompt tokens, rules frozen and hashed first. Model 7 pledges; audit corrected 2 rows: 8 / 76 / 11.</p><p class="fine">Exceptions too: 60/61 cited clauses exact in one 2,199,506-token pass, not every clause in the corpus.</p></div>
+<div class="proofcard"><span class="tag c">THE SEARCH TEST</span><div class="n" style="color:var(--coral)">0/8</div><p><b>of the 8 census pledge companies were in the same TF-IDF top-40 chunks</b>. On exceptions it recalled 25/60 services, 18/60 quotes, 0/5 capped pledges.</p><p class="fine">Fair is fair: retrieval also produced 50 verified findings, including 25 extra verified sites outside the capped reference.</p></div>
+<div class="proofcard"><span class="tag">NEW QUESTION</span><div class="n" style="color:var(--amber)">8/8</div><p><b>quotes exact</b> on AI training over your uploads — 2,199,057 prompt tokens, one pass.</p><p class="fine">A new question asked on this site on Dec 16 also returned 8 exact quotes, 0 dropped — 2,053,520 prompt tokens.</p></div>
+</div>
+<details><summary>The retrieval test, in full</summary><p>Generous TF-IDF retrieval: 40 chunks per question (~60,000 characters) from 8,042 chunks of 1,500 characters with 200 overlap, hand-written clause-vocabulary queries, same model, questions, limits and quote check; 75,571 prompt tokens in total. Only 27/60 reference quotes were even verbatim in the retrieved chunks — search could not use quotes it never returned. It returned 50 verified findings with 0 unsupported dropped, including those 25 extra sites, so 25/60 measures recall against that capped reference. TF-IDF is not a tuned embedding-and-reranker stack; tuned embeddings may do better. The “most extreme” question is subjective: retrieval recalled 0/7 of the reference but found 8 other verified clauses. Excluding it, recall is 25/53 services and 18/53 quotes. Search that returns only a few chunks cannot show what the rest do not say. Checking the same TF-IDF chunks for the census, the top 40 contained 0 of the 8 pledge companies and 0 pledge quotes.</p></details>
+<details><summary>Receipts &amp; method</summary><p>Preset whole-corpus questions: 2,284,942–2,284,948 prompt tokens each in Savant's 4M window (37 proposed → 36 verified → 35 displayed). Contradictions: 2,199,211 prompt tokens; 13 proposed → 11 with both quotes verified → 7 published after the Snap review — model judgment, quotes are the evidence. Exceptions: 2,199,506. Recorded novel question: 2,199,057. __CMP_RECEIPTS__ Unknowns are excluded from score denominators, so silence can flatter a score — coverage is shown everywhere. Policy language, not behaviour or a security audit. A checked quote means the exact words are in the snapshot; the classification is the model's. Contradiction pairs live inside one company. Census: 2,200,526 prompt tokens. Corpus collected Dec 12, 2026. Spot an error? Open a repository issue. You can also ask a new question on the Ask page; its quotes are checked word for word before they are shown.</p></details>
+<div class="btns" style="margin-top:22px"><a class="btn bteal bsmall" href="#see/contradictions">See 7 contradiction pairs</a><a class="btn bghost bsmall" href="#ask">Verified questions</a><a class="btn bghost bsmall" href="https://subq.ai" target="_blank" rel="noopener">Meet SubQ ↗</a></div>
+</div></section>
+</div>
+
+<!-- BUILD -->
+<div class="view" id="v-build"><header class="pagehead" style="background:linear-gradient(120deg,#2B103E,#4A1E5C 60%,#7A2545)"><div class="wrap">
+<span class="tag">✏️ BUILD YOURS</span><h2 style="margin-top:14px">Can you beat Signal? 😏</h2><p style="color:#E5D7FF;font-size:18px">The messaging app has the best score we found: 93/100. Pick your stances and add your own words. Review and edit a draft, then score only the version you approved. With an access code, Savant drafts from your choices and words; you can also start from standard clauses without a code.</p></div></header>
+<section style="padding-top:34px"><div class="wrap"><div class="wizard"><div id="wiz"></div><aside class="scorebox" id="scorebox"></aside></div>
+<p class="mut" style="margin-top:22px">Starting draft, not legal advice. It must match what you actually do — then get a lawyer.</p></div></section></div>
+</main>
+<footer><div class="wrap row"><img src="assets/logo.svg" width="38" alt=""><b style="color:#fff">The Fine Print*</b><span>*The asterisk is the product.</span><a href="#how" style="color:var(--amber);font-weight:900">How it works</a><span>Corrections via repository issues</span><span style="margin-left:auto">Built with <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant + Snap</a> by <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">Subquadratic</a></span></div></footer>
+<script>
+const DATA=__DATA__, CONTRA=__CONTRA__, ASKS=__ASKS__, CENSUS=__CENSUS__, FUNNEL=__FUNNEL__;
+const M={monetization:"Selling & ads",tracking:"Tracking",ai_training:"AI training",retention:"Retention",controls:"Your controls",content_license:"Your content"};
+const W0={monetization:2,tracking:2,ai_training:1,retention:1,controls:1,content_license:1};
+let weights={...W0};
+const ALL=Object.keys(DATA.names).sort((a,b)=>DATA.names[a].localeCompare(DATA.names[b]));
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const name=s=>DATA.names[s]||s;
+function score(s,w=weights){let a=0,b=0,n=0,na=0;for(let k in M){let v=DATA.sites[s][k];if(v.applicability==="not_applicable")na++;if(v.level!==null){n++;a+=v.level*w[k];b+=2*w[k]}}return{score:b?Math.round(100*a/b):null,n,na}}
+function ranked(min=4,w=W0){return ALL.map(s=>[s,score(s,w)]).filter(([,x])=>x.n>=min&&x.score!==null).sort((a,b)=>b[1].score-a[1].score)}
+function color(n){return n>=60?"linear-gradient(90deg,#12D6C5,#35B6FF)":n>=40?"linear-gradient(90deg,#FFC53D,#FF8A3D)":"linear-gradient(90deg,#FF6B5E,#D63B6B)"}
+function evidence(s,k){let v=DATA.sites[s][k];return v.quote?`<blockquote>“${esc(v.quote)}”<br><a href="${esc(v.source_url)}" target="_blank" rel="noopener">Source · ${esc(v.doc)} ↗</a></blockquote>`:`<p class="mut">${esc(v.why)}</p>`}
+function metricLabel(v){return v.level!==null?["😈 Invasive","😐 Mixed","😇 Protective"][v.level]:v.applicability==="not_applicable"?"N/A":"🤷 Unknown"}
+function receipts(s){return Object.keys(M).map(k=>{let v=DATA.sites[s][k];return `<p><b>${M[k]}.</b> <span class="pill l${v.level}">${metricLabel(v)}</span> ${esc(v.why)}</p>${v.quote?evidence(s,k):""}`}).join("")+`<p class="mut">Documents: ${esc(DATA.docs[s].join(" + "))}</p>`}
+
+
+const CENL={pledges_not_to_sell:["😇 Pledge","l2"],no_such_pledge_found:["No such pledge","l1"],silent_on_data_sale:["🤷 Silent","lnull"]};
+function renderCensus(){let q=($("cenq")?.value||"").toLowerCase(),f=$("cenf")?.value||"";
+ let rows=CENSUS.filter(r=>(!f||r.final===f)&&name(r.site).toLowerCase().includes(q));
+ $("cencount").textContent=rows.length+" rows";
+ $("censusrows").innerHTML=(()=>{let rowHTML=r=>`<div class="cenrow"><b>${esc(name(r.site))}</b><span><span class="pill ${CENL[r.final][1]}">${CENL[r.final][0]}</span>${r.audit?' <span class="pill l0">audit-corrected</span>':""}</span><div>
+ ${r.status==="dropped_unverified"?`<p><b>⚠ Quote dropped, unverified — not evidence.</b> Model text: “${esc(r.quote)}”</p>`:r.quote?`<blockquote>“${esc(r.quote)}”<br><span class="mut">✓ exact in snapshot${r.doc?" · "+esc(r.doc):""}</span></blockquote>`:'<p class="mut">No data-sale statement in this snapshot.</p>'}
+ ${r.audit?`<p class="mut">Correction: model said ${esc(CENL[r.model][0])}. ${esc(r.audit_note||"")}</p>`:""}</div></div>`;
+ let kept=rows.filter(r=>r.status!=="dropped_unverified"),dropped=rows.filter(r=>r.status==="dropped_unverified");
+ return (kept.map(rowHTML).join("")||'<p class="mut">No matching row.</p>')+(dropped.length?`<details style="margin-top:14px"><summary>Rejected during verification (${dropped.length}) — quotes that failed the exact check, never used as evidence</summary>${dropped.map(rowHTML).join("")}</details>`:"")})()}
+
+// HOME fun — real data only
+let gi=0;
+function renderGotcha(){let c=CONTRA[gi%CONTRA.length];
+ $("gotcha").innerHTML=`<span class="tag">${esc(name(c.site).toUpperCase())} · ${esc(c.topic.toUpperCase())}</span>
+ <div class="bigplain">“${esc(c.a.plain)}”</div><div class="vsline">BUT ALSO…</div><div class="bigplain">“${esc(c.b.plain)}”</div>
+ <details><summary>Show me the receipts</summary><blockquote>“${esc(c.a.quote)}”<br><a href="${esc(c.a.source_url)}" target="_blank">Source ↗</a></blockquote>
+ <blockquote>“${esc(c.b.quote)}”<br><a href="${esc(c.b.source_url)}" target="_blank">Source ↗</a></blockquote><p>${esc(c.why)}</p></details>
+ <div class="row" style="margin-top:18px"><button class="btn bteal bsmall" onclick="gi++;renderGotcha()">🎲 Another gotcha</button><span class="mut">${gi%CONTRA.length+1} / 7 verified</span></div>`}
+let pair=null,streak=0,revealed=false,verdict="";
+function newPair(){let r=ranked(4);do{pair=[r[Math.floor(Math.random()*r.length)][0],r[Math.floor(Math.random()*r.length)][0]]}while(pair[0]===pair[1]||score(pair[0],W0).score===score(pair[1],W0).score);revealed=false;verdict="";renderFace()}
+function guess(s){if(revealed)return;let worse=score(pair[0],W0).score<score(pair[1],W0).score?pair[0]:pair[1];revealed=true;
+ if(s===worse){streak++;verdict=["Correct. Suspicious mind. 🕵️","Nailed it. The asterisk approves. ✳","You read policies for fun, don't you?"][streak%3]}else{streak=0;verdict="Nope! The fine print wins this round. 😈"}renderFace()}
+function renderFace(){if(!pair)pair=["google","tiktok"];
+ $("faceoff").innerHTML=`<div class="face">${pair.map((s,i)=>`${i?'<div class="vsbadge">VS</div>':''}<button class="fighter" onclick="guess('${s}')">
+ <span class="face-ast">${i?"😬":"🤨"}</span><b>${esc(name(s))}</b>${revealed?`<span class="sc">${score(s,W0).score}</span><small>${score(s,W0).n}/6 evidenced</small>`:'<small>tap the worse one</small>'}</button>`).join("")}</div>
+ <p style="min-height:28px"><b>${esc(verdict)}</b> ${streak?`🔥 streak ${streak}`:""}</p>
+ <div class="row"><button class="btn bghost bsmall" onclick="newPair()">Next face-off →</button><a href="#see/compare" style="color:var(--teal);font-weight:900">Evidence</a></div>`}
+function surprise(){let cells=[];ALL.forEach(s=>Object.keys(M).forEach(k=>{let v=DATA.sites[s][k];if(v.quote&&v.level===0)cells.push([s,k])}));
+ let [s,k]=cells[Math.floor(Math.random()*cells.length)],v=DATA.sites[s][k];
+ $("surprise").innerHTML=`<div class="row"><span class="tag c">🎰 RANDOM CLAUSE</span><b>${esc(name(s))}</b><span class="mut">${M[k]}</span>
+ <button class="btn bghost bsmall" style="margin-left:auto" onclick="surprise()">Surprise me again</button></div>
+ <div class="bigplain">${esc(v.why)}</div><details><summary>Exact clause</summary>${evidence(s,k)}</details>`}
+function renderLeadPair(){let el=$("leadpairbody");if(!el)return;let c=CONTRA.find(x=>x.site==="bumble");
+ if(!c){el.innerHTML="";return}
+ el.innerHTML=`<div class="proofcards" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+ <div class="proofcard"><span class="tag t">1 · THE PROMISE</span><p style="margin-top:12px">${esc(c.a.plain)}</p><blockquote>“${esc(c.a.quote)}”<br><span class="mut">✓ exact in snapshot · ${esc(name(c.site))} · ${esc(c.a.doc)}${c.a.section?" · "+esc(c.a.section):""}</span></blockquote></div>
+ <div class="proofcard"><span class="tag c">2 · ELSEWHERE IN THE SAME POLICY</span><p style="margin-top:12px">${esc(c.b.plain)}</p><blockquote>“${esc(c.b.quote)}”<br><span class="mut">✓ exact in snapshot · ${esc(name(c.site))} · ${esc(c.b.doc)}${c.b.section?" · "+esc(c.b.section):""}</span></blockquote></div>
+ </div>
+ <div class="btns" style="margin-top:20px"><span style="font-weight:900;align-self:center">3 · Inspect it yourself →</span><a class="btn bteal" href="#see/contradictions">🤥 This pair and all 7, with receipts</a><a class="btn bghost" href="${esc(c.a.source_url)}" target="_blank" rel="noopener">Read the original policy ↗</a></div>
+ <p class="fine" style="margin-top:12px;color:var(--mut)">A third party processes the messages the policy says it will not share with any third party. Whether it is a genuine conflict is a model judgment — the quotes are the evidence.</p>`}
+function renderHome(){renderCensus();renderLeadPair();renderGotcha();renderFace();surprise();let r=ranked(4);
+ let top=[r[1],r[0],r[2]],cols=["#C9CEFF","#12D6C5","#FFC53D"],med=["🥈","👑","🥉"];
+ $("podium").innerHTML=top.map(([s,x],i)=>`<div class="pod" style="background:${cols[i]};min-height:${i===1?270:215}px"><div style="font-size:42px">${med[i]}</div><div class="n">${x.score}</div><b>${esc(name(s))}</b><div>${x.n}/6 evidenced</div></div>`).join("");
+ $("shame").innerHTML=r.slice(-5).reverse().map(([s,x],i)=>`<div class="shamerow"><span class="rankno">${i+1}</span><b>${esc(name(s))} <span class="mut">· ${x.n}/6</span></b><b style="font-size:28px;color:#C23B2E">${x.score}</b></div>`).join("")}
+
+// SEE
+let sub="rankings",view="All",selected=["signal","facebook","google","netflix"],showAll=false,mincov="4",sortBy="best",compareQ="";
+const SUBS=[["rankings","🏁 Rankings"],["compare","⚖️ Compare"],["contradictions","🤥 Contradictions"]];
+function renderSee(){$("subtabs").innerHTML=SUBS.map(([k,l])=>`<button class="${sub===k?'on':''}" ${sub===k?'aria-current="page"':''} onclick="location.hash='#see/${k}'">${l}</button>`).join("");
+ ({rankings:seeRank,compare:seeCompare,contradictions:seeContra})[sub]()}
+function seeRank(){let presets=["All",...Object.keys(DATA.categories)];
+ $("seebody").innerHTML=`<div class="controls"><select id="preset" aria-label="Company group">${presets.map(k=>`<option ${k===view?'selected':''} value="${esc(k)}">${k==="All"?"All companies":esc(k)+" ("+DATA.categories[k].length+")"}</option>`).join("")}</select>
+ <label>Evidence ≥ <select id="mincov">${["0","3","4","5","6"].map(v=>`<option ${v===mincov?"selected":""}>${v}</option>`).join("")}</select></label>
+ <select id="sort" aria-label="Sort order">${[["best","Best first 🏆"],["worst","Worst first 🕳️"],["name","A–Z"]].map(([v,l])=>`<option value="${v}" ${v===sortBy?"selected":""}>${l}</option>`).join("")}</select>
+ <details style="margin:0"><summary>🎚️ My weights</summary><div class="card" style="margin-top:10px">${Object.keys(M).map(k=>`<label style="display:block">${M[k]} <input type="range" min="0" max="3" value="${weights[k]}" data-w="${k}"> <b>${weights[k]}</b></label>`).join("")}</div></details></div>
+ <div class="card" id="chart"></div><p class="mut">__CMP_PROVENANCE__ The count shown is who meets your evidence filter (__CMP_COMPANIES__ companies are scored at all). Policy language, not behaviour. Unknowns excluded, so silence can flatter; coverage on every row.</p>`;
+ let draw=()=>{view=$("preset").value;mincov=$("mincov").value;sortBy=$("sort").value;let pool=view==="All"?ALL:DATA.categories[view];
+  let rows=pool.map(s=>[s,score(s)]).filter(([,x])=>x.n>=+$("mincov").value&&x.score!==null);
+  rows.sort((a,b)=>$("sort").value==="name"?name(a[0]).localeCompare(name(b[0])):$("sort").value==="worst"?a[1].score-b[1].score:b[1].score-a[1].score);
+  let shown=showAll?rows:rows.slice(0,18);
+  $("chart").innerHTML=`<h3 style="margin-bottom:16px">${view==="All"?"All companies":esc(view)} <span class="mut">(${rows.length})</span> <span class="mut" style="font-size:14px">· tap a row for receipts 🧾</span></h3>`+
+   shown.map(([s,x],i)=>`<details class="rankrow"><summary class="bar" aria-label="${esc(name(s))}, score ${x.score}, ${x.n} of 6 evidenced — show receipts"><b>${i===0&&$("sort").value==="best"?"👑 ":""}${esc(name(s))}</b><div class="track"><div class="fill" style="width:${x.score}%;background:${color(x.score)}"></div></div><span><b>${x.score}</b> · ${x.n}/6 🧾</span></summary><div class="rankdetail">${receipts(s)}</div></details>`).join("")+
+   (rows.length>18?`<button class="btn bghost bsmall" style="margin-top:16px" onclick="showAll=!showAll;renderSee()">${showAll?"Show less":"Show all "+rows.length}</button>`:"")};
+ ["preset","mincov","sort"].forEach(id=>$(id).onchange=()=>{showAll=false;draw()});
+ document.querySelectorAll("[data-w]").forEach(r=>r.onchange=()=>{weights[r.dataset.w]=+r.value;renderSee()});draw()}
+function companyCard(s){let x=score(s);return `<article class="card"><span class="tag ${x.score>=60?'t':x.score>=40?'':'c'}">${x.n}/6 EVIDENCED</span>
+ <h3 style="margin-top:12px">${esc(name(s))}</h3><div class="score">${x.score??"—"}</div><div class="dots">
+ ${Object.keys(M).map(k=>{let v=DATA.sites[s][k];let l=v.level!==null?["😈 Invasive","😐 Mixed","😇 Protective"][v.level]:v.applicability==="not_applicable"?"N/A":"🤷 Unknown";
+ return `<div class="dotrow"><span>${M[k]}</span><span class="pill l${v.level}">${l}</span></div>`}).join("")}</div>
+ <details><summary>Receipts 🧾</summary>${receipts(s)}</details></article>`}
+function seeCompare(){$("seebody").innerHTML=`<h3>Pick 2–8. We bring receipts.</h3>
+ <div class="controls"><input type="search" id="q" aria-label="Search companies" value="${esc(compareQ)}" placeholder="🔎 Search companies…" style="flex:1;min-width:220px"><b>${selected.length}/8</b></div>
+ <div class="chips">${selected.map(s=>`<span class="chip">${esc(name(s))} <button onclick="toggle('${s}',false)" aria-label="remove">×</button></span>`).join("")}</div>
+ <div class="picker" id="pick"></div><div class="cards">${selected.map(companyCard).join("")}</div>`;
+ let draw=()=>{$("pick").innerHTML=ALL.filter(s=>name(s).toLowerCase().includes($("q").value.toLowerCase()))
+  .map(s=>`<label><input type="checkbox" ${selected.includes(s)?"checked":""} ${!selected.includes(s)&&selected.length>=8?"disabled":""} onchange="toggle('${s}',this.checked)"> ${esc(name(s))} <span class="mut">${score(s).n}/6</span></label>`).join("")};
+ $("q").oninput=()=>{compareQ=$("q").value;draw()};draw()}
+function toggle(s,on){if(on&&selected.length<8&&!selected.includes(s))selected.push(s);if(!on&&selected.length>2)selected=selected.filter(x=>x!=s);seeCompare()}
+function seeContra(){$("seebody").innerHTML=`<img src="assets/contradictions.svg" style="width:100%;max-height:140px;object-fit:cover;border-radius:28px" alt="">
+ <h3 style="margin:24px 0">They seem to contradict themselves. 🤥</h3><p class="sub">Both quotes exact-substring checked. Whether it is a genuine conflict is a model judgment — the Snap band says how strong, the quotes are the evidence.</p><div class="cards" style="margin-top:20px">
+ ${CONTRA.map(c=>`<article class="card"><span class="tag">${esc(c.topic.toUpperCase())}</span> <span class="tag t">SNAP: ${esc((c.snap_band||"").toUpperCase())}${c.snap_p!=null?" · P≈"+c.snap_p.toFixed(3):""}</span>${c.snap_band==="borderline"?" <span class=\"tag c\">JUDGE FOR YOURSELF</span>":""}
+ <div class="bigplain">${esc(name(c.site))}</div><p>${esc(c.a.plain)}</p>
+ <details><summary>But also… show both receipts</summary><p><b>Also:</b> ${esc(c.b.plain)}</p><p class="mut">${esc(c.why)}</p>
+ <blockquote>“${esc(c.a.quote)}”<br><a href="${esc(c.a.source_url)}" target="_blank" rel="noopener">Source A · ${esc(c.a.doc)}${c.a.section?" · "+esc(c.a.section):""} ↗</a></blockquote>
+ <blockquote>“${esc(c.b.quote)}”<br><a href="${esc(c.b.source_url)}" target="_blank" rel="noopener">Source B · ${esc(c.b.doc)}${c.b.section?" · "+esc(c.b.section):""} ↗</a></blockquote></details></article>`).join("")}</div>
+ <p class="mut">One whole-corpus pass, 2,199,211 prompt tokens. Each pair lives inside one company.</p>
+ <details><summary>What happened to all 13 pairs</summary><p><b>13 proposed → 11 with both quotes exact → 7 published.</b> Dropped unverified: ${FUNNEL.dropped.map(x=>esc(name(x.site))+" ("+esc(x.topic)+")").join(", ")}.</p>
+ <p><b>4 Snap-rejected</b> (both quotes exact, conflict judged weak): ${FUNNEL.rejected.map(x=>esc(name(x.site))+" — "+esc(x.topic)+", "+esc(x.band)+" P≈"+x.p.toFixed(3)).join("; ")}.</p>
+ <p>Published bands: ${CONTRA.map(c=>esc(name(c.site))+" "+esc(c.snap_band)+" P≈"+c.snap_p.toFixed(3)).join("; ")}. Best Buy at P≈0.513 is borderline — judge for yourself from the quotes. Snap probabilities are model judgments, not calibrated frequencies.</p></details>`}
+function renderAsk(){$("askbody").innerHTML=`<h3>Questions already answered.</h3><p class="sub">Each answer came from <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> with the whole corpus in one context, then every quote was checked word for word. Ask your own above — or start from one of these.</p>
+ <div class="cards" style="margin-top:22px">${ASKS.map((a,i)=>`<article class="card qcard"><div style="font-size:38px">${["📍","🔀","⚖️","👽","🗑️","🤖"][i%6]}</div>
+ <h3 style="margin:12px 0">${esc(a.q)}</h3><span class="tag t">${a.tokens.toLocaleString()} TOKENS · ONE PASS</span>${a.kind?` <span class="tag">${esc(a.kind.toUpperCase())}</span>`:""}
+ <p><b>${esc(a.title)}</b></p>
+ <details><summary>Answer + receipts</summary><p>${esc(a.verdict)}</p>
+ ${a.findings.map(f=>`<p><b>${esc(name(f.site)||f.site)}.</b> ${esc(f.plain||"")}</p>${f.quote?`<blockquote>“${esc(f.quote)}”<br><span class="mut">${esc(f.doc||"")}${f.section?" · "+esc(f.section):""}${f.match?" · quote "+esc(f.match):""}${f.snap_risk!=null?" · Snap risk "+f.snap_risk.toFixed(2)+"/4":""}</span>${f.source_url?`<br><a href="${esc(f.source_url)}" target="_blank" rel="noopener">Source ↗</a>`:""}</blockquote>`:""}`).join("")}</details></article>`).join("")}</div>`}
+
+// BUILD — choices + your own words -> draft -> YOU review/edit -> score that draft
+__CATS__
+const ICONS={monetization:"💸",tracking:"👣",ai_training:"🤖",retention:"🗑️",controls:"🎛️",content_license:"🎨",processors:"🤝",children:"🧒",security:"🔐",changes:"📣"};
+let S={step:0,company:"Northwind Labs",product:"Northwind",contact:"privacy@northwind.example",date:"",
+ data:["Account details","Usage & device data","User content"],include:Object.fromEntries(CATS.map(c=>[c.id,true])),
+ level:{monetization:2,tracking:1,ai_training:2,retention:1,controls:2,content_license:2,processors:1,children:2,security:1,changes:1},
+ spec:{},general:"",code:"",draft:null,draftSource:null,result:null,stale:false,choicesChanged:false,busy:null,error:""};
+const DATAOPTS=["Account details","Usage & device data","User content","Precise location","Contacts","Payments (via processor)","Health / sensitive","Support messages","Ad identifiers"];
+let aborter=null;
+function estimateScore(){let a=0,b=0;for(let k in W0){b+=2*W0[k];if(S.include[k])a+=S.level[k]*W0[k]}return Math.round(100*a/b)}
+function opt(c){return c.opts.find(o=>o[0]===S.level[c.id])}
+function fill(t){return t.replaceAll("{product}",S.product||"the service").replaceAll("{company}",S.company||"the company")}
+function reaction(n){return n>93?"👑 You beat Signal. Suspiciously virtuous.":n===93?"😱 Tied with Signal!":n>=80?"😇 Rare good guy territory.":n>=65?"🙂 Better than Apple-adjacent.":n>=45?"😐 Perfectly average fine print.":n>=25?"😬 The basement is calling.":"😈 Hall of shame, framed."}
+function changed(){if(S.draft)S.choicesChanged=true}
+function closest(n){return [...ranked(0)].sort((a,b)=>Math.abs(a[1].score-n)-Math.abs(b[1].score-n)).slice(0,3)}
+function renderScore(){let total=ranked(0).length;
+ if(S.result&&!S.stale){let n=S.result.score;
+  $("scorebox").innerHTML=`<span class="tag t">YOUR DRAFT SCORE</span><div class="n">${n}</div><div class="meter"><i style="width:${n}%"></i></div>
+  <b>${reaction(n)}</b><p class="mut">${S.result.evidenced}/6 sections evidenced in the draft you reviewed.<br>👑 Signal: 93 · Apple: 69 · Wikipedia: 64</p>
+  <p><b>Closest real policies</b><br>${closest(n).map(([s,x])=>`${esc(name(s))} ${x.score}`).join(" · ")}</p>`;return}
+ if(S.result&&S.stale){$("scorebox").innerHTML=`<span class="tag c">SCORE OUT OF DATE</span><div class="n">${S.result.score}</div>
+  <p>You edited the draft after scoring, so that number no longer describes it.</p><p class="mut">Use “Re-score my draft” when you are done editing.</p>`;return}
+ let n=estimateScore(),pct=Math.round(100*ranked(0).filter(([,x])=>x.score<n).length/total);
+ $("scorebox").innerHTML=`<span class="tag">CHOICE ESTIMATE</span><div class="n">${n}</div><div class="meter"><i style="width:${n}%"></i></div>
+ <b>${reaction(n)}</b><p class="mut">Estimate from your choices only — not your draft score. Your words and edits can move the real one.<br>Ahead of ${pct}% of ${total} scored companies.<br>👑 Signal: 93 · Apple: 69 · Wikipedia: 64</p>`}
+function checks(){let w=[];if(S.level.monetization===2&&S.level.processors===0)w.push("“Never sell” + broad partner sharing. Pick one. 🤥");
+ if(S.level.tracking===2&&S.data.includes("Precise location"))w.push("Minimal tracking, but precise location? 📍");
+ if(S.level.children<2&&S.level.tracking===0)w.push("Minors + rich profiling. Lawyers hate this combo.");
+ if(!S.contact)w.push("No privacy contact."); if(!S.date)w.push("Effective date is not set yet.");
+ CATS.filter(c=>c.core&&!S.include[c.id]).forEach(c=>w.push(`Missing core section: ${c.name} (scores 0).`));return w}
+function codeField(){return `<div class="field"><label for="f-code">Access code</label>
+ <input id="f-code" type="password" autocomplete="off" placeholder="Access code for the builder" value="${esc(S.code)}" oninput="S.code=this.value">
+ <small class="mut">Drafting and scoring run on <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> and need an access code. Your draft and ideas are not stored or logged.</small></div>`}
+function busyHTML(){let draft=S.busy.kind==="draft";
+ return `<div class="card"><span class="tag t">${draft?"DRAFTING":"SCORING"}</span>
+ <h3 style="margin-top:12px">${draft?"Savant is writing your draft from your choices and your own words…":"Savant is reading the draft you reviewed, section by section…"}</h3>
+ <p class="mut">Working — the result appears here when the model answers.</p>
+ <button class="btn bghost bsmall" onclick="aborter&&aborter.abort()">Cancel</button></div>`}
+async function policyCall(path,body,kind){
+ if(!S.code){S.error="Enter an access code first — or use the standard-clause draft below.";renderBuild();return null}
+ S.error="";S.busy={kind};aborter=new AbortController();renderBuild();
+ try{let r;try{r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({code:S.code,...body}),signal:aborter.signal})}catch(e){if(e.name==="AbortError")throw e;throw new Error("The connection was lost before Savant answered. Nothing was saved; please try again.")}
+  let d=null;try{d=await r.json()}catch{}
+  if(!d||r.status===404||r.status===405)throw new Error("Savant drafting is not available right now. The standard-clause draft below still works.");
+  if(d.error)throw new Error(d.error);
+  return d;
+ }catch(e){S.error=e.name==="AbortError"?"Cancelled. Nothing was scored or saved.":e.message;return null}
+ finally{S.busy=null}}
+async function generateDraft(){
+ let d=await policyCall("/api/policy-draft",{basics:{company:S.company,product:S.product,contact:S.contact,date:S.date},
+  data:S.data,general_ideas:S.general,
+  categories:CATS.map(c=>({id:c.id,level:S.level[c.id],include:!!S.include[c.id],ideas:S.spec[c.id]||""}))},"draft");
+ if(d){S.draft=d;S.draftSource="savant";S.result=null;S.stale=false;S.choicesChanged=false}
+ renderBuild()}
+function fallbackDraft(){
+ let secs=[{id:"collection",heading:"What we collect",text:(S.data.join(", ")||"[confirm: data inventory]")+"."},
+  ...CATS.filter(c=>S.include[c.id]).map(c=>({id:c.id,heading:c.name,
+    text:fill(opt(c)[3])+(S.spec[c.id]?" "+S.spec[c.id]:"")})),
+  {id:"contact",heading:"Contact",text:"Questions: "+(S.contact||"[confirm: privacy contact]")+"."}];
+ if(S.general)secs.splice(secs.length-1,0,{id:"custom-1",heading:"Your notes",text:S.general});
+ S.draft={sections:secs,assumptions:[],conflicts:checks(),missing_facts:[],ideas_handling:[]};
+ S.draftSource="offline";S.result=null;S.stale=false;S.choicesChanged=false;S.error="";renderBuild()}
+async function scoreDraft(){
+ let d=await policyCall("/api/policy-score",{sections:S.draft.sections},"score");
+ if(d){S.result=d;S.stale=false}
+ renderBuild()}
+function markStale(){if(S.result&&!S.stale){S.stale=true;renderScore();let b=$("stalebanner");if(b)b.innerHTML=staleHTML()}}
+function editSection(i,text){S.draft.sections[i].text=text;markStale()}
+function editHeading(i,heading){S.draft.sections[i].heading=heading;markStale()}
+function staleHTML(){return S.result&&S.stale?`<div class="card stale"><b>⚠️ You edited the draft after scoring.</b> The score below is out of date — re-score when you are done.</div>`:""}
+function removeSection(i){S.draft.sections.splice(i,1);if(S.result)S.stale=true;renderBuild()}
+function addSection(){let n=1;while(S.draft.sections.some(s=>s.id==="custom-"+n))n++;
+ if(n>9)return;S.draft.sections.push({id:"custom-"+n,heading:"New section",text:""});
+ if(S.result)S.stale=true;renderBuild()}
+function notesHTML(){let d=S.draft,rows=[];
+ if(d.conflicts?.length)rows.push(`<h3>⚠️ Decide these</h3><ul>${d.conflicts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`);
+ if(d.assumptions?.length)rows.push(`<h3>Assumptions to check</h3><ul>${d.assumptions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`);
+ if(d.missing_facts?.length)rows.push(`<h3>Still missing</h3><ul>${d.missing_facts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`);
+ if(d.ideas_handling?.length)rows.push(`<h3>Your ideas</h3><ul>${d.ideas_handling.map(h=>`<li><b>${esc(h.source==="general"?"General":(CATS.find(c=>c.id===h.source)||{}).name||h.source)} — ${esc(h.status.replace("_"," "))}.</b> ${esc(h.note)}</li>`).join("")}</ul>`);
+ return rows.length?`<div class="card" style="margin-top:16px">${rows.join("")}</div>`:""}
+function resultHTML(){if(!S.result)return"";let r=S.result,total=ranked(0).length;
+ return `<div class="card" style="margin-top:18px;background:linear-gradient(135deg,#12D6C5,#35B6FF);border:0">
+ <span class="tag">${S.stale?"OUT-OF-DATE SCORE":"YOUR DRAFT SCORE"}</span>
+ <div style="font-size:82px;font-weight:1000;letter-spacing:-.07em;line-height:1">${r.score}/100</div>
+ <h3>${reaction(r.score)}</h3><p>${r.evidenced}/6 core sections evidenced in your reviewed draft · vs ${total} scored companies · Signal 93 · Apple 69 · Wikipedia 64<br>
+ Closest: ${closest(r.score).map(([s,x])=>`${esc(name(s))} ${x.score}`).join(" · ")}</p>
+ ${S.stale?"":`<button class="btn bghost bsmall" onclick="shareResult(this)">📋 Copy result card</button> <span class="toast"></span>`}</div>
+ <div class="card" style="margin-top:16px"><h3>What helped, what hurt</h3>
+ ${Object.keys(M).map(k=>{let m=r.metrics[k];return `<p><b>${M[k]}.</b> <span class="pill l${m.level}">${m.level===null?"🤷 Not evidenced":["😈 Hurt","😐 Mixed","😇 Helped"][m.level]}</span> ${esc(m.why)}</p>${m.quote?`<blockquote>“${esc(m.quote)}”<br><span class="mut">Exact words from your draft, checked before scoring</span></blockquote>`:""}`}).join("")}
+ <p class="mut">${esc(r.note||"")}${r.dropped_quotes?` ${r.dropped_quotes} proposed quote(s) failed the exact check and were dropped.`:""}</p></div>`}
+function reviewHTML(){let d=S.draft;
+ return `${S.choicesChanged?`<div class="card stale"><b>Your choices changed since this draft was written.</b> Regenerate it, or keep editing this version — scoring always reads the text below.</div>`:""}
+ <div id="stalebanner">${staleHTML()}</div>
+ <div class="card" style="margin-top:16px"><span class="tag ${S.draftSource==="savant"?"t":""}">${S.draftSource==="savant"?"DRAFTED BY SUBQ SAVANT":"STANDARD CLAUSES"}</span>
+ <h3 style="margin-top:12px">Review it. Fix anything that is not true.</h3>
+ <p class="mut">${S.draftSource==="savant"?"Written from your choices and your own words. Nothing is scored until you say so.":"Assembled from standard clauses, with your notes added as written. Nothing is scored until you say so."} Edit any section, delete what does not fit, add what is missing.</p></div>
+ ${notesHTML()}
+ <div class="doc" style="margin-top:18px"><span class="tag">${esc((S.company||"YOUR COMPANY").toUpperCase())}</span>
+ <h3 style="font-size:34px">${esc(S.product)} Privacy Policy</h3>
+ <p class="mut">Effective ${esc(S.date||"[confirm: date]")} · ${esc(S.contact||"[confirm: privacy contact]")}</p>
+ ${d.sections.map((s,i)=>`<div class="row" style="margin-top:24px"><input type="text" aria-label="Section heading" value="${esc(s.heading)}" oninput="editHeading(${i},this.value)" style="font-weight:900;flex:1;min-width:180px">
+ <button class="btn bghost bsmall" onclick="removeSection(${i})">Remove</button></div>
+ <textarea aria-label="Edit ${esc(s.heading)}" rows="${Math.max(3,Math.ceil(s.text.length/95))}" oninput="editSection(${i},this.value)">${esc(s.text)}</textarea>`).join("")}
+ <div class="row" style="margin-top:18px"><button class="btn bghost bsmall" onclick="addSection()">＋ Add a section</button>
+ <button class="btn bghost bsmall" onclick="downloadDraft()">⬇️ Markdown</button></div>
+ <p class="mut">Starting draft, not legal advice. Disputes and arbitration are left for lawyer review.</p></div>
+ ${codeField()}
+ <div class="row"><button class="btn bteal" onclick="scoreDraft()">🎯 ${S.result?"Re-score my draft":"Score my draft"}</button>
+ <button class="btn bghost bsmall" onclick="generateDraft()">↻ Regenerate from my choices</button></div>
+ <p class="mut">Scoring reads only the text above. Every point needs an exact quote from your draft, checked before it counts; missing or unclear core sections score 0.</p>
+ ${resultHTML()}`}
+function renderBuild(){renderScore();let total=CATS.length+2,st=S.step;
+ let head=`<div class="row"><span class="tag">STEP ${st+1} / ${total}</span><span class="mut">${st===0?"The basics":st<=CATS.length?"Choose your stance":"Draft · review · score"}</span></div>
+ <div class="progress"><i style="width:${100*(st+1)/total}%"></i></div>`;
+ let nav=`<div class="row" style="margin-top:22px">${st?`<button class="btn bghost" onclick="goStep(${st-1})">← Back</button>`:""}
+ ${st<total-1?`<button class="btn bteal" onclick="goStep(${st+1})">Next →</button>`:""}</div>`;
+ if(S.busy){$("wiz").innerHTML=head+busyHTML();return}
+ if(st===0){$("wiz").innerHTML=head+`<img src="assets/builder.svg" style="width:100%;max-height:230px;object-fit:cover;border-radius:26px" alt="">
+  <h2 style="margin-top:22px">Who are you?</h2>
+  ${[["company","Company"],["product","Product"],["contact","Privacy contact"]].map(([k,l])=>`<div class="field"><label for="f-${k}">${l}</label><input id="f-${k}" type="text" value="${esc(S[k])}" oninput="S.${k}=this.value;changed()"></div>`).join("")}
+  <div class="field"><label for="f-date">Effective date</label><input id="f-date" type="date" value="${esc(S.date)}" onchange="S.date=this.value;changed()"></div>
+  <h3 style="margin:20px 0 10px">What do you collect?</h3><div class="checks">${DATAOPTS.map(d=>`<label class="check"><input type="checkbox" ${S.data.includes(d)?"checked":""} onchange="this.checked?S.data.push('${d}'):S.data=S.data.filter(x=>x!=='${d}');changed()"> ${d}</label>`).join("")}</div>
+  <div class="field"><label for="f-general">Anything else, in your own words? (optional)</label>
+  <textarea id="f-general" rows="3" maxlength="1000" placeholder="e.g. We are a two-person team, EU users only, no ads ever." oninput="S.general=this.value;changed()">${esc(S.general)}</textarea></div>`+nav;return}
+ if(st<=CATS.length){let c=CATS[st-1];
+  $("wiz").innerHTML=head+`<div style="font-size:64px">${ICONS[c.id]}</div><h2>${esc(c.name)}</h2><p class="sub">${esc(c.sub)}</p>
+  <div class="opts">${c.opts.map(o=>`<button class="opt ${S.include[c.id]&&S.level[c.id]===o[0]?'on':''}" onclick="S.include['${c.id}']=true;S.level['${c.id}']=${o[0]};changed();renderBuild()">
+   <span class="ico">${["😈","😐","😇"][o[0]]}</span><span><b>${esc(o[1])}</b><small>${esc(o[2])}</small></span><span class="pill l${o[0]}">${["0","1","2"][o[0]]} pts</span></button>`).join("")}</div>
+  <div class="field"><label for="f-spec">Your ideas, in your own words (optional)</label>
+  <textarea id="f-spec" rows="3" maxlength="600" placeholder="Say it plainly — the draft will put it in policy language, or flag it if it clashes with your stance." oninput="S.spec['${c.id}']=this.value;changed()">${esc(S.spec[c.id]||"")}</textarea></div>
+  <button class="btn bghost bsmall" onclick="S.include['${c.id}']=!S.include['${c.id}'];changed();renderBuild()">${S.include[c.id]?"Skip this section 🙈":"Include it after all"}</button>`+nav;return}
+ let w=checks();
+ $("wiz").innerHTML=head+`<h2>Your draft, your call.</h2>
+ <p class="sub">1. Generate it from your choices and your own words. 2. Review and edit the full draft. 3. Only then, score the draft you approved.</p>
+ ${S.error?`<div class="card stale" role="alert"><b>${esc(S.error)}</b></div>`:""}
+ ${S.draft?reviewHTML():`
+  ${w.length?`<div class="card" style="margin-top:16px"><h3>⚠️ Asterisk says…</h3><ul>${w.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:`<div class="card" style="margin-top:16px"><h3>✳ No contradictions spotted in your choices.</h3></div>`}
+  ${codeField()}
+  <div class="row"><button class="btn bteal" onclick="generateDraft()">✍️ Generate my draft with Savant</button></div>
+  <p class="mut">Savant drafting needs an access code. No code? You can still start from standard clauses and edit them yourself:</p>
+  <button class="btn bghost bsmall" onclick="fallbackDraft()">Start from standard clauses</button>`}
+ <p class="mut" style="margin-top:18px">The number during the questions is an estimate from choices only. A draft score comes from the reviewed text itself, on the same rubric as the 94 scored companies, with exact quotes. Built with <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a>.</p>`+nav}
+function draftMD(){return `# ${S.product} Privacy Policy\n\n${S.company} · Effective ${S.date||"[confirm: date]"} · ${S.contact}\n\n`+
+ S.draft.sections.map(s=>`## ${s.heading}\n${s.text}`).join("\n\n")+
+ `\n\nStarting draft, not legal advice.${S.result&&!S.stale?` Fine Print draft score ${S.result.score}/100 (${S.result.evidenced}/6 evidenced).`:""}`}
+function downloadDraft(){let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([draftMD()],{type:"text/markdown"}));a.download="privacy-policy-draft.md";a.click()}
+async function shareResult(b){await navigator.clipboard.writeText(`✳ My reviewed policy draft scored ${S.result.score}/100 (${S.result.evidenced}/6 evidenced) against ${ranked(0).length} scored companies. Signal: 93. Apple: 69. ${reaction(S.result.score)} — The Fine Print`);b.nextElementSibling.textContent="Copied!"}
+
+function goStep(n){let h="#build/"+(n>=CATS.length+1?"draft":n);if(location.hash===h){S.step=n;renderBuild()}else location.hash=h}
+// ROUTER
+function route(){let h=(location.hash||"#home").slice(1),[r,arg]=h.split("/");
+ if(r==="see"&&arg==="ask"){location.replace("#ask");return}
+ if(!["home","ask","see","build","how"].includes(r))r="home";
+ document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$("v-"+r).classList.add("on");
+ document.querySelectorAll("#tabs a").forEach(a=>{a.classList.toggle("on",a.dataset.r===r);a.dataset.r===r?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
+ if(r==="see"&&SUBS.some(x=>x[0]===arg))sub=arg;
+ if(r==="build"&&arg!==undefined&&arg!=="")S.step=arg==="draft"?CATS.length+1:Math.max(0,Math.min(CATS.length+1,+arg||0));
+ ({home:renderHome,ask:renderAsk,see:renderSee,build:renderBuild,how:()=>{}})[r]();
+ if(r==="home"&&arg==="census")setTimeout(()=>$("census").scrollIntoView(),60);else window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script></body></html>

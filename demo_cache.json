@@ -1,0 +1,1322 @@
+{
+  "generated": "2026-12-13",
+  "corpus": {
+    "sites": 95,
+    "documents": 174,
+    "chars": 10372522,
+    "est_tokens": 2593130
+  },
+  "answers": {
+    "Who can sell my location data?": {
+      "title": "Ad-tech and analytics partners can receive your location at several companies, while Signal and Apple say they never sell or share personal data.",
+      "verdict": "The corpus does not show a straight cash sale of precise location, but location does get swept into sale or sharing for targeted advertising: Sonos and Walgreens list GPS or precise location in those disclosures, Starbucks may share each of the categories of data it collects (which includes precise geolocation) with ad and analytics providers, and IKEA and CVS also share or use location for ads. The best behavior is Signal, which says it never sells, rents or monetizes personal data or content, and Apple, which says it neither sells nor shares personal data under the Nevada and California definitions. Many other documents say nothing specific about selling location, so this corpus does not answer the question for them.",
+      "findings": [
+        {
+          "site": "sonos",
+          "doc": "privacy",
+          "section": "sale-and-sharing-of-personal-information",
+          "quote": "Approximate location data, including GPS coordinates truncated to 1 mile accuracy (where the user has not opted out) and GeoIP-derived location",
+          "plain": "Sonos' California sale/sharing chart lists your approximate GPS location (cut to a one-mile radius) and IP-derived location among data given to advertising partners and ad service providers, so your location can feed targeted ads.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Approximate location data, including GPS coordinates truncated to 1 mile accuracy (where the user has not opted out) and GeoIP-derived location"
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9967795014381409,
+              "arbitration": 5.428939402918331e-05,
+              "auto_renew": 0.00011271736730122939,
+              "content_license": 0.0002492957573849708,
+              "other": 0.0028042858466506004
+            },
+            "category_confidence": 0.9959743767976761,
+            "risk_score": 2.835630272049457,
+            "risk_probabilities": {
+              "0": 0.0017406061524525285,
+              "1": 0.0076270741410553455,
+              "2": 0.17013776302337646,
+              "3": 0.7942506074905396,
+              "4": 0.026243962347507477
+            },
+            "risk_confidence": 0.8192852565747064
+          }
+        },
+        {
+          "site": "starbucks",
+          "doc": "privacy",
+          "section": "d-to-advertising-and-analytics-providers",
+          "quote": "We may share each of the categories of information described above (in the \u201cInformation We Collect\u201d section) with marketing, advertising and analytics providers to deliver advertising to you on behalf of Starbucks",
+          "plain": "Because the Information We Collect section includes precise geolocation and Bluetooth-based in-store location, Starbucks can pass your location to advertising and analytics companies.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "We may share each of the categories of information described above (in the \u201cInformation We Collect\u201d section) with marketing, advertising and analytics providers to deliver advertising to you on behalf of Starbucks"
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9967725872993469,
+              "arbitration": 7.123666000552475e-05,
+              "auto_renew": 0.00012099033483536914,
+              "content_license": 0.00042823023977689445,
+              "other": 0.0026068806182593107
+            },
+            "category_confidence": 0.9959657341241837,
+            "risk_score": 3.047790572978556,
+            "risk_probabilities": {
+              "0": 0.0016825080383569002,
+              "1": 0.0042581865563988686,
+              "2": 0.03686679154634476,
+              "3": 0.8589715361595154,
+              "4": 0.09822104871273041
+            },
+            "risk_confidence": 0.8761235520942137
+          }
+        },
+        {
+          "site": "ikea",
+          "doc": "privacy",
+          "section": "right-to-opt-out-of-sale-of-personal-information",
+          "quote": "Each of these categories of information is \u201cshared\u201d as that term is defined in applicable State Privacy Laws with our advertising networks and partners, marketing agencies, and customer database hosting providers.",
+          "plain": "The list just above includes geolocation data, so IKEA treats your location as shared with ad networks, marketing agencies and database hosts.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Each of these categories of information is \u201cshared\u201d as that term is defined in applicable State Privacy Laws with our advertising networks and partners, marketing agencies, and customer database hosting providers."
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9973996877670288,
+              "arbitration": 5.834849434904754e-05,
+              "auto_renew": 0.00013917703472543508,
+              "content_license": 0.0003878618299495429,
+              "other": 0.0020150253549218178
+            },
+            "category_confidence": 0.996749609708786,
+            "risk_score": 2.965872144792229,
+            "risk_probabilities": {
+              "0": 0.0013380283489823341,
+              "1": 0.005510865245014429,
+              "2": 0.05236465111374855,
+              "3": 0.9075138568878174,
+              "4": 0.033272601664066315
+            },
+            "risk_confidence": 0.9161057764043411
+          }
+        },
+        {
+          "site": "walgreens",
+          "doc": "privacy",
+          "section": "sale-and-sharing-of-ca-personal-information",
+          "quote": "Geolocation information: including location data and precise location data, such as physical location information through the use of our services on your mobile phone or device",
+          "plain": "Walgreens lists precise phone and in-store location among the categories it says it shared for purposes that may count as a sale or sharing under California law.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Geolocation information: including location data and precise location data, such as physical location information through the use of our services on your mobile phone or device"
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9960983991622925,
+              "arbitration": 4.9420323193771765e-05,
+              "auto_renew": 9.38983794185333e-05,
+              "content_license": 0.00014855996414553374,
+              "other": 0.003609652630984783
+            },
+            "category_confidence": 0.9951229989528656,
+            "risk_score": 2.996717778965831,
+            "risk_probabilities": {
+              "0": 0.0017586916219443083,
+              "1": 0.005804797634482384,
+              "2": 0.04666214808821678,
+              "3": 0.8855088949203491,
+              "4": 0.06026550009846687
+            },
+            "risk_confidence": 0.8968222347320989
+          }
+        },
+        {
+          "site": "cvs",
+          "doc": "privacy",
+          "section": "a-categories-of-information-we-may-collect",
+          "quote": "We may sell or share for targeted advertising certain categories of Personal Information, including online and other identifiers, commercial information, internet activity, and non-precise location information, with our business partners and third parties, including third party ad-network providers as described in Section 3.",
+          "plain": "CVS says it may sell or share non-precise location data for targeted advertising with ad networks and other partners.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "We may sell or share for targeted advertising certain categories of Personal Information, including online and other identifiers, commercial information, internet activity, and non-precise location information, with our business partners and third parties, including third party ad-network providers as described in Section 3."
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.999146580696106,
+              "arbitration": 3.177005783072673e-05,
+              "auto_renew": 5.638295988319442e-05,
+              "content_license": 0.00014831687440164387,
+              "other": 0.0006169917760416865
+            },
+            "category_confidence": 0.9989332258701324,
+            "risk_score": 2.9616328524425626,
+            "risk_probabilities": {
+              "0": 0.0017298810416832566,
+              "1": 0.0053961025550961494,
+              "2": 0.05955030769109726,
+              "3": 0.8961586952209473,
+              "4": 0.03716501221060753
+            },
+            "risk_confidence": 0.906085693219211
+          }
+        },
+        {
+          "site": "signal",
+          "doc": "privacy",
+          "section": "terms-of-service-2",
+          "quote": "Signal does not sell, rent or monetize your personal data or content in any way \u2013 ever.",
+          "plain": "Signal promises never to sell, rent or otherwise monetize your data or content, which is the strongest no-sale commitment in the corpus.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Signal does not sell, rent or monetize your personal data or content in any way \u2013 ever."
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9984309077262878,
+              "arbitration": 0.0001891900901682675,
+              "auto_renew": 5.9805865021189675e-05,
+              "content_license": 9.735142521094531e-05,
+              "other": 0.001222716411575675
+            },
+            "category_confidence": 0.9980386346578598,
+            "risk_score": 0.1352805937640369,
+            "risk_probabilities": {
+              "0": 0.9485816359519958,
+              "1": 0.010959052480757236,
+              "2": 0.002471942687407136,
+              "3": 0.032572172582149506,
+              "4": 0.005415284540504217
+            },
+            "risk_confidence": 0.8872661718633026
+          }
+        },
+        {
+          "site": "apple",
+          "doc": "privacy",
+          "section": "apple-s-sharing-of-personal-data",
+          "quote": "Apple does not sell your personal data including as \u201csale\u201d is defined in Nevada and California. Apple also does not \u201cshare\u201d your personal data as that term is defined in California.",
+          "plain": "Apple says it neither sells nor shares your personal data under the Nevada and California definitions.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Apple does not sell your personal data including as \u201csale\u201d is defined in Nevada and California. Apple also does not \u201cshare\u201d your personal data as that term is defined in California."
+          },
+          "snap": {
+            "category": "data_sale",
+            "category_probabilities": {
+              "data_sale": 0.9978846907615662,
+              "arbitration": 0.00038946818676777184,
+              "auto_renew": 0.00011067718878621235,
+              "content_license": 7.563019607914612e-05,
+              "other": 0.0015395128866657615
+            },
+            "category_confidence": 0.9973558634519577,
+            "risk_score": 0.19968700548633933,
+            "risk_probabilities": {
+              "0": 0.9191766381263733,
+              "1": 0.023841729387640953,
+              "2": 0.0031433438416570425,
+              "3": 0.045794807374477386,
+              "4": 0.008043541572988033
+            },
+            "risk_confidence": 0.8335941620947172
+          }
+        }
+      ],
+      "verification": {
+        "total": 8,
+        "verified": 8,
+        "dropped": 0,
+        "by_match_type": {
+          "exact": 8
+        }
+      },
+      "usage": {
+        "prompt_tokens": 2284945,
+        "completion_tokens": 31195,
+        "total_tokens": 2316140,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 30135
+        }
+      },
+      "corpus": {
+        "sites": 95,
+        "documents": 174,
+        "chars": 10372522,
+        "est_tokens": 2593130
+      }
+    },
+    "Who can change the rules without telling me?": {
+      "title": "Most sites can rewrite their rules unilaterally, and several say outright they can do it without telling you at all.",
+      "verdict": "Across the corpus, nearly every company reserves the right to change its terms unilaterally, and the common pattern is that posting a new version counts as notice and continued use counts as consent. The worst offenders say so explicitly: Best Buy, IKEA, Southwest and Starbucks claim the right to change terms with no notice to you, and JetBlue disclaims notice and liability for privacy-notice changes. The best behavior comes from Wikimedia, which commits to a public comment period of at least 30 days before substantial privacy-policy changes.",
+      "findings": [
+        {
+          "site": "best-buy",
+          "doc": "tos",
+          "section": "best-buy:tos:terms-and-conditions",
+          "quote": "We may make changes to any Best Buy Property and the Terms at any time and without notice to you.",
+          "plain": "Best Buy can rewrite its terms whenever it likes and is not obliged to tell you, so you only find out if you re-read the page yourself.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "We may make changes to any Best Buy Property and the Terms at any time and without notice to you."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0037384561728686094,
+              "arbitration": 0.0010802204487845302,
+              "auto_renew": 0.018607698380947113,
+              "content_license": 0.020439736545085907,
+              "other": 0.9561338424682617
+            },
+            "category_confidence": 0.9451673030853271,
+            "risk_score": 2.4119543358683586,
+            "risk_probabilities": {
+              "0": 0.009082133881747723,
+              "1": 0.1315830945968628,
+              "2": 0.5406531095504761,
+              "3": 0.07566193491220474,
+              "4": 0.24301980435848236
+            },
+            "risk_confidence": 0.4071259116753936
+          }
+        },
+        {
+          "site": "ikea",
+          "doc": "tos",
+          "section": "ikea:tos:effective-date-september-2-2026",
+          "quote": "IKEA reserves the right to modify these Terms and Conditions at any time without notice, and such changes shall be deemed effective immediately upon posting of the modified Terms and Conditions.",
+          "plain": "IKEA can change the rules at any moment, and the new rules bind you the instant they appear on the site even if nobody tells you.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "IKEA reserves the right to modify these Terms and Conditions at any time without notice, and such changes shall be deemed effective immediately upon posting of the modified Terms and Conditions."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0025136626791208982,
+              "arbitration": 0.0008783712983131409,
+              "auto_renew": 0.01794734224677086,
+              "content_license": 0.012688839808106422,
+              "other": 0.9659717679023743
+            },
+            "category_confidence": 0.9574647098779678,
+            "risk_score": 2.2748944833874702,
+            "risk_probabilities": {
+              "0": 0.008969862945377827,
+              "1": 0.2127978801727295,
+              "2": 0.5037024021148682,
+              "3": 0.04342784732580185,
+              "4": 0.23110206425189972
+            },
+            "risk_confidence": 0.38635868175576127
+          }
+        },
+        {
+          "site": "southwest",
+          "doc": "tos",
+          "section": "southwest:tos:beginning",
+          "quote": "The Terms may be revised and updated by us from time to time without notice to you. All changes are effective immediately when we post them.",
+          "plain": "Southwest can revise its terms without notifying you, and the revised terms apply immediately once posted.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "The Terms may be revised and updated by us from time to time without notice to you. All changes are effective immediately when we post them."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0030262793879956007,
+              "arbitration": 0.0021344886627048254,
+              "auto_renew": 0.07749654352664948,
+              "content_license": 0.010032733902335167,
+              "other": 0.9073100090026855
+            },
+            "category_confidence": 0.8841375112533569,
+            "risk_score": 2.1835875902324915,
+            "risk_probabilities": {
+              "0": 0.01643403060734272,
+              "1": 0.360657274723053,
+              "2": 0.3204832077026367,
+              "3": 0.027738286182284355,
+              "4": 0.274687260389328
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "starbucks",
+          "doc": "tos",
+          "section": "starbucks:tos:changes-to-terms",
+          "quote": "You waive any right you may have to receive specific notice of such changes or modifications",
+          "plain": "By using Starbucks Rewards you give up any claim to being told individually when the program terms change.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "You waive any right you may have to receive specific notice of such changes or modifications"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0043054986745119095,
+              "arbitration": 0.01524012815207243,
+              "auto_renew": 0.17338143289089203,
+              "content_license": 0.010318887419998646,
+              "other": 0.796754002571106
+            },
+            "category_confidence": 0.7459425032138824,
+            "risk_score": 1.6601739302277565,
+            "risk_probabilities": {
+              "0": 0.06819447129964828,
+              "1": 0.606861412525177,
+              "2": 0.11717327684164047,
+              "3": 0.012117542326450348,
+              "4": 0.19565333425998688
+            },
+            "risk_confidence": 0.3361976370215416
+          }
+        },
+        {
+          "site": "jetblue",
+          "doc": "privacy",
+          "section": "jetblue:privacy:notice-to-customers",
+          "quote": "at any time, in whole or in part, and related business practices at any time, without notice or liability to you, by posting updated text on this site",
+          "plain": "JetBlue can change its privacy notice and even its underlying practices without telling you, and says it bears no liability for doing so.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "at any time, in whole or in part, and related business practices at any time, without notice or liability to you, by posting updated text on this site"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.013611148111522198,
+              "arbitration": 0.0016428499948233366,
+              "auto_renew": 0.03542740270495415,
+              "content_license": 0.02708795666694641,
+              "other": 0.9222306609153748
+            },
+            "category_confidence": 0.9027883261442184,
+            "risk_score": 2.414310000836849,
+            "risk_probabilities": {
+              "0": 0.00825651828199625,
+              "1": 0.21285618841648102,
+              "2": 0.41190865635871887,
+              "3": 0.09027793258428574,
+              "4": 0.2767006754875183
+            },
+            "risk_confidence": 0.2724595762168367
+          }
+        },
+        {
+          "site": "apple",
+          "doc": "tos",
+          "section": "apple:tos:contract-changes",
+          "quote": "Such modifications and additional terms and conditions will be effective immediately and incorporated into this Agreement. Your continued use of the Services will be deemed acceptance thereof.",
+          "plain": "Apple can add or change terms with immediate effect, and simply continuing to use the service counts as your agreement.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Such modifications and additional terms and conditions will be effective immediately and incorporated into this Agreement. Your continued use of the Services will be deemed acceptance thereof."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0024455769453197718,
+              "arbitration": 0.0011344965314492583,
+              "auto_renew": 0.016423283144831657,
+              "content_license": 0.008558465167880058,
+              "other": 0.9714382290840149
+            },
+            "category_confidence": 0.9642977863550186,
+            "risk_score": 2.458975076675415,
+            "risk_probabilities": {
+              "0": 0.01125362515449524,
+              "1": 0.18664255738258362,
+              "2": 0.43622249364852905,
+              "3": 0.0636378824710846,
+              "4": 0.3022434711456299
+            },
+            "risk_confidence": 0.26893780628840125
+          }
+        },
+        {
+          "site": "wikipedia",
+          "doc": "privacy",
+          "section": "wikipedia:privacy:changes-to-this-privacy-policy",
+          "quote": "Substantial changes to this Policy will not be made until after a public comment period of at least 30 days.",
+          "plain": "Wikimedia will not make major privacy-policy changes until it has left them open for public comment for at least 30 days, which is the most transparent approach in the corpus.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Substantial changes to this Policy will not be made until after a public comment period of at least 30 days."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.000980424345470965,
+              "arbitration": 0.06725357472896576,
+              "auto_renew": 0.005414624232798815,
+              "content_license": 0.0013778595020994544,
+              "other": 0.9249735474586487
+            },
+            "category_confidence": 0.9062169343233109,
+            "risk_score": 0.2719213089440018,
+            "risk_probabilities": {
+              "0": 0.9112234115600586,
+              "1": 0.02525678277015686,
+              "2": 0.0028954821173101664,
+              "3": 0.0016239688266068697,
+              "4": 0.059000413864851
+            },
+            "risk_confidence": 0.7733989092133318
+          }
+        }
+      ],
+      "verification": {
+        "total": 7,
+        "verified": 7,
+        "dropped": 0,
+        "by_match_type": {
+          "exact": 7
+        }
+      },
+      "usage": {
+        "prompt_tokens": 2284947,
+        "completion_tokens": 7631,
+        "total_tokens": 2292578,
+        "prompt_tokens_details": {
+          "cached_tokens": 1277952
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 6681
+        }
+      },
+      "corpus": {
+        "sites": 95,
+        "documents": 174,
+        "chars": 10372522,
+        "est_tokens": 2593130
+      }
+    },
+    "Who forces arbitration?": {
+      "title": "Major consumer brands force individual arbitration, while Signal leaves disputes to court.",
+      "verdict": "The worst pattern in the corpus is broad, mandatory individual arbitration with class-action waivers, often paired with pre-arbitration or mass-filing machinery, as seen at AT&T, T-Mobile, DoorDash, McDonald's, and Hinge. The best behavior is Signal, which sends claims to ordinary California courts rather than forcing arbitration. Where opt-outs exist elsewhere in the corpus, they are generally narrow and time-limited.",
+      "findings": [
+        {
+          "site": "atandt",
+          "doc": "tos",
+          "section": "atandt:tos:1-3-2-1-claims-subject-to-arbitration",
+          "quote": "AT&T and you agree to arbitrate all disputes and claims between you and AT&T, except for claims arising from bodily injury or death.",
+          "plain": "You must arbitrate nearly every dispute with AT&T instead of suing in court.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "AT&T and you agree to arbitrate all disputes and claims between you and AT&T, except for claims arising from bodily injury or death."
+          },
+          "snap": {
+            "category": "arbitration",
+            "category_probabilities": {
+              "data_sale": 0.00024173915153369308,
+              "arbitration": 0.9991732239723206,
+              "auto_renew": 7.303639722522348e-05,
+              "content_license": 7.632790948264301e-05,
+              "other": 0.00043557907338254154
+            },
+            "category_confidence": 0.9989665299654007,
+            "risk_score": 1.8637404474429786,
+            "risk_probabilities": {
+              "0": 0.3692456781864166,
+              "1": 0.007375176530331373,
+              "2": 0.05265616253018379,
+              "3": 0.5318390727043152,
+              "4": 0.03888393193483353
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "t-mobile",
+          "doc": "tos",
+          "section": "t-mobile:tos:dispute-resolution",
+          "quote": "By accepting these T&Cs, you are agreeing to resolve any dispute with us through individual binding arbitration or small claims dispute procedures, and to waive your rights to a jury trial and to participate in any class action suit.",
+          "plain": "T-Mobile makes individual arbitration or small claims the route for disputes and takes away jury and class-action rights.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "By accepting these T&Cs, you are agreeing to resolve any dispute with us through individual binding arbitration or small claims dispute procedures, and to waive your rights to a jury trial and to participate in any class action suit."
+          },
+          "snap": {
+            "category": "arbitration",
+            "category_probabilities": {
+              "data_sale": 0.00028772829682566226,
+              "arbitration": 0.9990800619125366,
+              "auto_renew": 7.575662311865017e-05,
+              "content_license": 9.909657092066482e-05,
+              "other": 0.00045737135224044323
+            },
+            "category_confidence": 0.9988500773906708,
+            "risk_score": 1.9459217195399106,
+            "risk_probabilities": {
+              "0": 0.35292357206344604,
+              "1": 0.00642026262357831,
+              "2": 0.037173401564359665,
+              "3": 0.5487764477729797,
+              "4": 0.054706327617168427
+            },
+            "risk_confidence": 0.030424191150814295
+          }
+        },
+        {
+          "site": "mcdonalds",
+          "doc": "tos",
+          "section": "mcdonalds:tos:10-dispute-resolution-including-arbitration-agre",
+          "quote": "will be resolved exclusively by final and binding individual arbitration with a single, neutral arbitrator",
+          "plain": "McDonald's requires disputes to be decided individually by an arbitrator, not a court or jury.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "will be resolved exclusively by final and binding individual arbitration with a single, neutral arbitrator"
+          },
+          "snap": {
+            "category": "arbitration",
+            "category_probabilities": {
+              "data_sale": 0.00015622917271684855,
+              "arbitration": 0.9991500377655029,
+              "auto_renew": 6.12853400525637e-05,
+              "content_license": 0.00012183234503027052,
+              "other": 0.0005105359014123678
+            },
+            "category_confidence": 0.9989375472068787,
+            "risk_score": 1.3737541120499372,
+            "risk_probabilities": {
+              "0": 0.46359458565711975,
+              "1": 0.00990217737853527,
+              "2": 0.24703171849250793,
+              "3": 0.24809719622135162,
+              "4": 0.03137422725558281
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "hinge",
+          "doc": "tos",
+          "section": "hinge:tos:15c-dispute-resolution-through-arbitration-or-sm",
+          "quote": "Any Dispute (that is not resolved informally by Hinge Customer Service or the informal dispute resolution process as provided under subsection 15a above) shall be exclusively resolved through BINDING INDIVIDUAL ARBITRATION except for the following types of Disputes:",
+          "plain": "Hinge sends disputes to binding individual arbitration after a mandatory informal process.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Any Dispute (that is not resolved informally by Hinge Customer Service or the informal dispute resolution process as provided under subsection 15a above) shall be exclusively resolved through BINDING INDIVIDUAL ARBITRATION except for the following types of Disputes:"
+          },
+          "snap": {
+            "category": "arbitration",
+            "category_probabilities": {
+              "data_sale": 0.00018870185886044055,
+              "arbitration": 0.9990829229354858,
+              "auto_renew": 7.213163189589977e-05,
+              "content_license": 0.00013240279804449528,
+              "other": 0.0005238334997557104
+            },
+            "category_confidence": 0.9988536536693573,
+            "risk_score": 1.434868274256587,
+            "risk_probabilities": {
+              "0": 0.4896516799926758,
+              "1": 0.007945163175463676,
+              "2": 0.1135791763663292,
+              "3": 0.3555310368537903,
+              "4": 0.03329291194677353
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "signal",
+          "doc": "tos",
+          "section": "signal:tos:resolving-disputes-and-ending-terms",
+          "quote": "You agree to resolve any Claim you have with us relating to or arising out of our Terms, us, or our Services exclusively in the United States District Court for the Northern District of California or a state court in San Mateo County, California.",
+          "plain": "Signal sends disputes to ordinary courts instead of forcing arbitration.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "You agree to resolve any Claim you have with us relating to or arising out of our Terms, us, or our Services exclusively in the United States District Court for the Northern District of California or a state court in San Mateo County, California."
+          },
+          "snap": {
+            "category": "arbitration",
+            "category_probabilities": {
+              "data_sale": 0.0020705026108771563,
+              "arbitration": 0.5227044224739075,
+              "auto_renew": 0.0060294009745121,
+              "content_license": 0.004340208601206541,
+              "other": 0.46485549211502075
+            },
+            "category_confidence": 0.4033805280923843,
+            "risk_score": 0.8963644979521632,
+            "risk_probabilities": {
+              "0": 0.5822206735610962,
+              "1": 0.20954787731170654,
+              "2": 0.06728053838014603,
+              "3": 0.011548132635653019,
+              "4": 0.1294027864933014
+            },
+            "risk_confidence": 0.25302958503986395
+          }
+        }
+      ],
+      "verification": {
+        "total": 6,
+        "verified": 5,
+        "dropped": 1,
+        "by_match_type": {
+          "exact": 5,
+          "none": 1
+        }
+      },
+      "usage": {
+        "prompt_tokens": 2284942,
+        "completion_tokens": 10831,
+        "total_tokens": 2295773,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10126
+        }
+      },
+      "corpus": {
+        "sites": 95,
+        "documents": 174,
+        "chars": 10372522,
+        "est_tokens": 2593130
+      }
+    },
+    "Weirdest clause you found": {
+      "title": "The weirdest clauses mix punitive math with whimsy: X prices bulk post viewing at $15,000 per million posts, while iRobot promises a free replacement if your robot is soiled by pet waste.",
+      "verdict": "Across the 95 sites, the strangest clauses cluster around edge cases companies try to pre-empt: X turns bulk viewing into liquidated damages, AT&T declares your consent to autodialed contact irrevocable, Chipotle disclaims privacy for suspected testers, and Bumble bans a pitch-card feature for Washington State residents. The most restrained behavior in the corpus comes from Wikipedia (you can read and edit without registering an account) and Signal (which says it does not sell, rent or monetize personal data). The whimsy is real too: iRobot will replace a robot soiled by cat or dog waste, Apple still caps CD burning at seven times, and Superhuman's force majeure list includes a zombie apocalypse.",
+      "findings": [
+        {
+          "site": "x",
+          "doc": "tos",
+          "section": "liquidated-damages",
+          "quote": "you will be jointly and severally liable to us for liquidated damages as follows for requesting, viewing, or accessing more than 1,000,000 posts",
+          "plain": "If you view more than a million posts in a day, you owe $15,000 per million as pre-agreed damages, on top of any other remedies.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "you will be jointly and severally liable to us for liquidated damages as follows for requesting, viewing, or accessing more than 1,000,000 posts"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.012240341864526272,
+              "arbitration": 0.0013433202402666211,
+              "auto_renew": 0.008264981210231781,
+              "content_license": 0.002612844342365861,
+              "other": 0.9755385518074036
+            },
+            "category_confidence": 0.9694231897592545,
+            "risk_score": 3.476042877882719,
+            "risk_probabilities": {
+              "0": 0.010169215500354767,
+              "1": 0.03984403982758522,
+              "2": 0.0348702110350132,
+              "3": 0.2940077781677246,
+              "4": 0.6211087703704834
+            },
+            "risk_confidence": 0.5633690152317286
+          }
+        },
+        {
+          "site": "atandt",
+          "doc": "tos",
+          "section": "1-4-how-we-may-contact-you",
+          "quote": "and that you cannot revoke your consent to be contacted in this manner",
+          "plain": "Even if you change your mind, AT&T says you cannot withdraw consent to automated calls and texts.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "and that you cannot revoke your consent to be contacted in this manner"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.049188535660505295,
+              "arbitration": 0.0035372404381632805,
+              "auto_renew": 0.06111905723810196,
+              "content_license": 0.02844846434891224,
+              "other": 0.8577066659927368
+            },
+            "category_confidence": 0.822133332490921,
+            "risk_score": 2.3741340190172195,
+            "risk_probabilities": {
+              "0": 0.009933038614690304,
+              "1": 0.15832200646400452,
+              "2": 0.47591432929039,
+              "3": 0.15933914482593536,
+              "4": 0.19649147987365723
+            },
+            "risk_confidence": 0.39124150977780414
+          }
+        },
+        {
+          "site": "chipotle",
+          "doc": "tos",
+          "section": "access-to-the-services",
+          "quote": "you agree and acknowledge that (a) you have no reasonable expectation of privacy in connection with your access to or use of the Services",
+          "plain": "If Chipotle suspects you are probing its privacy or accessibility compliance, it says you lose any privacy expectation and consent to being tracked and disclosed.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "you agree and acknowledge that (a) you have no reasonable expectation of privacy in connection with your access to or use of the Services"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.07808457314968109,
+              "arbitration": 0.005866368766874075,
+              "auto_renew": 0.0051106614992022514,
+              "content_license": 0.03628867492079735,
+              "other": 0.874649703502655
+            },
+            "category_confidence": 0.8433121293783188,
+            "risk_score": 2.7617732249200344,
+            "risk_probabilities": {
+              "0": 0.025395434349775314,
+              "1": 0.06128266081213951,
+              "2": 0.38793402910232544,
+              "3": 0.1769290268421173,
+              "4": 0.348458856344223
+            },
+            "risk_confidence": 0.17839977579812205
+          }
+        },
+        {
+          "site": "bumble",
+          "doc": "tos",
+          "section": "9-beepitched",
+          "quote": "you will not use the feature to create a Pitch about, or invite to Co-Pitch, a person who is a resident of Washington State",
+          "plain": "The AI pitch-card feature is simply forbidden for Washington State residents.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "you will not use the feature to create a Pitch about, or invite to Co-Pitch, a person who is a resident of Washington State"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0025225570425391197,
+              "arbitration": 0.004002169705927372,
+              "auto_renew": 0.010080908425152302,
+              "content_license": 0.0026125190779566765,
+              "other": 0.9807819128036499
+            },
+            "category_confidence": 0.9759773910045624,
+            "risk_score": 1.9504070617258549,
+            "risk_probabilities": {
+              "0": 0.21881818771362305,
+              "1": 0.3500344753265381,
+              "2": 0.05374452471733093,
+              "3": 0.016727518290281296,
+              "4": 0.36067524552345276
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "temu",
+          "doc": "tos",
+          "section": "10-purchases",
+          "quote": "YOU SHOULD NOT RELY ON THE STRIKE-THROUGH PRICE IN YOUR PURCHASE DECISION.",
+          "plain": "Temu warns that the crossed-out \u201coriginal\u201d price should not be trusted when deciding whether to buy.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "YOU SHOULD NOT RELY ON THE STRIKE-THROUGH PRICE IN YOUR PURCHASE DECISION."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0026777535676956177,
+              "arbitration": 0.015782799571752548,
+              "auto_renew": 0.07677049934864044,
+              "content_license": 0.005949916783720255,
+              "other": 0.8988190293312073
+            },
+            "category_confidence": 0.8735237866640091,
+            "risk_score": 1.8376656556501985,
+            "risk_probabilities": {
+              "0": 0.1905851513147354,
+              "1": 0.43064606189727783,
+              "2": 0.048128318041563034,
+              "3": 0.01179900299757719,
+              "4": 0.31884148716926575
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "irobot",
+          "doc": "tos",
+          "section": "irobot-s-pet-owner-official-promise",
+          "quote": "If your J Series Product is soiled due to a failure to avoid solid cat or dog waste, iRobot will provide you with a replacement product free of charge.",
+          "plain": "If the vacuum fails to dodge pet waste and gets soiled, iRobot replaces it free.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "If your J Series Product is soiled due to a failure to avoid solid cat or dog waste, iRobot will provide you with a replacement product free of charge."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0002741346834227443,
+              "arbitration": 0.03693469241261482,
+              "auto_renew": 0.0006806561141274869,
+              "content_license": 0.0002896842488553375,
+              "other": 0.9618208408355713
+            },
+            "category_confidence": 0.9522760510444641,
+            "risk_score": 0.2518339940579608,
+            "risk_probabilities": {
+              "0": 0.9302353858947754,
+              "1": 0.008117437362670898,
+              "2": 0.0010359988082200289,
+              "3": 0.0007998290238901973,
+              "4": 0.059811268001794815
+            },
+            "risk_confidence": 0.7901383382850327
+          }
+        },
+        {
+          "site": "apple",
+          "doc": "tos",
+          "section": "f-services-and-content-usage-rules-2",
+          "quote": "You may burn an audio playlist of purchased music to disc for listening purposes up to seven (7) times; this limitation does not apply to DRM-free Content.",
+          "plain": "An old-school rule still limits how many times you can burn purchased music playlists to a CD.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "You may burn an audio playlist of purchased music to disc for listening purposes up to seven (7) times; this limitation does not apply to DRM-free Content."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.001580093870870769,
+              "arbitration": 0.00561246182769537,
+              "auto_renew": 0.01583792455494404,
+              "content_license": 0.035843633115291595,
+              "other": 0.9411258697509766
+            },
+            "category_confidence": 0.9264073371887207,
+            "risk_score": 1.2744212481193244,
+            "risk_probabilities": {
+              "0": 0.3976461589336395,
+              "1": 0.35143592953681946,
+              "2": 0.03747076913714409,
+              "3": 0.0057451860047876835,
+              "4": 0.20770205557346344
+            },
+            "risk_confidence": 0
+          }
+        },
+        {
+          "site": "grammarly",
+          "doc": "tos",
+          "section": "13-5-force-majeure",
+          "quote": "acts of God, pandemics, acts of civil or military authorities, riots or civil disobedience, zombie apocalypse, wars, strikes or labor disputes",
+          "plain": "Superhuman's list of excused events includes a zombie apocalypse alongside wars and strikes.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "acts of God, pandemics, acts of civil or military authorities, riots or civil disobedience, zombie apocalypse, wars, strikes or labor disputes"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.00022033661662135273,
+              "arbitration": 0.00451697176322341,
+              "auto_renew": 0.000783050840254873,
+              "content_license": 0.00026519058155827224,
+              "other": 0.9942144751548767
+            },
+            "category_confidence": 0.9927680939435959,
+            "risk_score": 1.1779836264904588,
+            "risk_probabilities": {
+              "0": 0.6504876017570496,
+              "1": 0.06812193244695663,
+              "2": 0.0061402334831655025,
+              "3": 0.003419663989916444,
+              "4": 0.27183055877685547
+            },
+            "risk_confidence": 0.01834697792461759
+          }
+        }
+      ],
+      "verification": {
+        "total": 8,
+        "verified": 8,
+        "dropped": 0,
+        "by_match_type": {
+          "exact": 8
+        }
+      },
+      "usage": {
+        "prompt_tokens": 2284945,
+        "completion_tokens": 9690,
+        "total_tokens": 2294635,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 8845
+        }
+      },
+      "corpus": {
+        "sites": 95,
+        "documents": 174,
+        "chars": 10372522,
+        "est_tokens": 2593130
+      }
+    },
+    "Who keeps my data after I delete my account?": {
+      "title": "After you delete an account, many companies keep data for years: Ancestry cannot remove research DNA, Bumble keeps core identifiers for six years, and PayPal, Adobe and Hinge keep records for a decade, while Signal keeps messages only on your device.",
+      "verdict": "Across the corpus, deletion usually starts a retention schedule rather than ending it: periods range from a 90-day backup window to ten years or more, and some data (shared content, forked code, research DNA) persists outside your control indefinitely. The worst behavior is Ancestry's inability to remove de-identified DNA from research, followed by Bumble's six-year retention of core identifiers; the best is Signal, which keeps message history on your own devices rather than its servers.",
+      "findings": [
+        {
+          "site": "ancestry",
+          "doc": "privacy",
+          "section": "ancestry:privacy:10-how-can-i-delete-my-personal-information-2",
+          "quote": "If you have agreed to our Informed Consent to Research, we will not be able to remove your de-identified Genetic Information from active or completed research projects, but we will not use it for any new research projects.",
+          "plain": "Deleting your account can erase your DNA data from active systems, but de-identified genetic data already used in research stays in those projects permanently.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "If you have agreed to our Informed Consent to Research, we will not be able to remove your de-identified Genetic Information from active or completed research projects, but we will not use it for any new research projects."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.10336700826883316,
+              "arbitration": 0.00235618744045496,
+              "auto_renew": 0.04071221873164177,
+              "content_license": 0.11245834827423096,
+              "other": 0.7411062121391296
+            },
+            "category_confidence": 0.676382765173912,
+            "risk_score": 2.097798451781273,
+            "risk_probabilities": {
+              "0": 0.00536660710349679,
+              "1": 0.1618804931640625,
+              "2": 0.6590632796287537,
+              "3": 0.07696707546710968,
+              "4": 0.0967225432395935
+            },
+            "risk_confidence": 0.6308117755688727
+          }
+        },
+        {
+          "site": "bumble",
+          "doc": "privacy",
+          "section": "bumble:privacy:4-lawful-basis",
+          "quote": "Geocoordinates, email, external IDs, phone number, gender, city, birthday, and name are retained for six years from account deletion/erasure",
+          "plain": "Bumble keeps your name, email, phone number, gender, city and birthday for six years after you delete your account.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Geocoordinates, email, external IDs, phone number, gender, city, birthday, and name are retained for six years from account deletion/erasure"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.10081178694963455,
+              "arbitration": 0.0016028631944209337,
+              "auto_renew": 0.010761874727904797,
+              "content_license": 0.021976029500365257,
+              "other": 0.8648473620414734
+            },
+            "category_confidence": 0.8310592025518417,
+            "risk_score": 2.872137675061822,
+            "risk_probabilities": {
+              "0": 0.002869006944820285,
+              "1": 0.02675975300371647,
+              "2": 0.2629367709159851,
+              "3": 0.5102332234382629,
+              "4": 0.1972011774778366
+            },
+            "risk_confidence": 0.5647796039702371
+          }
+        },
+        {
+          "site": "paypal",
+          "doc": "privacy",
+          "section": "paypal:privacy:how-long-we-store-your-personal-information",
+          "quote": "Personal Information used for the ongoing relationship between you and PayPal is stored for the duration of the relationship plus a period of 10 years",
+          "plain": "PayPal keeps information tied to your relationship with it for ten years after that relationship ends.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Personal Information used for the ongoing relationship between you and PayPal is stored for the duration of the relationship plus a period of 10 years"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.011148308403789997,
+              "arbitration": 0.001872887834906578,
+              "auto_renew": 0.024860156700015068,
+              "content_license": 0.017947472631931305,
+              "other": 0.9441711902618408
+            },
+            "category_confidence": 0.930213987827301,
+            "risk_score": 2.2524152733385563,
+            "risk_probabilities": {
+              "0": 0.014111950062215328,
+              "1": 0.2511383593082428,
+              "2": 0.44993510842323303,
+              "3": 0.037851911038160324,
+              "4": 0.2469627410173416
+            },
+            "risk_confidence": 0.32405028957873583
+          }
+        },
+        {
+          "site": "adobe",
+          "doc": "privacy",
+          "section": "adobe:privacy:how-long-does-adobe-retain-my-information",
+          "quote": "personal information related to our contract and business transactions with you, which we retain for ten years after your last interaction with us",
+          "plain": "Adobe keeps contract and transaction records for ten years after your last interaction, even if you closed your account.",
+          "severity": "high",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "personal information related to our contract and business transactions with you, which we retain for ten years after your last interaction with us"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.010106410831212997,
+              "arbitration": 0.0012497127754613757,
+              "auto_renew": 0.014949866570532322,
+              "content_license": 0.007759014144539833,
+              "other": 0.9659349322319031
+            },
+            "category_confidence": 0.9574186652898788,
+            "risk_score": 2.104851819574833,
+            "risk_probabilities": {
+              "0": 0.011042337864637375,
+              "1": 0.24508674442768097,
+              "2": 0.5414423942565918,
+              "3": 0.03283394128084183,
+              "4": 0.16959461569786072
+            },
+            "risk_confidence": 0.46733783930540085
+          }
+        },
+        {
+          "site": "hinge",
+          "doc": "privacy",
+          "section": "hinge:privacy:9-how-long-we-retain-your-data",
+          "quote": "we keep transaction data for 10 years to comply with tax and accounting legal requirements",
+          "plain": "Hinge keeps your transaction records for ten years for tax and accounting reasons after you leave.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "we keep transaction data for 10 years to comply with tax and accounting legal requirements"
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0033535677939653397,
+              "arbitration": 0.0037159998901188374,
+              "auto_renew": 0.032019250094890594,
+              "content_license": 0.004094226751476526,
+              "other": 0.9568170309066772
+            },
+            "category_confidence": 0.9460212886333466,
+            "risk_score": 1.549687560647726,
+            "risk_probabilities": {
+              "0": 0.10997341573238373,
+              "1": 0.6273041367530823,
+              "2": 0.05911312252283096,
+              "3": 0.010280165821313858,
+              "4": 0.19332917034626007
+            },
+            "risk_confidence": 0.35863801588614774
+          }
+        },
+        {
+          "site": "github",
+          "doc": "tos",
+          "section": "github:tos:2-upon-cancellation",
+          "quote": "We will not delete Content that you have contributed to other Users' repositories or that other Users have forked.",
+          "plain": "Deleting your account does not delete code you contributed to other people's repositories or copies others forked.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "We will not delete Content that you have contributed to other Users' repositories or that other Users have forked."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0034060003235936165,
+              "arbitration": 0.100327268242836,
+              "auto_renew": 0.012089123018085957,
+              "content_license": 0.012011626735329628,
+              "other": 0.8721660375595093
+            },
+            "category_confidence": 0.8402075469493866,
+            "risk_score": 0.9060945543460548,
+            "risk_probabilities": {
+              "0": 0.7039886713027954,
+              "1": 0.08193351328372955,
+              "2": 0.013604137115180492,
+              "3": 0.004941616673022509,
+              "4": 0.19553197920322418
+            },
+            "risk_confidence": 0.24492120471162093
+          }
+        },
+        {
+          "site": "airbnb",
+          "doc": "privacy",
+          "section": "airbnb:privacy:10-2-shared-personal-information",
+          "quote": "Personal information you have shared with other Members, such as Reviews and forum postings, may continue to be publicly visible on Airbnb, even after your Airbnb Account is canceled.",
+          "plain": "Your reviews and forum posts can stay publicly visible on Airbnb after you cancel your account.",
+          "severity": "med",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Personal information you have shared with other Members, such as Reviews and forum postings, may continue to be publicly visible on Airbnb, even after your Airbnb Account is canceled."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.02445949986577034,
+              "arbitration": 0.0014206537744030356,
+              "auto_renew": 0.05819966271519661,
+              "content_license": 0.08015209436416626,
+              "other": 0.8357681035995483
+            },
+            "category_confidence": 0.7947101294994354,
+            "risk_score": 2.0368662998080254,
+            "risk_probabilities": {
+              "0": 0.006586833391338587,
+              "1": 0.3823087215423584,
+              "2": 0.3810710906982422,
+              "3": 0.027718104422092438,
+              "4": 0.20231527090072632
+            },
+            "risk_confidence": 0.12496671197004616
+          }
+        },
+        {
+          "site": "signal",
+          "doc": "privacy",
+          "section": "signal:privacy:messages",
+          "quote": "Your message history is stored on your own devices.",
+          "plain": "Signal does not keep your message history on its servers; it stays on your own devices.",
+          "severity": "low",
+          "verification": {
+            "verified": true,
+            "match_type": "exact",
+            "matched_text": "Your message history is stored on your own devices."
+          },
+          "snap": {
+            "category": "other",
+            "category_probabilities": {
+              "data_sale": 0.0012607004027813673,
+              "arbitration": 0.07282252609729767,
+              "auto_renew": 0.001068687648512423,
+              "content_license": 0.0010975615587085485,
+              "other": 0.9237505197525024
+            },
+            "category_confidence": 0.904688149690628,
+            "risk_score": 0.2748208836419508,
+            "risk_probabilities": {
+              "0": 0.9269428253173828,
+              "1": 0.004636475350707769,
+              "2": 0.0012187424581497908,
+              "3": 0.0010612501064315438,
+              "4": 0.0661407932639122
+            },
+            "risk_confidence": 0.770982596965041
+          }
+        }
+      ],
+      "verification": {
+        "total": 8,
+        "verified": 8,
+        "dropped": 0,
+        "by_match_type": {
+          "exact": 8
+        }
+      },
+      "usage": {
+        "prompt_tokens": 2284948,
+        "completion_tokens": 5921,
+        "total_tokens": 2290869,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5079
+        }
+      },
+      "corpus": {
+        "sites": 95,
+        "documents": 174,
+        "chars": 10372522,
+        "est_tokens": 2593130
+      }
+    }
+  }
+}

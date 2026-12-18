@@ -1,0 +1,869 @@
+Terms & Conditions : Target
+
+skip to main contentskip to footer
+
+Terms & Conditions
+
+Your Use of This Website is Governed By These Terms & Conditions
+
+LAST UPDATED: September 10, 2026
+
+Welcome to Target.com. These Terms & Conditions apply to the Target website located at www.target.com and all other sites, mobile sites, services, applications, platforms and tools where these Terms & Conditions appear or are linked (collectively, the "Site"). As used in these Terms & Conditions, "Target", "us" or "we" refers to Target Corporation and its subsidiaries and affiliates.
+
+Please read the following Terms & Conditions carefully as they affect your legal rights. These Terms & Conditions include a “Dispute Resolution” section that contains an arbitration agreement, class action waiver, and jury trial waiver. As set forth below, the arbitration agreement requires that most disputes and claims that arise between us be resolved in individual arbitration instead of in court. In arbitration there is less discovery and appellate review than in court.
+
+Introduction
+• Introduction
+• Content
+• License & Access
+• Agentic Commerce and Delegated Acces
+• Unlawful or Prohibited Uses
+
+Your Account
+• Your Account
+• Modification & Termination
+• User Reviews, Comments & Submissions
+
+Target Services/Programs
+• Target Circle™ Loyalty Program
+• Target Circle 360™ Membership
+• E-Sign Terms
+• Order Pickup and Drive Up
+• Target Wallet
+• Target Plus™
+
+Transactions
+• User Transactions
+• Limitations on Quantity
+• Colors
+• Availability, Errors & Inaccuracies
+• Healthcare Information
+• Rules for Promotions
+• Returns
+• Gift Cards & Certificates
+• Music Downloads
+• Video, Movie, TV Program & Computer Game Ratings
+• Mobile Terms and Conditions
+
+Miscellaneous
+• Mobile Application Users
+• Links to Third-Parties’ Websites
+• Filtering
+• Risk of Loss
+• Export Policy
+• Financial Disclosure
+• DMCA Notice - Notice & Procedure for Making Claims of Copyright Infringement
+• Disclaimers of Warranties
+• Jurisdictional Issues
+• Limitation of Liability
+• Indemnification & Defense
+• Notices & Electronic Communications
+• Notice for California Residents
+• Dispute Resolution (Including Arbitration Agreement, Class Action Waiver & Jury Trial Waiver)
+• Choice of Law & Forum Selection
+• Miscellaneous
+• Contact Us
+
+Introduction
+• Introduction
+• Content
+• License & Access
+• Unlawful or Prohibited Uses
+
+Introduction
+
+BY ACCESSING OR OTHERWISE USING THE SITE YOU AGREE TO THESE TERMS & CONDITIONS. Any person or entity who interacts with the Site through the use of crawlers, robots, browsers, data mining or extraction tools, or other functionality, whether such functionality is installed or placed by such person or entity or a third party, is considered to be using the Site. If at any time you do not accept all of these Terms & Conditions, you must immediately stop using the Site. Certain areas within the Site may be governed by additional terms and policies ("Additional Terms"). By using those areas of the Site, you agree to the Additional Terms. The Additional Terms are incorporated into these Terms & Conditions, and any reference to these Terms & Conditions includes the Additional Terms.
+
+Content
+
+All content included on the Site such as text, graphics, logos, images, audio clips, video, data, music, software, application updates, and other material (collectively "Content") is owned or licensed property of Target or its suppliers or licensors, including Target Plus Partners (as defined herein), and is protected by copyright, trademark, patent or other proprietary rights. The collection, arrangement and assembly of all Content on the Site is the exclusive property of Target Brands, Inc. and protected by U.S. and international copyright laws. Target and its suppliers and licensors, including Target Plus Partners, expressly reserve all intellectual property rights in all Content.
+
+License and Access
+
+Target grants you a limited license to access and make personal use of the Site and the Content for NONCOMMERCIAL PURPOSES ONLY and only to the extent such use does not violate these Terms & Conditions including, without limitation, the prohibitions listed in the "UNLAWFUL OR PROHIBITED USES" section of these Terms & Conditions. You may download, print and copy Content for personal, noncommercial purposes only, provided you do not modify or alter the Content in any way, delete or change any copyright or trademark notice, or violate these Terms & Conditions in any way. Accessing, downloading, printing, posting, storing or otherwise using the Site or any of the Content for any commercial purpose, whether on behalf of yourself or on behalf of any third party, constitutes a material breach of these Terms & Conditions. The Site is intended for use by individuals 13 years of age or older. If you are under 18, you may use this Site only with involvement of a parent or guardian.
+
+Agentic Commerce and Delegated Access
+
+The terms in this section apply if you expressly authorize an autonomous agent powered through AI to access and perform certain functions in your Target account on your behalf without continuous human oversight (an “Agentic Commerce Tool”). Only Agentic Commerce Tools provided by Target or by third parties that are expressly approved by you and authorized by Target are permitted to access, navigate, query, or otherwise interact with the Site (each an “Approved Agent” or “Agent”). The current Approved Agents are: Target’s AI Shopping Assistant, OAI, Google and Microsoft. Target may add, remove, or otherwise modify the list of Approved Agents at any time and in its sole discretion.
+
+All other Agentic Commerce Tools are unauthorized, expressly prohibited, and may not be used to access, log into, scrape, query, or otherwise interact with or gather data from the Site under any circumstances, whether directly or through API call(s), automated use of user credentials, or other means. Approved Agents cannot be used in combination with other, unapproved Agentic Commerce Tools, unless separately and expressly authorized by Target in writing. Target may implement technical or other controls to limit any Agentic Commerce Tool’s access to, use of, or ability to interact with the Site at any time and in its sole discretion.
+
+By enabling an Approved Agent, you expressly authorize that Agent to act on your behalf in your Target account. These permissions may include signing in to your account, creating or modifying carts, placing orders, and initiating returns, subject to any limits you approve. Actions taken by an Approved Agent within the scope of your approved permissions will be treated as actions authorized by you. Transactions placed by an Approved Agent are subject to Target’s standard return policy. You are responsible for reviewing activity performed by your Approved Agent and for promptly notifying the Approved Agent and Target of any activity you believe is unauthorized or outside the scope of permissions you approved.
+
+If you link your Target account to an account you have with a third-party Approved Agent, you may revoke that Approved Agent’s access at any time through the account settings in your Target profile. Upon revocation, the third-party Agent will no longer be permitted to act on your behalf. Target may suspend or revoke a third-party Agent’s access, in whole or in part, if we detect suspected fraud, misuse, policy violations, security concerns, or other activity that may pose risk to you or to Target. Target may suspend or revoke a third-party Agent’s access if an Agent circumvents, undermines, or avoids limits, technical measures, or restrictions on an Agent’s access to, use of, or ability to interact with the Site. You may not use an Agent for any unlawful or prohibited uses, as outlined below in these Terms & Conditions. This means that you may not use an Agent to introduce code or otherwise engage with the Site, its Content, or Site visitors in a manner that adversely affects the operation of the Site, the Content, or Target’s servers or systems.
+
+Target is not responsible for the conduct of any third-party Agentic Commerce Tool. Your use of an Approved Agent may also be subject to that Agent’s separate terms and conditions or additional Target terms. Target’s authorization of an Approved Agent does not make that Agent an employee, partner, or representative of Target.
+
+By authorizing an Approved Agent, you consent to Target sharing necessary account, order, and transaction information with that agent consistent with Target’s Privacy Policy.
+
+Purchases and other actions taken by an Approved Agent that you have authorized are considered transactions authorized by you. Target will evaluate disputes involving an Approved Agent based on the permissions in effect at the time of the transaction, applicable account protections, relevant evidence of authorization, and applicable law.
+
+Target does not purport to guarantee that any Approved Agent will act exactly as you intend in all circumstances. You should review orders, account activity, and settings regularly.
+
+Unlawful or Prohibited Uses
+
+The Site may only be used for lawful purposes in accordance with the terms of the license granted in these Terms & Conditions. As a condition of your use of this Site, you warrant to Target that you will not (and will not assist or encourage any third party to) use the Site in any way or for any purpose that is unlawful or is prohibited by these Terms & Conditions. Whether on behalf of yourself or on behalf of any third party, YOU MAY NOT:
+
+Make any commercial use of the Site or its Content, including making any collection or use of any product listings, descriptions, prices or images;
+
+Download, copy or transmit any Content for the benefit of any other merchant;
+
+Use or attempt to use any engine, software, tool, agent, data or other device or mechanism (including browsers, spiders, robots, avatars or intelligent agents) to navigate or search the Site other than the search engine and search agents provided by Target, generally publicly available browsers, or Approved Agent;
+
+Frame, mirror or use framing techniques on any part of the Site without Target’s express prior written consent;
+
+Make any use of data extraction, scraping, mining or other data gathering tools, or create a database by systematically downloading or storing Site content, or otherwise scrape, collect, store or use any Content, account information, product listings, descriptions, prices or images, except pursuant to the limited license granted by these Terms & Conditions;
+
+Use any meta tags or any other hidden text utilizing Target’s name or marks;
+
+Misrepresent the identity of a user, impersonate any person or entity, falsely state or otherwise misrepresent your affiliation with any person or entity in connection with the Site, or express or imply that we endorse any statement you make;
+
+Use an unapproved buying agent to conduct transactions on the Site;
+
+Conduct fraudulent activities on the Site;
+
+Violate or attempt to violate the security of the Site, whether in an automated fashion or otherwise, including, without limitation: (i) accessing data not intended for you or logging onto a server or an account that you are (a) not authorized to access or, (b) in the case of a user account, not the registered user of such account; (ii) trying to change the behavior of the Site; (iii) attempting to probe, scan or test the vulnerability of a system or network, or to breach security or authentication measures; (iv) attempting to interfere with service to any user, host or network, including, without limitation, via means of submitting malware to the Site, overloading, "flooding," "spamming," "mailbombing" or "crashing"; (v) forging any header or any part of the header information in any email or posting; or (vi) forging communications on behalf of the Site (impersonating the Target Site) or to the Site (impersonating another user whether such user provided their approval for such action(s) or not);
+
+Send unsolicited or unauthorized email on behalf of Target or any Target Plus Partner, including promotions and/or advertising of products or services;
+
+Tamper with the Site or use or attempt to use any device, software, routine or data that interferes or attempts to interfere with the working or functionality of the Site or any activity being conducted on the Site;
+
+Use the Site or provide any User Content to defame, abuse, harass, stalk, unlawfully track, threaten or otherwise violate the rights of others, including others’ privacy rights or rights of publicity;
+
+Harvest or collect personally identifiable information about other users of the Site;
+
+Restrict or inhibit any other person from using the Site (including, without limitation, by hacking or defacing any portion of the Site);
+
+Use the Site to advertise or offer to sell or buy any goods or services without Target’s express prior written consent;
+
+Reproduce, duplicate, copy, sell, resell or otherwise exploit for any commercial purposes any portion of, use of, or access to the Site;
+
+Modify, adapt, translate, reverse engineer, decompile or disassemble any portion of the Site; or
+
+Remove any copyright, trademark or other proprietary rights notice from the Site or materials originating from the Site.
+
+Your Account
+• Your Account
+• Modification & Termination
+• User Reviews, Comments & Submissions
+
+Your Account
+
+You may be required to register with Target in order to access certain services or areas of the Site. With respect to any such registration, we may refuse to grant to you the user name you request. Your user name and password are for your personal use only, and you will not share your user name or password with any individual or third party (other than Target). If you use the Site, you are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer, and you agree to accept responsibility for all activities that occur under your account or password, including when using an Approved Agent. In addition to all other rights available to Target including those set forth in these Terms & Conditions, Target reserves the right, in its sole discretion, to terminate your account, refuse service to you, or cancel orders.
+
+Modification & Termination
+
+Target may at any time: (i) modify or discontinue any part of the Site; (ii) charge, modify or waive fees required to use the Site; or (iii) offer opportunities to some or all Site users. Target reserves the right to make changes to these Terms & Conditions at any time, and such changes will be effective immediately upon being posted on the Site. Each time you use the Site, you should review the current Terms & Conditions. You can determine when these Terms & Conditions were last revised by referring to the "LAST UPDATED" legend at the top of these Terms & Conditions. Your continued use of the Site will indicate your acceptance of the current Terms & Conditions; however, any change to these Terms & Conditions after your last usage of the Site will not be applied retroactively. Target reserves the right, without notice and at its sole discretion, to terminate your account or your use of the Site and to block or prevent future access to and use of the Site (i) if you violate any of these Terms & Conditions, (ii) for any other reason or (iii) for no reason. Upon any such termination, your right to use the Site will immediately cease.
+
+You agree that we shall not be liable to you or any third party for any termination of your access to the Site. Upon termination, all provisions of these Terms & Conditions which are by their nature intended to survive termination, all representations and warranties, all limitations of liability and all indemnities shall survive such termination.
+
+User Reviews, Comments & Submissions
+
+Target welcomes your reviews, comments, and other communications (including, without limitation, any content or other data entered into any search fields, chat tools, or other areas of the Site where you can submit content), photos, videos, or any other content that you submit through or to the Site, or any content or information you publish through any social media and allow Target to feature, such as your name, social media handle, accompanying text, and any images, videos, or audio from your social media accounts (e.g. Twitter™, Instagram™, Pinterest™) (collectively, "User Content") as long as the User Content submitted by you complies with these Terms & Conditions. User Content will not include any photographs or images you submit as part of a Transaction (as defined below). You agree that any User Content: will be accurate; will not violate or facilitate the violation of any law or regulation; will not violate any right of a third party, including copyright, trademark, privacy or publicity rights; will not cause injury to any person or entity; and will not contain, or provide links to, obscene, profane, or threatening language, malware, political campaigning, commercial solicitation, chain letters, mass mailings, any form of "spam", or any material that could be considered harmful, sexually explicit, exploitative, indecent, lewd, violent, abusive, or degrading. You are solely responsible for the User Content you submit, and Target assumes no liability for any User Content submitted by you. You acknowledge and agree that we reserve the right (but have no obligation) to do any or all of the following, in our sole discretion: (i) monitor User Content; (ii) alter, remove, or refuse to post or allow to be posted any User Content; and/or (iii) disclose any User Content, and the circumstances surrounding its transmission, to any third party. For any User Content you submit, you grant to Target a non-exclusive, sub-licensable, fully paid-up, perpetual, irrevocable, royalty-free, transferable right and license to use, display, perform, transmit, copy, modify, delete, adapt, publish, translate, create derivative works from, sell and distribute such User Content and to incorporate the User Content into any form, medium, or technology, now known or hereafter developed, throughout the world, including but not limited to non-digital media and advertising channels, such as in-store marketing, all without compensation to you. For this reason, do not send us any User Content that you do not wish to license to us, including any confidential information or any original creative materials such as stories, product ideas, computer code or original artwork. In addition, you grant to Target the right to include the name provided along with the User Content submitted by you; provided, however, Target shall have no obligation to include such name with such User Content. We are not responsible for the use or disclosure of any personal information that you voluntarily disclose in connection with any User Content you submit. You represent and warrant that you have all rights necessary for you to grant the licenses granted in this section, including but not limited to permission from or on behalf of any individuals that appear in the User Content to use, and grant to third parties such as Target the right to use, their name, image, voice and/or likeness without compensation to you or any other person or entity. You further irrevocably waive any "moral rights" or other rights with respect to attribution of authorship or integrity of materials regarding User Content that you may have under any applicable law under any legal theory.
+
+Content is also provided by third party visitors to the Site. Please note that Site visitors may post content that is inaccurate, misleading, or deceptive. Target neither endorses nor is responsible for any opinion, advice, information, or statements made by third parties. The opinions expressed by third parties reflect solely the opinions of the individuals who submitted such opinions and may not reflect the opinions of Target.
+
+Target Services/Programs
+• Target Circle™ Loyalty Program
+• Target Circle 360™ Membership
+• E-Sign Terms
+• Order Pickup and Drive Up
+• Target Wallet
+• Target Plus™
+
+Target Circle Loyalty Program
+
+Target Circle is a voluntary loyalty program. By joining or using Target Circle you agree to these Target Circle Terms and the Privacy Policy then in effect, including but not limited to the Financial Incentive Program disclosure in Section 6. Target may update the Target Circle Terms or make any changes to the Target App or to the Site at any time without notice. You agree to any updates to the Target Circle Terms by continuing to participate in the program.
+
+In the Target Circle Terms, these words are defined as follows:
+
+Target Circle is a loyalty program offered by Target Corporation.
+
+Target Circle Terms are these terms that govern the Target Circle program.
+
+Target Circle Deals are Target Circle-specific discounts and promotions that will apply automatically to your purchase when you identify as a Target Circle member at checkout.
+
+Target Circle Rewards are rewards which can be earned by Target Circle members.
+
+Target Circle Bonus is a personalized offer that you may get while being a member of Target Circle either to receive additional savings or promotional items or to earn Target Circle Rewards.
+
+Target Circle Card (formerly RedCard) means Target Debit Card, Target Credit Card, Target™ Mastercard®, and Target Circle Card Account (Target Circle Card Reloadable Account).
+
+Community Giving Program is the program which provides Target Circle members the opportunity to earn and cast votes to help direct where Target makes its Donation to Nonprofits.
+
+Nonprofits are the nonprofit organizations selected by Target for the Community Giving Program.
+
+Donation is the charitable donation Target makes to Nonprofits in the Community Giving Program.
+
+Voting Period is the time period during which Target Circle members can cast votes for Nonprofits in the Community Giving Program.
+
+Receiving Target Circle Benefits
+
+When you are a Target Circle member, in order to receive, earn and redeem the Target Circle benefits, you need to provide your first and last name and a valid email address in your Target account. In order to receive birthday rewards, you also need to provide your birthday (month and day) in your Target Circle account.
+
+To earn Target Circle Rewards and Community Giving Program votes, you must identify yourself as a Target Circle member when you make a purchase at Target. When you make a purchase in Target stores, you can identify yourself as a Target Circle member at checkout by entering your mobile telephone number (provided that you have already enrolled as a member by providing your first and last name and a valid email address, as stated above, and have provided a valid U.S. mobile telephone number in your Target Circle account), by scanning the Wallet barcode in the Target App, or by paying with the Target Circle Card connected to your Target Circle account. As of January 18, 2023, Target Circle Cards can no longer be connected to a Target Circle account. If you connected your Target Circle Card to your Target Circle account prior to January 18, 2023, you can continue to use that Target Circle Card to identify yourself as Target Circle member as long as you do not change the Target Circle Card number connected to your Target Circle account. You need to provide a valid United States mobile telephone number in your Target account if you want to use your mobile telephone number to identify yourself as a Target Circle member at checkout. When you make a purchase on Target.com or in the Target App, you can identify yourself as a Target Circle member by signing into your Target account before you place your order.
+
+For in-store transactions, if you identify yourself as a Target Circle member in a single transaction using multiple identification methods (e.g., provide your telephone number and pay with the Wallet) that are not associated with the same Target Circle account, Target Circle benefits will be awarded to and/or redeemed from only one of the associated Target Circle accounts, which will be determined at Target’s sole discretion.
+
+Target Circle Rewards and Community Giving Program votes do not expire as long as you are actively participating in the Target Circle program. Target Circle Rewards will expire if you have not earned or redeemed any Target Circle Rewards for one year. As of September 28, 2023, if you have only provided a mobile telephone number, but have not completed your enrollment as a Target Circle member by providing your first and last name and your email address to associate with your account, then you will no longer be eligible to earn any new Target Circle Rewards; any Target Circle Rewards accumulated prior to September 28, 2023 will remain available for redemption (subject to the one-year expiration timeframe) if you complete your enrollment. If you do not participate in Target Circle for more than one year, Target reserves the right to expire any uncast Community Giving Program votes and/or delete your Target Circle account without notice to you. Neither Target Circle Rewards nor Community Giving Program votes will be reinstated if they expire. Community Giving Program votes may expire before the end of any particular Voting Period.
+
+One Target Circle membership is permitted per guest. Your membership and any Target Circle benefits, including Target Circle Rewards and Community Giving Program votes, are non-transferable and are subject to future Target Circle Terms. Neither Target Circle Rewards nor Community Giving Program votes can be combined or transferred between Target or Target Circle accounts.
+
+Target Circle may be used only for personal, family and household purposes. You agree that you will not use Target Circle for business or commercial purposes. Resellers are expressly excluded from Target Circle. If you purchase items in violation of these Target Circle Terms, including purchasing items for resale, Target reserves the right to not award Target Circle Rewards and Community Giving Program votes, to deduct improperly awarded Target Circle Rewards and Community Giving Program votes, and/or to terminate your participation in Target Circle.
+
+To the extent that you sign up for any benefit via an offer from a third party, any fees paid to such third party may be non-refundable and will be subject to the terms and conditions set forth by the third party, and disclosed to you, at the time of sign up.
+
+Opting out of Target Circle and forfeiture of Target Circle Benefits.
+
+If you no longer wish to be a Target Circle Member, you can opt out of Target Circle here. Opting out of Target Circle will not serve as cancellation of any Target Circle Card or Target Circle 360™ membership, if applicable to you; those cancellations are handled separately. Please call Target Card Services at 1-800-659-2396 for information about cancelling your Target Circle Card. To cancel your Target Circle 360 membership, please go to the Membership section of your Target account page.
+
+If you opt out of Target Circle, any accumulated Target Circle Rewards and Community Giving Program votes will be deleted and you may not have access to other Target Circle benefits. If you later re-join Target Circle, any deleted Target Circle Rewards or Community Giving Program votes will not be reinstated.
+
+If you or Target delete, suspend or close your Target Circle account or your Target account, any accumulated Target Circle Rewards and Community Giving Program votes will be deleted and you may not have access to other Target Circle benefits. Any deleted Target Circle Rewards or Community Giving Program votes will not be reinstated. In the event of any abusive or fraudulent activity related to Target Circle, and/or any violation of these Target Circle Terms, as determined in our sole discretion, Target reserves the right to make any adjustments to your Target Circle account and/or terminate your participation in Target Circle at any time.
+
+If you enroll or participate in Target Circle using an invalid telephone number, such as a toll free number, international telephone number, invalid area code or invalid exchange, Target reserves the right to delete Target Circle Rewards, Community Giving Program votes and any other Target Circle benefit associated with the invalid telephone number. Target will not reinstate any deleted Target Circle Rewards, Community Giving Program votes or other Target Circle benefits if a valid telephone number is subsequently provided.
+
+Target reserves the right to change, limit, modify or terminate Target Circle, the Target Circle Terms, and/or your membership, for any or no reason, at any time, with or without notice.
+
+Target Circle Deals
+
+Many Target Circle-specific discounts and promotions, known as Target Circle Deals, will apply automatically to your purchase when you identify as a Target Circle member at checkout.
+
+To redeem your Target Circle Deals in store, you may use your Wallet on the Target App on your mobile device, a printout of your barcode (photographs of barcodes will not be accepted) or enter the valid telephone number you provided for your Target Circle account. To redeem your Target Circle Deals on Target.com or the Target App, you must be logged in to your Target Circle account at checkout.
+
+For any item, only one item level Target Circle Deal will apply and one category level Target Circle Deal will apply. Storewide Target Circle Deals or Target Circle Bonuses can be applied with item and category level Target Circle Offers. No more than one manufacturer coupon (paper or digital) can be combined with other discounts on any item, unless otherwise stated. Target Circle Deals may be valid in store and/or online, which will be stated in the terms of the Target Circle Deal. Each Target Circle Deal may be subject to a maximum number of items per transaction and/or uses per Target Circle member. Target Circle Deals are void if prohibited by law. Target Circle Deals expire at 11:59 PM (Pacific) on the stated date of expiration, unless otherwise noted. The Target Circle Deal value may not exceed the value of the item purchased. Target Circle Deals cannot be applied with a competitor price match; see Target’s Price Match Policy for full details. Target Circle Deals cannot be applied to previous purchases. All Target Circle Deals may not be available at all stores due to product availability. All Target Circle Deals have no cash value.
+
+Target has the right to remove or cancel deals from Target Circle at any time and for any reason without notice.
+
+For Target Circle Deals with a percentage discount, the actual savings may vary based on the item price at each store.
+
+The numbers shown for total savings at the individual and global level for Target Circle Deals are specific to each account and do not reflect combined totals or the impact of any returns or exchanges that may be associated with those transactions.
+
+All Target Circle Deals are subject to local and state laws and regulations. Such deals may be restricted or void in some locations. Target shall have no liability for the impact such laws or regulations may have on the ability to utilize such deals.
+
+All descriptions, images, references, features, content, specifications, products and prices described or depicted on Target Circle are subject to change at any time without notice.
+
+Pricing, promotions and availability of items appearing in Target Circle Deals may vary by store location. Not all items are available in all markets. Descriptive, typographic and photographic errors are subject to correction and Target shall have no liability of any kind for such errors.
+
+Target Circle Bonus
+
+A Target Circle Bonus is a personalized offer that allows a member of Target Circle either to receive additional savings or promotional items or to earn Target Circle Rewards. These general terms apply to each Target Circle Bonus. Target Circle members can find any available Target Circle Bonus, including the dates and details for the specific Target Circle Bonus, on Target.com or in the Target App.
+
+For any Target Circle Bonus to receive additional savings or promotional items:
+
+To access any available Target Circle Bonuses, you must sign in to your Target Circle account and activate the Target Circle Bonus that you want to use on your Target Circle Deals page; Target Circle Bonuses will not be applied at checkout unless you choose to apply it to a specific transaction.
+
+Only a Target Circle Bonus that is on your Target Circle Deals page and is valid at the time of purchase can be redeemed. If you print your barcode and a Target Circle Bonus expires or is canceled before you redeem it, that Target Circle Bonus will not be valid.
+
+To redeem Target Circle Bonuses, you may use the Target App on your mobile device or a printout of your barcode. Photographs of barcodes will not be accepted. You may also redeem Target Circle Bonuses using the valid telephone number you provided for your Target Circle account.
+
+Target Circle Bonuses may be valid in store and/or online, which will be stated in the terms of the Target Circle Bonus. Each Target Circle Bonus may be subject to a maximum number of items per transaction and/or uses per Target Circle member. Target Circle Bonuses are void if prohibited by law. Target Circle Bonuses expire at 11:59 PM (Pacific) on the stated date of expiration, unless otherwise noted. The Target Circle Bonus value may not exceed the value of the item purchased. Target Circle Bonuses cannot be applied with a competitor price match; see Target’s Price Match Policy for full details. Target Circle Bonuses cannot be applied to previous purchases. All Target Circle Bonuses may not be available at all stores due to product availability. All Target Circle Bonuses have no cash value.
+
+Target has the right to remove or cancel Target Circle Bonuses at any time and for any reason without notice.
+
+For Target Circle Bonuses with a percentage discount, the actual savings may vary based on the item price at each store.
+
+The numbers shown for total savings at the individual and global level for Target Circle Bonuses are specific to each account and do not reflect combined totals or the impact of any returns or exchanges that may be associated with those transactions.
+
+All Target Circle Bonuses are subject to local and state laws and regulations. Such bonuses may be restricted or void in some locations. Target shall have no liability for the impact such laws or regulations may have on the ability to utilize such bonuses.
+
+All descriptions, images, references, features, content, specifications, products and prices described or depicted in connection with Target Circle Bonuses are subject to change at any time without notice.
+
+Pricing, promotions and availability of items appearing in Target Circle Bonuses may vary by store location. Not all items are available in all markets. Descriptive, typographic and photographic errors are subject to correction and Target shall have no liability of any kind for such errors.
+
+For any Target Circle Bonus to earn Target Circle Rewards or other incentives:
+
+You must activate the Target Circle Bonus, make qualifying purchases or complete qualifying actions as stated in the specific bonus, and identify yourself as a Target Circle member to receive the stated Target Circle Rewards or other incentives stated in the terms of the Target Circle Bonus.
+
+A qualifying purchase for purposes of a Target Circle Bonus is a transaction that meets all of the purchase requirements described in your bonus, such as a minimum purchase threshold or the use of a Target service (e.g., Drive Up or Order Pickup). A qualifying purchase excludes all items that do not earn Target Circle Rewards, as listed elsewhere in these Target Circle Terms.
+
+A pre-ordered item is eligible for a Target Circle Bonus only if it is shipped during the stated Target Circle Bonus period. Online, Same Day Delivery, Order Pickup and Drive Up purchases are eligible when the order is placed within the Target Circle Bonus period, but credit for the purchase isn’t received until the items ship or are ready for pickup, respectively. If qualifying purchases are returned, reversed or canceled, this may cause the transaction to no longer qualify for a Target Circle Bonus, which will be determined by Target in its sole discretion.
+
+For any Target Circle Bonus with minimum purchase thresholds, the amount is calculated before other discounts (other than Target Circle Deals and sale prices) and taxes are applied. Your purchase subtotal should be more than the required purchase threshold to qualify.
+
+Please allow 24 hours for your Target Circle Bonus to advance after in-store purchases. For online or Target App purchases, you will see your Target Circle Bonus advance once your order ships, is picked up or is delivered by a shopper if you use the Same Day Delivery service. Non-transaction Target Circle Bonus progress will reflect within 24 hours from the completion of the qualifying action.
+
+For any Target Circle Bonus that awards Target Circle Rewards, Target reserves the right to deduct any Target Circle Rewards earned from a Target Circle Bonus from your Target Circle account if you no longer qualify for the Target Circle Bonus due to the return, reversal or cancelation of qualifying purchases or are no longer deemed to have completed the qualifying action.
+
+Target Circle Bonuses are valid only for the fully enrolled Target Circle member who received the bonus and cannot be shared, copied or transferred. Limit one Target Circle Reward per Target Circle member per Target Circle Bonus. Not all Target Circle members receive Target Circle Bonuses and Target Circle Bonuses may vary. You must be a member of Target Circle at the time you make qualifying purchases or complete qualifying actions, respectively, and at the time the Target Circle Rewards are added to your Target Circle account. All other Target Circle Terms remain in effect, including the circumstances in which Target Circle Rewards expire.
+
+Target Circle Rewards
+
+As a member of Target Circle, you are eligible to earn Target Circle Rewards.
+
+Target Circle Rewards can only be redeemed for certain merchandise or services at Target. Target Circle Rewards have no cash value and cannot be redeemed for cash.
+
+Only purchases made at Target stores or online at Target.com or in the Target App or specified qualifying actions at or specified by Target are eligible to earn Target Circle Rewards.
+
+Target Circle Rewards are not earned on the following:
+adult beverage purchases;
+
+purchases of prescriptions and over-the-counter items located behind the pharmacy counter;
+
+purchases made at some partner businesses, including in-store clinics, and Target Optical;
+
+purchases made on the Shipt App and tips for shoppers;
+
+purchases made from Target through third-party sites such as Google Express;
+
+purchases of Target GiftCards;
+
+purchases of Visa, American Express and Mastercard gift cards/prepaid cards;
+
+taxes, bottle deposits, shipping, delivery, handling and all other fees or charges;
+
+payment of any Target Circle Card balance, debit card cash withdrawals at checkout and payments for insufficient funds;
+
+prior purchases; or
+
+where otherwise prohibited by law.
+
+Other restrictions may apply to earning Target Circle Rewards.
+
+To redeem Target Circle Rewards you will need a Target Circle account, including your telephone number if you joined Target Circle by providing your telephone number. Once your Target account profile is complete, you can redeem Target Circle Rewards. To redeem on your next purchase in Target stores, elect to apply the Target Circle Rewards in your Target Circle account, and then either provide your mobile telephone number (if you provided your mobile telephone number) or scan your Wallet in the Target App during checkout. To redeem on Target.com or the Target App, apply the Target Circle Rewards to your next online order during checkout on Target.com or the Target App.
+
+When you elect to redeem Target Circle Rewards, the entire amount will be applied to your next purchase as a Target discount. You cannot elect to apply only a portion of your Target Circle Rewards to a purchase. If your purchase is less than the amount of the Target Circle Rewards you have applied, the remaining amount may be unavailable for a second transaction until the first transaction has completed processing.
+
+Target Circle Rewards are applied to the total purchase amount after all other discounts have been applied to the purchase transaction, except that if you use your Target Circle Card to pay for the purchase, any applicable Target Circle Card 5% discount will be applied to the transaction after the Target Circle Rewards are redeemed.
+
+Target Circle Rewards cannot be redeemed for the following:
+adult beverage purchases;
+
+dairy product purchases;
+
+purchases of prescriptions and over-the-counter items located behind the pharmacy counter;
+
+purchases made at some partner businesses, including in-store clinics, Target Optical and Target Plus Partners;
+
+purchases made on the Shipt app and tips for shoppers;
+
+purchases made from Target through third-party sites such as Google Express;
+
+purchases of Target GiftCards;
+
+purchases of specialty gift cards and Visa, American Express and Mastercard gift cards/prepaid cards;
+
+purchases fulfilled via email (for example, video game digital downloads and digital specialty gift cards);
+
+taxes, bottle deposits, shipping, delivery, handling and all other fees or charges;
+
+payment of any Target Circle Card balance, debit card cash withdrawals at checkout and payments for insufficient funds;
+
+prior purchases; or
+
+where otherwise prohibited by law.
+
+Other restrictions may apply to redeeming Target Circle Rewards.
+
+If you return an item that was part of a purchase in which you redeemed Target Circle Rewards, the amount of your redeemed Target Circle Rewards will be credited to your Target Circle Rewards balance (up to the value of the returned item), and any remaining refund amount will be refunded according to Target’s return policy. If items that earned Target Circle Rewards are returned, the associated Target Circle Rewards may be removed from your Target Circle Rewards balance. Target reserves the right to take your Target Circle Rewards to a negative balance (i.e., a balance in your account of less than zero Target Circle Rewards). In such event you will not have redeemable Target Circle Rewards until the balance of Target Circle Rewards in your account is greater than zero.
+
+Beginning April 7, 2024, Target Circle members will no longer earn Target Circle Earnings rewards (the former name of Target Circle Rewards) at a rate of 1% of the eligible purchase amount every time a member uses a non-Target Circle Card form of payment. Any previously earned Target Circle Earnings rewards will roll over as Target Circle Rewards on the same terms and conditions as existed at the time they were received, subject to all other requirements set forth in these Target Circle Terms.
+
+For Target Circle members who had a 1% Target Circle Earnings rewards balance as of September 4, 2019, the unspent earnings were transferred to an eGiftCard which can be found in your Target account or in the Wallet in the Target App. The eGiftCard does not expire and can be redeemed for merchandise or services other than gift cards and prepaid cards at Target stores or on Target.com but cannot be redeemed for cash or credit except where required by law. View the eGiftCard for terms and conditions.
+
+Target Circle Digital Manufacturer Coupons
+
+Manufacturer coupons are digital manufacturer coupons available through Target Circle. Each coupon is valid for a single use per Target Circle account, and savings do not stack with paper manufacturer coupons. The terms and conditions applicable to each coupon will vary and will be stated at the time of adding the coupon to your Target Circle Deals page.
+
+To access any available coupons, you must sign in to your Target Circle account and activate the coupons that you want to use on your Target Circle Deals page; coupons are not applied at checkout unless you choose to apply it to the specific transaction.
+
+Only those Target Circle coupons that are activated on your Target Circle Deals page at the time of purchase can be redeemed. If you print your list and a coupon expires or is canceled before you redeem the coupon, that coupon will not be valid.
+
+To redeem Target Circle coupons, you may use the Target App on your mobile device or a printout of your barcode. Photographs of barcodes will not be accepted. You may also redeem coupons using the valid telephone number you provided for your Target account.
+
+Target has the right to remove or cancel coupons from Target Circle, and from your Target Circle Deals page, at any time and for any reason without notice.
+
+For coupons with a percentage discount, the actual savings may vary based on the item price at each store.
+
+The numbers shown for total savings at the individual and global level for Target Circle coupons are specific to each account and do not reflect combined totals or the impact of any returns or exchanges that may be associated with those transactions.
+
+All Target Circle coupons are subject to local and state laws and regulations. Such offers may be restricted or void in some locations. Target shall have no liability for the impact such laws or regulations may have on the ability to utilize such offers.
+
+All descriptions, images, references, features, content, specifications, products and prices described or depicted on Target Circle are subject to change at any time without notice.
+
+Pricing, promotions and availability of items appearing in Target Circle coupons may vary by store location. Not all items are available in all markets. Descriptive, typographic and photographic errors are subject to correction and Target shall have no liability of any kind for such errors.
+
+Birthday Reward
+
+When your birth date is included in your Target account, on or near your birthday you will receive a birthday reward. The reward can be accessed either in the Target App or on Target.com. The reward will contain the full details on how to redeem the reward, and will include any applicable redemption restrictions and expiration date. Birthday rewards given will vary and are limited to one award per year per Target Circle account.
+
+Community Giving Program
+
+Target may run multiple local Community Giving Programs. By participating in Target Circle you have access to one Community Giving Program associated with your preferred store location as designated in your Target account settings. In each Community Giving Program, Target will make a Donation to be allocated among Nonprofits. Eligibility of the Nonprofits will be determined by Target in its sole discretion. Multiple store locations may be tied to a single Community Giving Program. The Nonprofits, Donation amount and Voting Period may vary by Community Giving Program. The allocation of the Donation among the Nonprofits for each Community Giving Program will be based on the percentage of votes each Nonprofit receives during the applicable Voting Period for that Community Giving Program. With respect to each Community Giving Program, the list of participating Nonprofits, the dates comprising the applicable Voting Period, and the Donation to be divided among the Nonprofits can be seen by logging on to and viewing the Target Circle voting screen on the Target App or at Target.com/circle.
+
+As a member of Target Circle, every time you make an eligible purchase and identify yourself as a Target Circle member, you earn one vote. Only purchases made at Target stores or online at Target.com or in the Target App are eligible to earn Community Giving Program votes.
+
+Votes are not earned on a purchase transaction that is comprised only of one or more of the following: adult beverage purchases; purchases of prescriptions and over-the-counter items located behind the pharmacy counter; purchases made at some partner businesses, including in-store clinics, and Target Optical; purchases made on the Shipt App and tips for shoppers; purchases made from Target through third-party sites such as Google Express; purchases of Target GiftCards; purchases of Visa, American Express and Mastercard gift cards/prepaid cards; taxes, shipping, delivery, handling and all other fees or charges; payment of any Target Circle Card balance, debit card cash withdrawals at checkout and payments for insufficient funds; prior purchases; or where otherwise prohibited by law.
+
+To cast Community Giving Program votes, follow the instructions located under Target Circle benefits in your Target account via the Target App or Target.com/circle. You must have access to internet through your own device to participate. You must be a Target Circle member in good standing to participate. Votes have no cash value and do not represent an actual donation to any Nonprofit; rather, they are just the means to vote for allocation of the Donation from Target in each Community Giving Program. Target’s tally of votes is final. Each vote is intended for one-time use by you. If Target detects any inappropriate conduct related to votes or votes made outside the above guidelines, votes may be disregarded. In the event any aspect of Target Circle, including the voting, is disrupted in any way, Target reserves the right to allocate the Donation for any affected location in a fair and equitable manner, as determined by Target.
+
+From time to time, Target may provide the opportunity to cast Community Giving Program votes to direct additional or supplemental Donations. These opportunities may have terms and conditions in addition to or different from those provided in the Target Circle Terms. Unless otherwise stated, the Target Circle Terms will apply to any such opportunity.
+
+Target Circle 360™ Membership
+
+Target Circle 360 is a subscription program that offers the benefits described in these Target Circle 360 Terms in addition to additional offers, deals and benefits to be determined by Target in its sole discretion. By joining Target Circle 360 you agree to these Target Circle 360 Terms and the Privacy Policy then in effect. Target may update the Target Circle 360 Terms or make any changes to the Target App or to the Site at any time without notice. You agree to any updates to the Target Circle 360 Terms by continuing to participate in the program.
+
+In the Target Circle 360 Terms, these words are defined as follows:
+
+Target Circle 360 Terms are these terms that govern the Target Circle 360 subscription program, including the Target.com Terms & Conditions.
+
+Target Circle 360 Membership
+
+One Target Circle 360 membership is permitted per guest. Your membership and any Target Circle 360 benefits are non-transferable and are subject to future Target Circle 360 Terms.
+
+Target Circle 360 may be used only for personal, family and household purposes. You agree that you will not use Target Circle 360 for business or commercial purposes.
+
+Target reserves the right to change, limit, modify or terminate Target Circle 360, the Target Circle 360 Terms, the associated benefits and/or your membership, for any or no reason, at any time, with or without notice.
+
+If you no longer wish to be a Target Circle 360 Member, you can cancel your Target Circle 360 membership by visiting the Membership section of your Target account page. Canceling Target Circle 360 will not serve as cancellation of your Target Circle membership or any Target Circle Card, if applicable to you; those cancellations are handled separately. If you no longer wish to be a Target Circle member, you can opt out of Target Circle here. Please call Target Card Services at 1-800-659-2396 for information about cancelling your Target Circle Card.
+
+The membership fee for Target Circle 360 is non-refundable. In addition, to the extent that you sign up for any benefit with a third-party partner, any fees paid may be non-refundable and will be subject to the terms and conditions set forth by the third-party partner, and disclosed to you, at the time of sign up.
+
+Automatic Renewal of Membership Fees
+
+By authorizing Target to process your payment for a Target Circle 360 membership fee and Target Circle 360 membership fee renewals, you accept all of these terms, conditions, limitations and requirements.
+
+When you sign up for a Target Circle 360 membership (or at the end of your free trial membership, if appliable), Target will process your payment for the first Target Circle 360 membership fee. On the day your Target Circle 360 membership is automatically renewed, Target will process your payment for the Target Circle 360 membership fee renewal. Your Target Circle 360 membership will remain in effect until it is canceled.
+
+The cost of a Target Circle 360 membership is disclosed at the time you sign up for a Target Circle 360 membership, and the fee is nonrefundable. To prevent the automatic renewal of your Target Circle 360 membership fee, you must cancel your membership before your membership is set to renew.
+
+Only valid credit cards or a Target Debit Card can be used to purchase a Target Circle 360 membership. You cannot use a debit card, other than the Target Debit Card, to pay for a Target Circle 360 membership. Target GiftCards may be used as payment for the initial Target Circle 360 membership purchase; however, a valid credit card or Target Debit Card will still be required when you first sign up, and will be used to pay for membership renewals. Third-party installment plans (e.g., Affirm and PayPal® Pay in 4), PayPal® and Apple Pay® cannot be used to pay for Target Circle 360 memberships at this time. You are responsible for any fees or charges that your bank or financial institution may apply.
+
+The amount of each Target Circle 360 membership fee renewal will be billed to the credit card or Target Debit Card you authorize for the initial Target Circle 360 membership purchase, and your card will be billed on the day your membership renews. If we are unable to process your payment for a membership fee renewal, your Target Circle 360 membership will not be renewed and will expire.
+
+If there are changes related to the cost of the membership, we will notify you through the email address associated with your Target.com account. If we are unable to renew your Target Circle 360 membership with the payment card you used when you started your membership, we will attempt to renew your membership by charging another payment card in your Target.com account for your Target Circle 360 membership renewal. If we successfully update your membership with a different payment card, that payment card will be used for future Target Circle 360 membership renewals unless you change the payment method. If we are unable to complete your Target Circle 360 membership renewal with an updated payment card, your Target Circle 360 membership will be canceled.
+
+If you cancel your Target.com account, your Target Circle 360 membership fee will not be renewed and your Target Circle 360 membership will expire at the end of the current membership period.
+
+You can view the details of your Target Circle 360 membership fee by visiting Orders in your Target.com account and viewing the order details. If you want to change or remove the payment card you use for your Target Circle 360 membership fee, you can do so at any time by logging into My Account on Target.com, selecting Wallet and then edit or delete the payment card associated with your Target Circle 360 membership fee.
+
+Free Trial and Special Offers
+
+Free Trial Offers: If you were offered a free trial of a Target Circle 360 membership, you will need to cancel your membership before the end of the free trial period to avoid being charged the membership fee by visiting the Membership section of your Target account page to complete your cancellation. Trial members of Target Circle 360 may not be eligible for certain Target Circle 360 membership benefits, and Target reserves the right in its sole discretion to make any such benefit(s) available only to paid non-trial members.
+
+Discounted Membership Offers: From time to time, Target may offer discounts on the Target Circle 360 membership fee (which may include free membership). The amount of each discount and the qualifications will be set forth in marketing materials containing the specific terms applicable to the discount. There may be qualifying requirements or prerequisites. The offers may be revised or changed without notice to you in Target’s sole discretion.
+
+Target Circle 360 Benefits
+
+Access to all benefits of the Target Circle 360 program requires that members are in good standing.
+
+Free 2-Day Shipping: Get free two-day shipping on hundreds of thousands of items at Target.com or through the Target App. Benefit applies on standard shipping to all 50 states and the District of Columbia as well as APO/FPO addresses and Puerto Rico. Your items are expected to be delivered within two business days after the items have been shipped and picked up by the delivery carrier. Cutoff time may vary by zip code and item. Some items may not be eligible for two-day shipping due to size, weight, quantities, delivery address or vendor constraints. Order minimum may apply. Not all items are eligible. Eligible items will be noted on the product detail page, in cart and at checkout. Handling fees and exclusions may apply. See the 2-day shipping page for more details.
+
+Next-Day Shipping: Available for eligible items in select markets. Fees and cutoff times vary by market.
+
+Extended Returns: Receive 30 additional days to return your purchases made on Target.com or the Target app beyond the standard return policy applicable to each of the purchased items. This benefit does not apply to Target Optical purchases, final sale items, contract mobile phones or online purchases of Supplemental Nutrition Assistance Program (SNAP) eligible items using Electronic Benefits Transfer (EBT) or both EBT and a Target Circle Card for payment. See Target’s Return Policy for more details.
+
+Same Day Delivery: Get unlimited deliveries on orders over $35 with your Same Day Delivery benefit. Any reference(s) to “free delivery” or “no delivery markups or fees” in connection with this Same Day Delivery benefit do not include local, municipal, or regional fees and taxes. Same Day Delivery from Target.com and the Target App provide delivery from your local Target store via Shipt. A CA Shipt Shopper Benefit Fee is charged on all Same Day Deliveries in California. Eligible items can be delivered during available delivery windows. You can select a delivery window and a shopper will fulfill and deliver your order during normal store business hours. Depending on availability, delivery windows may be limited.
+
+Items are subject to availability. Some items are excluded from Same Day Delivery, including but not limited to:
+Select clothing, shoes & accessories
+
+Select electronics & video games
+
+Services (e.g., Starbucks, Target Café, Target Mobile)
+
+Limited Time Offers
+
+Items over 40 lbs.
+
+Alcohol products may be available for delivery in your markets. You must be 21 years of age or older to purchase or consume alcohol and you will not furnish alcohol obtained through Same Day Delivery to any person who is not a lawful consumer. To receive delivery of alcohol through Same Day Delivery, you will be required to present a valid driver’s license, state ID or another form of valid ID under state law to your shopper to permit age verification. In no event will Shipt accept any identification that is expired or that does not display your photograph and date of birth. Shipt has sole discretion to determine whether the identification you present is adequate. You acknowledge that failure to present appropriate identification will preclude you from receiving delivery of alcohol. You will also be required by your shopper to sign a delivery acknowledgement for delivery of alcohol. Shipt will not deliver alcohol to intoxicated persons. If a shopper observes you in what the shopper, in their sole discretion, perceives to be an intoxicated condition at the time of delivery, your alcohol order will be cancelled and no delivery thereof may occur. You agree that you will comply with all applicable alcohol laws and not cause Target, Shipt or your shopper to contravene or violate any applicable alcohol law.
+
+You can manage your Same Day Delivery orders, including editing or substituting items in your order or canceling your order, through your Target account.
+
+The risk of loss for and title to products purchased through Same Day Delivery passes to you upon delivery of the items to you. Replacements, refunds or credits to your account for items claimed by you as not received are subject to investigation and remedial action by Target in its sole discretion.
+
+By registering as a Target Circle 360 member and using the Same Day Delivery benefit, you agree that Target and Shipt may send you text (SMS) messages in order to provide you with the Same Day Delivery services offered by the membership. You can cancel Same Day Delivery text messages at any time by texting “STOP”. After you send “STOP”, we may send you an additional text message to confirm that you have been unsubscribed. You will no longer receive text messages from that short code or number, as applicable, but you may receive text messages if you are subscribed to other text lists. If at any time you have questions about the text messages, text “HELP”. After you send “HELP” we will respond with instructions on how to use our service as well as how to unsubscribe. Message and data rates may apply.
+
+For more information, visit our Same Day Delivery (shopped by Shipt) page on Target.com Help page, or visit help.shipt.com for additional FAQs.
+
+Same Day Delivery is available in many major metro areas and throughout most of the U.S., however there are still some areas where availability is limited. Visit the Same Day Delivery page to check availability in your area.
+
+Access to the Shipt Marketplace: Access delivery from other local retailers through the Shipt Marketplace at www.shipt.com and the Shipt app. The terms of this benefit are subject to Shipt’s terms (www.shipt.com/terms) and privacy notice (www.shipt.com/privacy) To utilize this benefit, you must use the same email address on the Shipt Marketplace that you used to sign up for your Target Circle 360 membership.
+
+From time to time, Target may offer additional benefits to Target Circle 360 members at its discretion. Such additional benefits may include trial or pilot benefits offered to select Target Circle 360 members, and Target reserves the right to choose the participating members in its sole discretion.
+
+E-Sign Terms
+
+You agree to receive notice of the amount and date of each Target Circle 360 membership fee renewal, instructions on how to cancel the membership, and all other disclosures, notices and other communications in connection with the Target Circle 360 membership fee processed by Target (“Communications”) electronically via display on Target.com or other applicable website or via email to the email address you provide, and that you are able to view, store and print electronic Communications. Target will provide a paper copy of a Communication, at no cost to you, if you write and ask for it at Target Card Services, P.O. Box 673, Minneapolis, MN 55440-0673. To access and store Communications, you need a personal computer with a recent version of an SSL-enabled browser, an internet connection, the ability to store or print from your internet connection and an email account and software that allows you to read email. If you do not agree, you cannot purchase a Target Circle 360 membership on Target.com. If you want to withdraw your consent to receive electronic Communications, you can cancel your Target Circle 360 membership in your Target.com account, or by calling Target.com Guest Services at 1-800-591-3869. Withdrawing your consent will not affect the validity of any electronic Communication or any transaction already completed or in process at that time. If you cancel your Target Circle 360 membership, you are also withdrawing your consent to receive electronic Communications.
+
+Order Pickup and Drive Up
+
+Some products offered on the Site are available for pickup in stores at the Guest Service counter or through our drive up service, including items shipped to a store of your choice for pickup in store. Not all items are available for this service nor is the pickup in store service or the drive up service available in all stores. Once your order is ready for pickup, you will be notified and charged for such item(s). We will notify you in the event that an item is unavailable at that store. If someone else will be picking up your order, you must designate him/her as an alternate pickup person when ordering. When picking up your drive up order, you will need your mobile phone to present the barcode associated with your order and sign for your order. When picking up your in-store order pickup, you or your alternate pickup person can use the pickup barcode associated with your order, or a valid government issued ID.
+
+For all orders that do not contain any fresh or frozen grocery items, Target will hold your items for three days starting from the time that Target sends you the notice that your items are ready for pickup (“Original Time Window”). If your order has not been picked up within that time frame, you may elect to extend it for three additional days. This extension must occur before your Original Time Window expires. After three days (or six days if you chose to extend the Original Time Window), if you don’t pick up your order, your order will be canceled and you will be issued a refund for the items for which you were charged. In no event will orders be held for more than six days.
+
+For orders that contain any fresh or frozen grocery items, your order will be held until store close of the next business day. If you don’t pick up your order, your order will be canceled and you will be issued a refund for the items for which you were charged. Orders that contain fresh or frozen grocery items cannot be extended. Orders that contain both fresh or frozen grocery items and non-grocery items will be subject to this pickup window.
+
+Target reserves the right to limit the quantity of items ordered for pickup as well as the days of the year and daily hours that this service is offered.
+
+Target Wallet
+
+To access the Target Wallet ("Wallet"), you must have the Target Application ("Target App") on your mobile phone, a Target.com account, and you will need to use a security feature on your mobile phone, such as Touch ID or passcode, or log in to your Target.com account.
+
+The Wallet allows you to pay for goods and services in Target stores with a Target Debit Card, Target Credit Card, Target™ Mastercard®, and Target Circle Card Account (Target Circle Card Reloadable Account) (each a “Target Circle Card”) or a Target GiftCard. Merchandise Return Cards cannot be added to the Wallet.
+
+The Wallet cannot be used to make purchases on Target.com, at merchants outside of Target or at certain independent businesses within Target stores, such as Optical eye exams and certain restaurants.
+
+Target discounts and digital coupons are also available in the Wallet.
+
+To add a Target Circle Card to the Wallet, you will need the card number, unless the card is already saved in your Target.com account, and you will need the card’s PIN. To add a Target GiftCard to the Wallet, you will need the card and access numbers.
+
+If your Target Circle Card or GiftCard is deactivated, suspended, closed or otherwise not valid, you will not be able to use that card for payment using the Wallet. Target reserves the right to suspend or terminate your access to or use of the Wallet at any time, without notice and in its sole discretion.
+
+Target does not charge you to use the Wallet, but message and data rates may apply from your mobile phone service provider, and you are responsible for those fees and charges.
+
+If you use the Wallet, you are responsible for maintaining the confidentiality of the Wallet, and you agree to accept responsibility for all activities that occur in the Wallet. The terms and conditions of your Target Circle credit card or debit card agreements govern the use of your payment method in the Wallet.
+
+Target may restrict, or otherwise limit, the products purchased through the Wallet. In addition, some products or services may not be eligible for purchase using the Wallet, or may require additional verification prior to completion of purchase through the Wallet. Any restrictions or limitations on such products are solely at Target’s discretion.
+
+The Wallet in the Target App is subject to these Terms and Conditions and the Target privacy policy.
+
+Target Plus™
+
+Target Plus provides third party companies (“Target Plus Partners”) the opportunity to sell and ship items directly to you through the Site. Target will process your payment for items sold by Target Plus Partners, and Target will handle any payment-related disputes, refunds, credits, and adjustments. Target Plus Partners will not have access to your payment information, other than your name and contact information as required for delivery of purchases and related customer service.
+
+You acknowledge and agree that these items are being sold to you directly by Target Plus Partners, not by Target, and that the Target Plus Partner, not Target, will be responsible for the fulfillment and shipping of such items. A Target Plus Partner page is available for each Target Plus Partner, and contains information regarding the company and its policies, including its return and privacy policies. Items sold by Target Plus Partners can be returned to Target, subject to the Target Plus Partner’s Return Policy. Target is not responsible, nor does it provide any warranties or guarantees, for the products or services that are, or may be, provided by Target Plus Partners.
+
+TO THE FULLEST EXTENT PROVIDED BY APPLICABLE LAW, YOU ACKNOWLEDGE AND AGREE THAT TARGET WILL NOT BE LIABLE FOR ANY ACTIONS OF A TARGET PLUS PARTNER OR ANY PRODUCTS OR SERVICES SOLD BY SUCH TARGET PLUS PARTNER.
+
+Transactions
+• User Transactions
+• Limitations on Quantity
+• Colors
+• Availability, Errors & Inaccuracies
+• Healthcare Information
+• Rules of Promotions
+• Returns
+• Gift Cards & Certificates
+• Music Downloads
+• Video, Movie, TV Program, & Computer Game Ratings
+• Text Messages
+
+User Transactions
+
+If you wish to purchase any product or service made available through the Site including items sold by Target and items sold by a Target Plus Partner (each such purchase, a "Transaction"), you may be asked to supply certain information relevant to your Transaction including, without limitation, information about your method of payment (such as your payment card number and expiration date), your billing address, and your shipping information. YOU REPRESENT AND WARRANT THAT YOU HAVE THE LEGAL RIGHT TO USE ANY PAYMENT CARD(S) OR OTHER PAYMENT METHOD(S) UTILIZED IN CONNECTION WITH ANY TRANSACTION. By submitting such information, you grant to Target the right to provide such information to third parties for purposes of facilitating the completion of Transactions initiated by you or on your behalf. Verification of information may be required prior to the acknowledgment or completion of any Transaction.
+
+For Same Day Delivery orders placed through the Site, Target will temporarily authorize your payment card for your order amount plus an additional amount to allow for substitutions and special requests related to your Same Day Delivery order. You will only be charged for the items you receive. The final total will be shown in your account and provided via email after delivery of your order.
+
+All descriptions, images, references, features, content, specifications, products and prices of products and services described or depicted on the Site are subject to change at any time without notice. Certain weights, measures, and other descriptions are approximate and are provided for convenience purposes only. The inclusion of any products or services on the Site does not imply or warrant that these products or services will be available. It is your responsibility to ascertain and obey all applicable local, state, federal, and international laws (including minimum age requirements) in regard to the receipt, possession, use, and sale of any item purchased from this Site. By placing an order, you represent that the products ordered will be used only in a lawful manner. All DVDs and similar products sold are for private, non-public, home use (where no admission fee is charged) and may not be duplicated. Target reserves the right, with or without prior notice, to do any one or more of the following: (i) limit the available quantity of or discontinue any product or service; (ii) impose conditions on the honoring of any coupon, coupon code, promotional code, or other similar promotion; (iii) bar any user from making or completing any or all Transaction(s); and (iv) refuse to provide any user with any product or service. You agree to pay all charges that may be incurred by you or on your behalf through the Site, at the price(s) in effect when such charges are incurred including, without limitation, all shipping and handling charges. In addition, you remain responsible for any taxes that may be applicable to your Transactions.
+
+Target, our agents or delivery partners may call or text by telephone regarding your account, your Transactions or delivery of your purchases. You agree that we may place such calls or texts using an automatic dialing/announcing device. You agree that we may make such calls or texts to a mobile telephone or other similar device. You agree that we may, for training purposes or to evaluate the quality of our service, listen to and record phone conversations you have with us.
+
+Limitations on Quantity
+
+Target does not offer additional discounts on large orders of a single item or on large orders of many individual items. In addition, we reserve the right to limit quantities on orders placed by the same account, on orders placed by the same method of payment, and on orders that use the same billing or shipping address. We will notify you if such limits are applied. Target reserves the right to prohibit purchases of any merchandise to resellers. Resellers are defined as a company or an individual that purchases goods with the intention of selling them rather than using them.
+
+Colors
+
+Target strives to display as accurately as possible the colors of the products shown on the Site; however, Target cannot and does not guarantee that your monitor’s display of any color will be accurate.
+
+Availability, Errors & Inaccuracies
+
+If an item is out of stock, Target or a Target Plus Partner, may, in its sole discretion and at no extra cost to you, substitute another item for the out-of-stock item if Target, in its sole discretion, determines that the identical brand and product is available in a form that is of equal or greater value, for example, larger quantity, packaged with a trial sample, or with updated product packaging.
+
+Target’s acknowledgement of an order means that your order request has been received; it does not mean that your order has been accepted or shipped or that the price or availability of an item has been confirmed. Target makes a conscientious effort to describe and display its products and services accurately on the Site. Despite these efforts, a small number of items on the Site may be mispriced, described inaccurately or unavailable, and we may experience delays in updating information on the Site and in our advertising on other sites. As a result, we cannot and do not guarantee the accuracy or completeness of any information, including prices, product images, specifications, availability and services, including for items sold by Target Plus Partners. Target, or Target Plus Partners, reserve the right to change or update information and to correct errors, inaccuracies or omissions at any time without prior notice. We apologize for any inconvenience. If we determine that there were inaccuracies in our product information, we will cancel your order and notify you of such cancellation via email. Target Plus Partners may have different shipping procedures and processes in place for item availability and price adjustments.
+
+Healthcare Information
+
+THE INFORMATION CONTAINED IN THE HEALTH CARE PAGES OF THE SITE IS INTENDED FOR EDUCATIONAL PURPOSES ONLY. IT IS NOT INTENDED AS MEDICAL ADVICE FOR INDIVIDUAL CONDITIONS OR TREATMENT, IT IS NOT A SUBSTITUTE FOR A MEDICAL EXAM, AND IT DOES NOT REPLACE THE NEED FOR SERVICES PROVIDED BY MEDICAL PROFESSIONALS. TALK TO YOUR DOCTOR OR PHARMACIST BEFORE TAKING ANY MEDICATION (INCLUDING ANY HERBAL MEDICINES OR SUPPLEMENTS). ONLY YOUR DOCTOR OR PHARMACIST CAN PROVIDE YOU WITH ADVICE ON WHAT IS SAFE AND EFFECTIVE FOR YOU. THE INFORMATION CONTAINED ON THE SITE CONCERNING HERBAL MEDICINE CONTAINS INFORMATION ABOUT HERBAL THERAPIES AND OTHER DIETARY SUPPLEMENTS, WHICH ARE NOT REGULATED IN THE UNITED STATES BY THE FOOD AND DRUG ADMINISTRATION. ADDITIONALLY, THE MANUFACTURE AND DISTRIBUTION OF HERBAL SUBSTANCES IS NOT REGULATED IN THE UNITED STATES, AND NO QUALITY STANDARDS CURRENTLY EXIST. BECAUSE OF THE UNREGULATED NATURE OF THE HERBAL AND SUPPLEMENT INDUSTRY, YOU NEED TO DISCUSS USE OF THESE SUBSTANCES WITH YOUR DOCTOR OR PHARMACIST.
+
+Rules for Promotions
+
+Any sweepstakes, contests, raffles, or other promotions (collectively, "Promotions") made available through the Site may be governed by rules that are separate from these Terms & Conditions. If you participate in any Promotions, please review the applicable rules as well as our Privacy Policy. If the rules for a Promotion conflict with these Terms & Conditions, the Promotion rules will apply.
+
+Returns
+
+If you are not fully satisfied with your purchase of items sold by Target, you may return it in accordance with Target’s Return Policy. If you are not satisfied with your purchase of items sold by a Target Plus Partner, you may return it to a Target Store or by mail in accordance with the Target Plus Partner’s Return Policy. The Return Policy and each Target Plus Partner’s Return Policy is incorporated into these Terms & Conditions in its entirety.
+
+Gift Cards & Certificates
+
+All gift cards, e-gift cards, and other gift certificates are deemed purchased in and issued from the State of Minnesota. The risk of loss and title to such items passes to the purchaser upon our electronic transmission to the recipient or delivery to the carrier, whichever is applicable.
+
+Music Downloads
+
+Digital music downloads offered by Target ("Music Downloads") are provided for your personal, noncommercial use only in the United States, its territories and possessions. All purchases of music content ("Music Content") are deemed final and are non-refundable. The use and purchase of Music Content require compatible devices, Internet access, and certain software (fees may apply); may require periodic updates; and may be affected by the performance of these factors. We reserve the right to change the prices and availability, including removal of Music Content, without prior notice to you. In accessing Music Content through Target, You agree:
+
+To not modify, or attempt to modify, any software or Music Content purchased through Target for any reason whatsoever, including for the purpose of disguising or changing ownership or source of the Music Content.
+
+Any reproduction, redistribution, transmission, sale, broadcast, public performance, rental or lending, adaptation, sub license, modification, promotion or other use of the Music Content, including, without limitation, any use that requires a synchronization license with respect to the underlying musical composition, without the prior written consent of the copyright owner is a violation of the law and is expressly prohibited.
+
+Other than as expressly set forth herein, copying, sharing or transferring of the Music Content is expressly prohibited.
+
+Downloads of Music Content may be purchased individually, collectively as albums, or, in some cases, only in the form of albums. All Music Downloads sold through Target are encoded in a high quality MP3 or AAC+ format. Once a Music Download is burned to a CD it may not be copied, distributed or transferred from that CD to any other media or device. Music Content may not be used as a musical "ringer" in connections with phone calls. All Music Downloads of Sony Music Entertainment content are sold directly by SME Digital LLC via MediaNet as its agent.
+
+Video, Movie, TV Program & Computer Game Ratings
+
+Target participates in the video and computer game industry’s standardized rating system developed by the Entertainment Software Rating Board (ESRB), and in the Motion Picture Association of America (MPAA) ratings system. ESRB ratings are placed on game packaging and MPAA ratings are placed on movie and television show packaging to let you know the nature of the content and the ages for which the game or movie is appropriate. You can find this information on the item description page for the game or movie, and you can also learn more by going to ESRB Guidelines. Target does not sell games rated "AO: Adult Only" or movies rated NC-17. Games rated "M: Mature" and movies rated R are intended for mature audiences only and are noted as such on this Site. By ordering any "M: Mature" rated game, certain "RP: Rating Pending" games, an R-rated movie, or certain "NR: Not Rated" movies, you are certifying that you are at least 17 years of age.
+
+Mobile Terms and Conditions
+
+Target does not sell information that is collected in connection with text message services to third parties for marketing purposes. If you have questions regarding our privacy practices, please read our privacy policy at Target.com/Privacy.
+
+These terms and conditions apply to SMS text messages sent by Target. These messages can be recurring or one-time SMS text messages.
+
+You can cancel the SMS service at any time. Just text “STOP” or a similar word in response to the text message you received. We may send you an SMS message to confirm that you have been unsubscribed. You will no longer receive SMS messages from that short code or number, as applicable, but you may receive text messages if you are subscribed to other text lists. If you want to restart the text messages, you will need to provide your consent again.
+
+If at any time you forget what keywords are supported, just text “HELP” to the text message you received. After you send the SMS message “HELP” to us, we will respond with instructions on how to use our service as well as how to unsubscribe.
+
+Data obtained from you in connection with this text messaging service may include your mobile phone number, your carrier’s name, and the date, time and content of your messages and other information you provide to Target as part of this service. Target may use this information or share this information with our service providers to contact you and provide services you request from Target. Target may also use this information as described in the subscription list you’ve enrolled in. Target may use an automatic dialing system to deliver text messages to you.
+
+As always, message and data rates may apply for any messages sent to you from us and to us from you. If enrolled in a subscription, the maximum number of messages per month you will receive will vary. If you have any questions about your text or data plan, it is best to contact your wireless provider. For questions about the services Target provides, contact us at 1-800-440-0680.
+
+Target will not be liable for any delays in the receipt of any text messages. Delivery is subject to effective transmission from your network operator. Mobile carriers are not liable for delayed or undelivered messages.
+
+You authorize your wireless carrier to use or disclose information about your account and your wireless device, if available, to Target or its service provider for the duration of your business relationship, solely to help them identify you or your wireless device and to prevent fraud.
+
+Miscellaneous
+• Mobile Application Users
+• Links to Third-Parties’ Websites
+• Filtering
+• Risk of Loss
+• Export Policy
+• Financial Disclosure
+• DMCA Notice - Notice & Procedure for Making Claims of Copyright Infringement
+• Disclaimers of Warranties
+• Jurisdictional Issues
+• Limitation of Liability
+• Indemnification & Defense
+• Notices & Electronic Communications
+• Notice for California Residents
+• Dispute Resolution (Including Arbitration Agreement, Class Action Waiver & Jury Trial Waiver)
+• Choice of Law & Forum Selection
+• Miscellaneous
+• Contact Us
+
+Mobile Application Users
+
+The following provisions apply to users of Target mobile applications (each, an “Application”):
+
+Users of the Apple Application
+
+If you download and/or use our Application(s) for iPhone or iPad: These Terms & Conditions incorporate by reference the Licensed Application End User License Agreement (the “LAEULA”) published by Apple, Inc. (located online at http://www.apple.com/legal/itunes/appstore/dev/stdeula/). For purposes of these Terms & Conditions, the Application is considered the “Licensed Application” as defined in the LAEULA and Target is considered the “Application Provider” as defined in the LAEULA. If any of these Terms & Conditions conflict with the terms of the LAEULA, these Terms & Conditions shall control.
+
+Mobile Service, Internet and Service Fees
+
+The use of the Application requires use of a mobile device and wireless mobile data service, which must be obtained from your wireless carrier, and may require Internet access, which must be obtained from your service provider; you are responsible for obtaining and paying for such additional services and obtaining a suitable device, including without limitation all usage charges related thereto. You may be required to send and receive, at your cost, electronic communications related to the Application, including without limitation, administrative messages, service announcements, diagnostic data reports, and Application updates, from Target, your mobile carrier or third party service providers. If you do not have an unlimited wireless mobile data plan, you may incur additional charges from your wireless service provider in connection with your use of the Application. You are solely responsible for obtaining any additional subscription or connectivity services or equipment necessary to access the Application, including but not limited to payment of all third party fees associated therewith, including fees for information sent to or through the Application.
+
+The Application may not work with all devices or all mobile carriers. Target makes no representations that the Application will be compatible with or provided by all mobile carriers. In the event that fees are charged for the Application, or other third party service providers charge a fee for the products or services they provide, you agree to pay such fee to the respective party in exchange for your continued use of such products or services. Some services may be subject to different or additional terms (including fees), which you will be required to agree to prior to your use of such services.
+
+Links to Third-Parties’ Websites
+
+The Site may contain links and interactive functionality interacting with the websites of third parties, including social sites and product manufacturers’ sites. Target is not responsible for and has no liability for the functionality, actions, inactions, privacy settings, privacy policies, terms, or content of any such website. Before enabling any sharing functions of the Site to communicate with any such website or otherwise visiting any such website, Target strongly recommends that you review and understand the terms and conditions, privacy policies, settings, and information-sharing functions of each such third-party website. The links and interactive functionality for third-party sites on the Site do not constitute an endorsement by Target of such third-party sites. Other sites may link to the Site with or without our authorization, and we may block any links to or from the Site. YOUR USE OF THIRD-PARTY WEBSITES AND RESOURCES IS AT YOUR OWN RISK.
+
+Filtering
+
+Pursuant To 47 U.S.C. Section 230(d) as amended, we hereby notify you that parental control protections (such as computer hardware, software, or filtering services) are commercially available that may assist you in limiting access to material that is harmful to minors. Information identifying current providers of such protections is available on the following website:
+
+OnGuard Online (http://onguardonline.gov/). Please note that we do not endorse any of the products or services listed at such website.
+
+Risk of Loss
+
+Except as otherwise set forth herein, the risk of loss for and title to products purchased on the Site passes to the purchaser upon delivery to the carrier.
+
+Export Policy
+
+You agree that any purchased goods licensed or sold on the Site, which may include technology and software, and all software, including all HTML code and controls that are contained on the Site, are subject to the customs and export control laws and regulations of the United States of America and may also be subject to the customs and export laws and regulations of the country in which the products are manufactured and/or received. THE COPYING OR REPRODUCTION OF SUCH SOFTWARE TO ANY OTHER SERVER OR LOCATION FOR FURTHER REPRODUCTION OR REDISTRIBUTION IS EXPRESSLY PROHIBITED. By purchasing, downloading, or using technology or software from the Site, you agree to abide by applicable laws, rules, and regulations including, but not limited to, the Export Administration Act and the Arms Export Control Act, and you represent and warrant that you will not transfer, by electronic transmission or otherwise, the software or technology to a foreign national or a foreign destination in violation of the law.
+
+Financial Disclosure
+
+Forward-Looking Statements
+
+The Site, and any documents issued by us and available through the Site, may contain forward-looking statements, which are based on our current assumptions and expectations. These statements are typically accompanied by the words "expect," "may," "could," "believe," "would," "might," "anticipates," or words of similar import. Forward-looking statements also include statements or other passages primarily relevant to expected future events or that can only be evaluated by events that will occur in the future. All such forward-looking statements are intended to enjoy the protection of the safe harbor for forward-looking statements contained in the Private Securities Litigation Reform Act of 1995, as amended. Although we believe there is a reasonable basis for the forward-looking statements, our actual results could be materially different. The most important factors which could cause our actual results to differ from our forward-looking statements are set forth on our description of risk factors in our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q or Current Reports on Form 8-K, which should be read in conjunction with the forward-looking statements on the Site. Forward-looking statements speak only as of the date they are made, and we do not undertake any obligation to update any forward-looking statement. In addition, please note that information contained in the Site shall not be included as part of, or incorporated by reference into (nor shall it be deemed to be a part of or incorporated by reference into), any prospectus or offering memorandum of Target used in connection with the offering or sale of securities.
+
+Webcasts Calls
+
+From time to time, Target provides earnings or other financial information to the public via webcasts or conference call. Unauthorized recording or downloading of these is not permitted. Any rebroadcast or rewebcast of these events is prohibited without the express prior consent of Target. Information provided is only accurate as of the date of the event.
+
+Third-Party Financial Information
+
+We provide links and access to third-party web sites or services that contain information that is provided as a service to those interested in the information. Target neither regularly monitors nor assumes responsibility for the content of third parties’ statements or web sites. Accordingly, Target does not endorse or adopt these web sites or any information contained therein. Target makes no representations or warranties whatsoever regarding their accuracy or completeness.
+
+DMCA Notice - Notice & Procedure for Making Claims of Copyright Infringement
+
+Target’s policy is to respond to notices of alleged infringement that comply with the Digital Millennium Copyright Act ("DMCA"). Copyright-infringing materials found on the Site can be identified and removed via our process listed below, and you agree to comply with such process in the event you are involved in any claim of copyright infringement to which the DMCA may be applicable.
+
+If you believe in good faith that your work has been copied in a way that constitutes copyright infringement, please provide Target’s copyright agent the written information specified below. Please note that this procedure is exclusively for notifying Target that your copyrighted material has been infringed. Target does not and will not make any legal decisions about the validity of your claim of infringement or the possible defenses to a claim. When a clear and valid notice is received pursuant to the guidelines set forth below, Target will respond by either taking down the allegedly infringing content or blocking access to it. Target may contact the notice provider to request additional information. Under the DMCA, Target is required to take reasonable steps to notify the user who posted the allegedly infringing content ("Alleged Infringer"). The Alleged Infringer is allowed under the law to send Target a counter-notification. Notices and counter-notices are legal notices distinct from regular Site activities or communications. We may publish or share them with third parties in our sole discretion (in addition to producing them pursuant to a subpoena or other legal discovery request). Anyone making a false or fraudulent notice or counter-notice may be liable for damages under the DMCA, including costs and attorneys’ fees. Any person who is unsure of whether certain material infringes a copyright held by such person or a third party should contact an attorney.
+
+To file a DMCA notice, the copyright owner must send in a written letter by fax, regular mail, or email only. We reserve the right to ignore a notice that is not in compliance with the DMCA, and we may, but are not obligated to, respond to a non-compliant notice.
+
+A DMCA notice must:
+Identify specifically the copyrighted work(s) believed to have been infringed (for example, "My copyrighted work is the picture that appears at [list location where material is located].");
+
+Identify the Content that a copyright owner claims is infringing upon copyrighted work. The copyright owner must provide information reasonably sufficient to enable us to locate the item on the Site. The copyright owner should provide clear screenshots of the allegedly infringing materials for identification purposes only. The information provided should be as detailed as possible;
+
+Provide information sufficient to permit us to contact the copyright owner directly: name, street address, telephone number, and email (if available);
+
+If available, provide information sufficient to permit us to notify the Alleged Infringer (email address preferred);
+
+Include the following statement: "I have a good faith belief that use of the material in the manner complained of is not authorized by the copyright owner, its agent, or the law";
+
+Include the following statement: "I swear, under penalty of perjury, that the information in the notification is accurate and that I am the copyright owner or am authorized to act on behalf of the owner of an exclusive right that is allegedly infringed";
+
+Be signed; and
+
+Be sent to our DMCA designated agent at the following address:
+
+DMCA Designated Agent
+
+Target Brands, Inc.
+
+1000 Nicollet Mall, TPS-3165
+
+Minneapolis, Minnesota 55403
+
+Fax: 612-696-3399
+
+email: DMCA@target.com
+
+Disclaimers of Warranties
+
+Target cannot and does not represent or warrant that the Site or its server will be error-free, uninterrupted, free from unauthorized access (including third-party hackers or denial of service attacks), or otherwise meet your requirements.
+
+THE SITE AND ALL INFORMATION, CONTENT, MATERIALS , PRODUCTS, SERVICES, AND USER CONTENT INCLUDED ON OR OTHERWISE MADE AVAILABLE TO YOU THROUGH THE SITE (COLLECTIVELY, THE "SITE CONTENTS") ARE PROVIDED BY TARGET ON AN "AS IS," "AS AVAILABLE" BASIS, WITHOUT REPRESENTATIONS OR WARRANTIES OF ANY KIND. TARGET MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, AS TO THE OPERATION OF THE SITE, THE ACCURACY OR COMPLETENESS OF THE SITE CONTENTS, OR THAT EMAILS SENT FROM TARGET ARE FREE OF MALWARE OR OTHER HARMFUL COMPONENTS. YOU EXPRESSLY AGREE THAT YOUR USE OF THE SITE IS AT YOUR SOLE RISK. TO THE FULL EXTENT PERMITTED BY LAW, TARGET DISCLAIMS ANY AND ALL REPRESENTATIONS AND WARRANTIES WITH RESPECT TO THE SITE AND THE SITE CONTENTS, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF TITLE, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR PURPOSE OR USE.
+
+CERTAIN PROVIDERS OF PRODUCTS MAY SEPARATELY PROVIDE LIMITED REPRESENTATIONS AND/OR WARRANTIES REGARDING THEIR PRODUCTS. THIS DISCLAIMER DOES NOT APPLY TO SUCH PRODUCT WARRANTIES.
+
+TARGET DOES NOT REPRESENT OR WARRANT THAT THE NUTRITION, INGREDIENT, ALLERGEN, AND OTHER PRODUCT INFORMATION ON OUR SITE IS ACCURATE OR COMPLETE SINCE THIS INFORMATION IS PROVIDED BY THE PRODUCT MANUFACTURERS OR SUPPLIERS AND ON OCCASION MANUFACTURERS MAY MODIFY THEIR PRODUCTS AND UPDATE THEIR LABELS. WE RECOMMEND THAT YOU DO NOT RELY SOLELY ON THE INFORMATION PRESENTED ON OUR SITE AND THAT YOU CONSULT THE PRODUCT’S LABEL OR CONTACT THE MANUFACTURER DIRECTLY IF YOU HAVE A SPECIFIC DIETARY CONCERN OR QUESTION ABOUT A PRODUCT.
+
+On the Site, we may display names, marks, products, advertisements, or services of third parties, pop-up texts, or links to third-party sites. If you decide to link to any such third-party sites, you do so entirely at your own risk.
+
+Jurisdictional Issues
+
+The Site is controlled and operated by Target from the United States, and is not intended to subject Target to the laws or jurisdiction of any state, country or territory other than that of the United States. Target does not represent or warrant that the Site or any part thereof is appropriate or available for use in any particular jurisdiction other than the United States. In choosing to access the Site, you do so on your own initiative and at your own risk, and you are responsible for complying with all local laws, rules and regulations. We may limit the Site’s availability, in whole or in part, to any person, geographic area or jurisdiction we choose, at any time and in our sole discretion.
+
+Limitation of Liability
+
+UNDER NO CIRCUMSTANCES SHALL TARGET OR ITS EMPLOYEES, DIRECTORS, OFFICERS OR AGENTS BE LIABLE FOR ANY DIRECT OR INDIRECT LOSSES OR DAMAGES ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE SITE. THIS IS A COMPREHENSIVE LIMITATION OF LIABILITY THAT APPLIES TO ALL LOSSES AND DAMAGES OF ANY KIND (WHETHER GENERAL, SPECIAL, CONSEQUENTIAL, INCIDENTAL, EXEMPLARY OR OTHERWISE, INCLUDING, WITHOUT LIMITATION, LOSS OF DATA, INCOME OR PROFITS), WHETHER IN CONTRACT OR TORT, EVEN IF TARGET HAS BEEN ADVISED OF OR SHOULD HAVE KNOWN OF THE POSSIBILITY OF SUCH DAMAGES. IF YOU ARE DISSATISFIED WITH THE SITE, ANY CONTENT ON THE SITE, OR THESE TERMS & CONDITIONS, YOUR SOLE AND EXCLUSIVE REMEDY IS TO DISCONTINUE USING THE SITE. YOU ACKNOWLEDGE, BY YOUR USE OF THE SITE, THAT YOUR USE OF THE SITE IS AT YOUR SOLE RISK. APPLICABLE LAW MAY NOT ALLOW THE LIMITATION OF LIABILITY SET FORTH ABOVE, SO THIS LIMITATION OF LIABILITY MAY NOT APPLY TO YOU, AND YOU MAY HAVE RIGHTS ADDITIONAL TO THOSE CONTAINED HEREIN. THE FOREGOING PARAGRAPH SHALL NOT APPLY TO RESIDENTS OF NEW JERSEY. WITH RESPECT TO RESIDENTS OF NEW JERSEY, TARGET OR ITS EMPLOYEES, DIRECTORS, OFFICERS OR AGENTS SHALL NOT BE LIABLE FOR ANY LOSSES OR DAMAGES ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE THE SITE, OR ANY MATERIALS THEREIN UNLESS SUCH DAMAGES OR INJURIES ARE THE RESULT OF TARGET’S NEGLIGENT, FRAUDULENT OR RECKLESS ACTS OR INTENTIONAL MISCONDUCT.
+
+EACH PROVISION OF THESE TERMS & CONDITIONS THAT PROVIDES FOR A LIMITATION OF LIABILITY, DISCLAIMER OF WARRANTIES, OR EXCLUSION OF DAMAGES IS TO ALLOCATE THE RISKS UNDER THE AGREEMENT BETWEEN YOU AND TARGET. THIS ALLOCATION IS AN ESSENTIAL ELEMENT OF THE BASIS OF THE BARGAIN BETWEEN YOU AND TARGET. THE LIMITATIONS IN THIS SECTION WILL APPLY EVEN IF ANY LIMITED REMEDY FAILS OF ITS ESSENTIAL PURPOSE(S).
+
+Indemnification & Defense
+
+As a condition of the use of the Site, you agree to defend, indemnify and hold harmless Target and its respective employees, directors, officers, agents, vendors and suppliers from and against any liabilities, losses, investigations, inquiries, claims, suits, damages, costs and expenses (including, without limitation, reasonable attorneys’ fees and expenses) (each, a "Claim") arising out of or otherwise relating to Claims alleging facts that if true would constitute a breach by you of these Terms & Conditions, or any User Content submitted by you.
+
+Notices & Electronic Communications
+
+Except as explicitly stated otherwise, any notices you send to Target shall be sent by mail to Target.com Guest Services, P.O. Box 9350, Minneapolis, MN 55440-9350. In the case of notices Target sends to you, you consent to receive notices and other communications by Target posting notices on the Site, sending you an email at the email address listed in your profile in your account, or mailing a notice to you at your billing address listed in your profile in your account. You agree that all agreements, notices, disclosures and other communications that Target provides to you in accordance with the prior sentence satisfy any legal requirement that such communications be in writing. Notice shall be deemed given (i) 24 hours after the notice is posted on the Site or an electronic message is sent, unless the sending party is notified that the message did not reach the recipient, or (ii) in the case of mailing, three days after the date of mailing. You agree that a printed version of these Terms & Conditions and/or any notice given in electronic form shall be admissible in judicial or administrative proceedings based upon or relating to these Terms & Conditions to the same extent and subject to the same conditions as other business documents and records originally generated and maintained in printed form.
+
+Notice for California Residents
+
+Under California Civil Code Section 1789.3, California users are entitled to the following consumer rights notice: If you have a question or complaint regarding the Site, please send an email to Guest.service@target.com. You may also contact us by writing to Target.com Guest Services, P.O. Box 9350, Minneapolis, MN 55440-9350, or by calling us at (800) 591-3869. California residents may reach the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs by mail at 1625 North Market Blvd., Sacramento, CA 95834, or by telephone at (916) 445-1254 or (800) 952-5210.
+
+Dispute Resolution (Including Arbitration Agreement, Class Action Waiver & Jury Trial Waiver)
+
+Mindful of the high cost of legal disputes, not only in dollars but also in time and effort, both you and Target agree that any dispute or claim in any way related to your use of the Site, any purchase from Target, any products or services offered, sold or distributed by Target, or the relationship between you and Target, whether based in contract, tort, statute, fraud, misrepresentation, or any other legal theory (“Dispute”) (that cannot be resolved through customer service) will be resolved in accordance with this Dispute Resolution section, including this arbitration agreement, class action waiver and jury trial waiver. Except as the Terms & Conditions otherwise provide, you and Target waive the right to try any claim in court before a judge or jury and to bring or participate in any class, collective, or other representative action. In arbitration there is less discovery and appellate review than in court. Please review these provisions carefully as they affect your legal rights.
+Arbitration Agreement
+
+Binding Individual Arbitration. Dispute (as defined above) includes, but is not limited to: (1) any dispute or claim that arose before the existence of these Terms & Conditions or any prior terms (including, but not limited to, disputes or claims related to advertising, pricing, or marketing); (2) any dispute or claim that is presently the subject of purported class action litigation in which you are not a member of a certified class; and (3) any dispute or claim that may arise after termination of these Terms & Conditions. Dispute shall be interpreted broadly to the fullest extent permitted by the Federal Arbitration Act, 9 U.S.C. § 1 et seq. (“FAA”). Notwithstanding the foregoing, in lieu of arbitration: (1) either you or Target may bring or take an individual claim in or to a small claims court in the United States of America consistent with any applicable jurisdictional and monetary limits that may apply, provided that it is brought and maintained as an individual claim in that court and is not removed or appealed to a court of general jurisdiction; (2) you agree that you or Target may bring suit in a court of competent jurisdiction to enjoin infringement or other misuse of intellectual property rights; and (3) individual claims for personal bodily injury or death shall not be subject to arbitration. Whether a Dispute falls within the jurisdictional limits of a small claims court is for the small claims court to decide in the first instance. The arbitrator shall decide all issues except the following, which are for a court of competent jurisdiction to decide: (1) issues that are specifically reserved herein for a court; (2) issues that relate to the scope, validity, and enforceability of the arbitration agreement, class action waiver, jury trial waiver or any of the provisions of this Dispute Resolution section; (3) issues that relate to the arbitrability of any Dispute; and (4) issues related to whether this version or a prior or future version of the arbitration agreement applies to a Dispute. You and Target agree that these Terms & Conditions evidence a transaction in interstate commerce and that this arbitration agreement will be interpreted and enforced in accordance with the FAA and federal arbitration law (not state arbitration law).
+
+Mandatory Informal Dispute Resolution. If a Dispute arises between you and Target, we prefer amicable resolution to formal legal proceedings. To that end, we have an informal dispute resolution process (“Process”) that we hope will resolve most matters. The party asserting the Dispute shall first try in good faith to resolve such Dispute by providing written notice (the “Notice”) to the other party that includes all of the following information: (1) information sufficient to identify any transaction and account at issue (including any purchase receipt if applicable); (2) the party’s contact information (including full name, address, telephone number, and email address); and (3) a detailed description of the nature and basis of the Dispute and the relief sought, including a good faith calculation for it. The Notice must be personally signed by the party initiating the Dispute (and their counsel, if represented). If you have the Dispute with us, you must send this Notice by certified mail with return receipt or another tracking mechanism to: Target Law Department, 1000 Nicollet Mall, TPS-3155, Minneapolis, MN 55403. If we have a Dispute with you, we will send this Notice to the most recent contact information we have on file for you by certified mail with return receipt or another tracking mechanism. For a period of 60 days from receipt of a completed Notice (which can be extended by agreement of the parties), you and we agree to negotiate in good faith in an effort to informally resolve the Dispute. The party receiving the notice may request a telephone settlement conference to aid in the resolution of the Dispute. If such a conference is requested, you and a Target representative will personally attend (with counsel, if represented). The conference will be scheduled for a mutually convenient time, which may be outside of the 60-day period. Completion of this Process is a condition precedent to initiating a claim in arbitration. If the sufficiency of a Notice or compliance with this Process is at issue, such issue may be raised with and decided by a court of competent jurisdiction at either party’s election, and any arbitration shall be stayed. The court shall have the authority to enforce this condition precedent to arbitration, which includes the power to enjoin the filing or prosecution of arbitrations and the assessment or collection of arbitration fees. Nothing in this paragraph limits the right of a party to seek damages for non-compliance with this Process in arbitration. All applicable limitations periods (including statutes of limitations) shall be tolled from the date of receipt of a Notice through the conclusion of this Process. You or Target may commence arbitration if the Dispute is not resolved through this Process.
+
+Arbitration Procedures. The arbitration of any Dispute shall be administered by JAMS and conducted in accordance with the JAMS rules, including any Mass Arbitration Procedures and Guidelines applicable to the Dispute (“JAMS Rules”), except as modified by this arbitration agreement. The JAMS Rules are available online at https://www.jamsadr.com/adr-rules-procedures/. If JAMS is unavailable or unwilling to administer the arbitration consistent with this arbitration agreement, the parties shall agree on an administrator that will do so. If the parties cannot agree, they shall petition a court of competent jurisdiction to appoint an administrator that will do so. An arbitration demand must be accompanied by a certification of compliance with the Process and be personally signed by the party initiating arbitration (and counsel, if represented). By submitting an arbitration demand, the party and counsel represent that, as in federal court, they are complying with the requirements of Federal Rule of Civil Procedure 11(b). The arbitrator (and any process administrator) is authorized to impose any sanctions available under Federal Rule of Civil Procedure 11 on represented parties and their counsel. An arbitrator (and any process administrator) shall be appointed through a strike-and-rank process unless the parties agree otherwise. You may choose to have the arbitration conducted by a phone, video, or in-person hearing, or through written submissions, except any Dispute seeking $25,000 or more or injunctive relief shall have an in-person or video hearing if the respondent elects one. You and we reserve the right to request a hearing in any matter from the arbitrator. You and a Target representative will personally appear at any hearing (with counsel, if represented). Any in-person hearing will be held in the county or parish in which you reside or at another mutually agreed location. An arbitrator may award on an individual basis any relief that would be available in a court, including injunctive or declaratory relief only in favor of the individual party seeking relief and only to the extent necessary to provide relief warranted by that party’s individual claim. To the fullest extent permitted by applicable law, you and we agree that each may bring claims against the other only in your or our individual capacity and not as a plaintiff or class member in any purported class, collective, private attorney general, or representative proceeding to the fullest extent permitted by applicable law. Further, unless both you and we agree otherwise, an arbitrator may not consolidate more than one person’s claims and may not otherwise preside over any form of class, collective, private attorney general, or representative proceeding. An arbitrator must follow and enforce the Terms & Conditions and the law as a court would. If, after exhaustion of all appeals, any of these prohibitions on non-individualized injunctive or declaratory relief and class, collective, consolidated, private attorney general, or representative proceedings are found to be unenforceable with respect to a particular claim or request for relief (such as a request for public injunctive relief), then such a claim or request for relief will be decided by a court of competent jurisdiction, after all other claims and requests for relief are arbitrated. Dispositive motions shall be permitted in arbitration. The scope of any discovery shall be determined by the arbitrator while considering relevance and proportionality and taking into account that arbitration should be efficient, streamlined, and cost-effective for both parties. The arbitrator shall issue a reasoned written decision sufficient to explain their essential findings and conclusions. The arbitrator shall apply the cost-shifting provisions of Federal Rule of Civil Procedure 68 after entry of an award. Judgment on any arbitration award may be entered in a court of competent jurisdiction, except an award that has been fully satisfied may not be entered. An award shall have no preclusive effect in any other arbitration or proceeding in which you are not a named party.
+
+Costs of Arbitration. Payment of arbitration fees will be governed by the JAMS Rules and fee schedule. You and we agree that the parties have a shared interest in reducing the costs and increasing the efficiencies associated with arbitration. Therefore, you or we may elect to engage with JAMS about arbitration fees, and you and we agree that the parties (and counsel, if represented) will work together in good faith to ensure that arbitration remains cost-effective for all parties and to implement the procedures in this arbitration agreement, which you and we agree have been designed to further this shared interest.
+
+Additional Procedures for Mass Arbitration. You and we agree that these Additional Procedures for Mass Arbitration (in addition to the other provisions of this arbitration agreement) shall apply if you choose to participate in a Mass Arbitration. If 25 or more similar Disputes (including yours) are asserted against Target by the same or coordinated counsel or are otherwise coordinated (“Mass Arbitration”), you agree that your Dispute might be delayed and ultimately proceed in court. The parties agree that as part of these procedures, a JAMS process administrator shall be appointed through a strike-and-rank process. In addition, your and our counsel shall meet and confer in good faith in an effort to resolve the Disputes, streamline procedures, address the exchange of information, modify the number of Disputes to be adjudicated in any stage based on the specific matter, mediate or otherwise discuss resolution of the Disputes (separate from the mediation requirements below), and conserve the parties’ and JAMS’s resources. If your Dispute is part of a Mass Arbitration, any applicable limitations periods (including statutes of limitations) shall be tolled for your Dispute from the time that your Dispute is first submitted to JAMS until your Dispute is selected to proceed as part of a staged process or is settled, withdrawn, otherwise resolved, or opted out of arbitration pursuant to this provision.
+STAGE ONE: If at least 50 Disputes are submitted as part of the Mass Arbitration, counsel for the claimants and counsel for Target shall each select 25 Disputes to be filed and to proceed as cases in individual arbitrations as part of this initial staged process. The number of Disputes to be selected to proceed in Stage One can be modified by agreement of counsel for the parties (and if there are fewer than 50 Disputes, all shall proceed individually in Stage One). Each of the 50 (or fewer) cases shall be assigned to a different arbitrator and proceed individually. If a case is withdrawn before the issuance of an arbitration award, another claim shall be selected to proceed as part of Stage One. The remaining Disputes shall not be filed or deemed filed in arbitration nor shall any arbitration fees be assessed or collected in connection with those claims. After this initial set of proceedings, counsel for the parties shall participate in a global mediation session with a mediator jointly selected by counsel in an effort to resolve the remaining Disputes (as informed by the adjudications of cases in Stage One), and Target shall pay the mediator’s fee.
+
+STAGE TWO: If the remaining Disputes have not been resolved at the conclusion of Stage One, the same staged process set forth for Stage One will repeat for Stage Two with 50 total Disputes proceeding in individual arbitrations except that arbitrators who presided over a case in Stage One may be appointed to preside over a Dispute that proceeds as part of Stage Two, unless either party objects. After this second set of staged proceedings, counsel for the parties will participate in another global mediation to try to resolve all of the remaining Disputes, and Target shall again pay the mediator’s fee.
+
+Upon completion of the mediation set forth in Stage Two, each remaining Dispute (if any) that is not settled or not withdrawn shall be opted out of arbitration and may proceed in a court of competent jurisdiction consistent with the remainder of the Terms & Conditions including the provisions of the Dispute Resolution section. Counsel for the parties, however, may mutually agree in writing to proceed with the adjudication of some or all of the remaining Disputes in individual arbitrations consistent with the process set forth in Stage Two (except Disputes shall be randomly selected and mediation shall be elective by agreement of counsel) or through another mutually-agreeable process or, if the parties agree, through a process determined by a process administrator taking into account the spirit of this arbitration agreement that might include a staged or a batched process (whereby up to 100 Disputes are assigned to a single arbitrator to proceed individually with one set of fees). A court of competent jurisdiction shall have the authority to enforce the Additional Procedures for Mass Arbitration, including the power to enjoin the filing or prosecution of arbitrations and the assessment or collection of arbitration fees. The Additional Procedures for Mass Arbitration provision and each of its requirements are essential parts of this arbitration agreement. If, after exhaustion of all appeals, a court of competent jurisdiction decides that the Additional Procedures for Mass Arbitration apply to your Dispute and are not enforceable, then your Dispute shall not proceed in arbitration and shall only proceed in a court of competent jurisdiction consistent with the remainder of the Terms & Conditions including the Dispute Resolution section.
+
+Opt Out of Future Changes.If we make any future changes to this arbitration agreement (other than a change to our contact information), you may reject any such change by sending your personally signed, written notice to the following address within 30 days of the change: Target Law Department, 1000 Nicollet Mall, TPS-3155, Minneapolis, MN 55403, with a clear statement that you wish to opt out of changes to the arbitration agreement. Such written notice does not constitute an opt out of arbitration altogether. By rejecting any future change, you are agreeing that you will arbitrate any Dispute between you and Target in accordance with this version of the arbitration agreement.
+
+Class Action Waiver; Jury Trial Waiver
+
+YOU AND TARGET EACH AGREE THAT ANY PROCEEDING, WHETHER IN ARBITRATION OR IN LITIGATION, WILL BE CONDUCTED ONLY ON AN INDIVIDUAL BASIS AND NOT IN A CLASS, COLLECTIVE, PRIVATE ATTORNEY GENERAL, OR REPRESENTATIVE ACTION. YOU AND WE AGREE TO WAIVE ANY RIGHT TO BRING OR TO PARTICIPATE IN SUCH AN ACTION IN ARBITRATION OR IN COURT TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW. NOTWITHSTANDING THE FOREGOING, THE PARTIES RETAIN THE RIGHT TO PARTICIPATE IN A CLASS-WIDE SETTLEMENT. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU AND WE WAIVE THE RIGHT TO A JURY TRIAL.
+
+Choice of Law & Forum Selection
+
+Except with respect to the arbitration agreement, these Terms & Conditions and use of the Site are governed by the laws of the state of Minnesota, without regard to Minnesota’s conflict of laws rules. Unless you and Target agree otherwise, to the fullest extent permitted by applicable law, the state and federal courts that encompass Hennepin County, Minnesota, United States of America, shall have exclusive jurisdiction over any disputes and claims (except for claims brought in small claims court) that are not subject to arbitration or over any action that seeks to enforce or challenge the enforceability of the arbitration agreement or any provision of the Dispute Resolution section or the Terms & Conditions. You and Target consent to the jurisdiction of those courts and waive any objections as to personal jurisdiction or as to the laying of venue in such courts due to (1) inconvenient forum or (2) any other basis or any right to seek to transfer or change venue of any such action to another court.
+
+Miscellaneous
+
+These Terms & Conditions, including policies and information linked from or incorporated herein or otherwise found on the Site, constitute the entire agreement between you and Target with respect to the Site and supersede all prior or contemporaneous communications, agreements, and proposals with respect to the Site. No provision of these Terms & Conditions shall be waived except pursuant to a writing executed by the party against whom the waiver is sought. No failure to exercise, partial exercise of, or delay in exercising any right or remedy under these Terms & Conditions shall operate as a waiver or estoppel of any right, remedy, or condition. Except as provided in the arbitration agreement, if any provision of these Terms & Conditions is held invalid, illegal or unenforceable, the validity, legality and enforceability of the remaining provisions will not be affected or impaired. You may not assign, transfer, or sublicense any of your rights or obligations under these Terms & Conditions without our express prior written consent. We will not be responsible for failure to fulfill any obligation due to causes beyond our control.
+
+Contact Us
+
+If you have any concerns about Target or your use of the Site, please contact us with a detailed description, and we will try to resolve it.
+
+Privacy
+Policy
+
+CVS Pharmacy Privacy
+
+MinuteClinic Privacy
+
+Wireless (Wi-Fi) Service
+
+Target Circle™ Card Identity Protection Guide
+
+Sponsored
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Loading...
+
+Explore more of what’s going on right now
+
+Christmas
+
+Gift Ideas
+
+Target New Arrivals
+
+Deals
+
+Target Beauty Studio
+
+Sponsored
+
+Get top deals, latest trends, and more.
+
+Privacy policy
+
+Terms

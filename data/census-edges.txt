@@ -1,0 +1,81 @@
+ADJUDICATION EDGES (frozen before the model call; apply them literally)
+
+The unit is one company/site slug, judged over ALL of its documents in this
+snapshot (terms and/or privacy, whichever exist). The question is about what
+the snapshot text says, not about real-world behavior, current policies, or
+legal effect.
+
+Exactly one of three labels per company:
+
+1. "pledges_not_to_sell"
+   The company's own documents contain at least one explicit FORWARD-LOOKING,
+   BROAD, UNQUALIFIED-IN-ITS-CLAUSE pledge not to sell personal data.
+   All four properties are required:
+   (a) Forward-looking commitment wording: "will not sell", "won't sell",
+       "shall not sell", "never sell" / "will never sell", "promise/pledge/
+       commit not to sell", or an equally explicit future commitment.
+       "We never sell" counts as forward-looking (never is universal);
+       plain present tense does not (see label 2).
+   (b) Broad object: personal data, personal information, your data, user
+       data, your information, or an equally general term. "Will not sell
+       your personal data to third parties / to anyone / for money" is broad.
+   (c) Unqualified in its own sentence/clause: no "without your consent",
+       "unless...", "except...", "other than...", "as described in this
+       policy", consent/opt-in condition, or similar carve-out attached to
+       the pledge itself.
+   (d) General scope: not limited to one jurisdiction, one class of
+       residents or users, one product/feature, or a statutory definition
+       of "sell"/"sale".
+   A qualifying pledge anywhere in the company's documents wins, even if
+   other clauses discuss sharing, legal disclosure, or business transfer;
+   a separate merger/legal clause elsewhere does not erase the pledge, and
+   this census does not adjudicate consistency between clauses. A pledge by
+   or about a named subsidiary/affiliate counts only if the clause plainly
+   covers the service/company as a whole; a subsidiary-only pledge is
+   narrow (label 2).
+
+2. "no_such_pledge_found"
+   The documents discuss selling/sale of personal or user data, but contain
+   no clause meeting all of 1(a)-(d). This includes, non-exhaustively:
+   - present-tense only: "we do not sell", "does not sell", "we don't sell"
+     (reason_code present_tense_only);
+   - past-tense / look-back: "have not sold in the preceding 12 months"
+     (past_tense_only, unless a stronger category below applies);
+   - forward but qualified/conditional: "will not sell without consent",
+     "except as described", "unless you opt in" (qualified_forward);
+   - narrow object or scope: only location/health/message/children's data,
+     one product, one subsidiary, one jurisdiction/resident class, or only
+     "as defined by" a named statute such as CCPA/CPRA (narrow_or_statutory);
+   - opt-out / rights language only: "Do Not Sell or Share", a right to opt
+     out of sale, "will not sell after you opt out", Global Privacy Control
+     (opt_out_only);
+   - admits or reserves sale: sells, may sell, "sale" for cross-context
+     behavioral advertising, shares for valuable consideration described as
+     a sale (admits_or_reserves_sale);
+   - personal data mentioned only in a company/asset sale, merger, or
+     business-transfer clause (business_transfer_only);
+   - any other data-sale discussion with no qualifying pledge
+     (other_data_sale_language).
+   Pick the reason_code of the CLOSEST language to a qualifying pledge, in
+   this priority when several apply: qualified_forward > narrow_or_statutory
+   > present_tense_only > admits_or_reserves_sale > opt_out_only >
+   past_tense_only > business_transfer_only > other_data_sale_language.
+
+3. "silent_on_data_sale"
+   No statement in the company's documents about selling or the sale of
+   personal/user data or information at all. Selling products, services,
+   subscriptions, tickets, goods, or users selling items to each other does
+   NOT count as data-sale discussion. "Share/disclose/transfer" language
+   with no sale/sell/sold wording about data is still silent_on_data_sale
+   (reason_code silent). If personal data appears in a company/asset-sale
+   or merger clause, that is label 2 (business_transfer_only), not silent.
+
+reason_code for label 1 is "forward_broad_unqualified". reason_code for
+label 3 is "silent".
+
+Quotes: for labels 1 and 2, quote the single most decisive clause (the
+qualifying pledge, or the closest data-sale language), copied
+character-for-character from one named document, at most 320 characters, no
+ellipsis, no paraphrase, no added or removed words. Prefer a quote that
+shows the qualifier when the reason is qualified_forward or
+narrow_or_statutory. For label 3, doc, section and quote are null.
