@@ -58,7 +58,7 @@ One limit, stated plainly: holding everything in one context lets the model *con
 | Prepared-question quotes | **36/37 verified, 35 displayed** | Exact check against the snapshot; the unverified one was dropped, not displayed |
 | Contradiction pairs published | **7** | 13 proposed → 11 with both quotes exact → 7 after review |
 | Census | **8 / 76 / 11** | One 2,200,526-token context; deterministic audit of all sell/sale occurrences |
-| Live Ask receipt (Dec 16, 2026) | **2,053,520 tokens, 8 quotes verified, 0 dropped** | One question, all 174 documents, one context |
+| Live Ask receipt | **2,053,520 tokens, 8 quotes verified, 0 dropped** | One question, all 174 documents, one context |
 | Builder worked example | **69/100** | A reviewed Savant draft, scored only on the text its author approved |
 
 ### The census, briefly
@@ -73,7 +73,7 @@ One limit, stated plainly: holding everything in one context lets the model *con
 
 ### Ask a new question
 
-Prepared answers come from real Savant passes — no account, no code. A new question of your own needs an access code: Savant reads all 174 documents in one context, and you get the answer with its receipt (quotes verified / dropped). The Dec 16 receipt above is one such run.
+Prepared answers come from real Savant passes — no account, no code. A new question of your own needs an access code: Savant reads all 174 documents in one context, and you get the answer with its receipt (quotes verified / dropped). The Live Ask receipt in the table above is one such answer.
 
 ### Build yours
 
@@ -83,17 +83,20 @@ With an access code, Savant drafts a policy from your choices and your own words
 
 ```mermaid
 flowchart LR
-    A["174 documents<br/>95 companies"] --> B["Whole-corpus questions<br/>SubQ Savant, one context<br/>~2.2M tokens each"]
+    A["174 documents<br/>95 companies"] --> B["Whole-context classification<br/>SubQ Savant, one context<br/>~2.2M tokens each"]
     A --> H["Comparison extraction<br/>eight serialized Savant batches"]
-    B --> C{"Exact-quote check<br/>deterministic code"}
+    B --> C{"Deterministic verification<br/>exact-substring quote check"}
     H --> C
-    C -- "verified" --> D["SubQ Snap, where used<br/>risk + conflict triage"]
+    C -- "verified" --> D["Critic pass — SubQ Snap<br/>risk scoring + conflict triage"]
     C -- "failed" --> E["Dropped.<br/>Counted, never evidence."]
     D --> F["Rankings · Contradiction pairs<br/>Exceptions · Ask receipts"]
+    G["Policy builder<br/>human-in-the-loop gate:<br/>draft → review/edit → score on request"] --> C
 ```
 
-- **[Savant](https://subq.ai) reads.** Whole-corpus questions — census, exceptions, contradiction pairs, preset and novel questions — in one context per question. The 95-company comparison was eight separate serialized batches, not one pass.
-- **[Snap](https://subq.ai) judges.** Structured risk scores, and genuine-conflict vs scope-difference triage for contradiction pairs.
+- **Whole-context classification — [Savant](https://subq.ai) proposes.** Corpus-wide questions — census, exceptions, contradiction pairs, preset and novel questions — are classified in one context per question, every document in view at once. The 95-company comparison is per-company extraction: eight serialized batches, not one pass.
+- **Critic pass — [Snap](https://subq.ai) triages.** Structured risk scores on answers, and genuine-conflict vs scope-difference triage for contradiction pairs: the proposer/critic split keeps the finding and the judgment about it in separate passes.
+- **Deterministic verification — code, not a model.** Every quote behind a finding must exact-substring verify against the snapshot (see Verification, below); failures are dropped and counted.
+- **Human-in-the-loop gate — the builder.** Savant proposes a draft; you review and edit it; scoring runs only when you press "Score my draft," and only on the text you approved. Any later edit marks the score stale.
 
 ## Verification: two different kinds of claim
 
@@ -118,10 +121,10 @@ The README keeps the story; the accounting lives in the repo:
 
 - **Every count, including what was dropped and why:** [`docs/audit-appendix.md`](docs/audit-appendix.md)
 - **The recorded novel question, with its evidence:** [`docs/judge-query-evidence.md`](docs/judge-query-evidence.md)
-- **How the verification code itself was built:** [`docs/savant-build-log.md`](docs/savant-build-log.md)
-- **Census rules, frozen and hashed before the call:** [`data/census-preregistration.md`](data/census-preregistration.md)
+- **Build record for the verification code:** [`docs/savant-build-log.md`](docs/savant-build-log.md)
+- **Census rules, pre-registered and hashed before the pass:** [`data/census-preregistration.md`](data/census-preregistration.md)
 - **Rebuilding the site from this tree:** [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)
-- **Per-pass token counts** for every recorded run are in the audit appendix and the data files above. (List-price cost per whole-corpus question is on the order of a few dimes at SubQ's published rates; the per-pass table from the previous README is preserved in git history pending a permanent home in the appendix.)
+- **Per-pass token counts** for every recorded run are in the audit appendix and the data files above. (List-price cost per whole-corpus question is on the order of a few dimes at SubQ's published rates.)
 
 ## Run it
 
