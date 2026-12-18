@@ -30,7 +30,7 @@ import subq_client                   # noqa: E402
 # legal advice): what to assume, do now, and ask, per published pair.
 # Keyed by site slug; applied on regeneration and to the committed JSON.
 DECISION_BRIEFS = {
- "bumble": {"assume": "Assume the vendor-processing statement is the operative one: message content can reach a third-party moderation vendor, whatever the headline promise says.",
+ "bumble": {"assume": "Assume the vendor-processing statement is the operative one: message content can be processed by an outside moderation provider acting for Bumble, whatever the headline promise suggests.",
    "do_now": ["Write messages as if a moderator (human or vendor system) may read reported or flagged threads.", "Screenshot both clauses with the date before relying on either in a dispute."],
    "ask_company": "Which vendors process message content, for what purposes, and how is that reconciled with \u201cwill not share\u2026with any third party\u201d?",
    "watch_out": "Deleting the app does not retract content already processed for moderation."},
