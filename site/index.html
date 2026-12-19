@@ -135,10 +135,9 @@ textarea,input[type=password]{border:2px solid var(--line);border-radius:14px;pa
 <div class="view" id="v-ask"><header class="pagehead"><div class="wrap"><span class="tag t">💬 ASK A QUESTION</span><h2 style="margin-top:14px">Ask the whole<br>library at once.</h2><p style="color:#DDE2FF;font-size:18px">Your question is read against all 174 documents from 95 companies in one <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> context. Every quote in the answer is checked word for word before it is shown; quotes that fail are dropped and counted.</p></div></header>
 <section style="padding-top:34px"><div class="wrap">
 
- <details class="card" style="margin-top:20px" id="live-ask"><summary><b>Ask a new question</b> (access code required)</summary>
+ <details class="card" style="margin-top:20px" id="live-ask"><summary><b>Ask a new question</b></summary>
  <p class="mut">One <a class="subq" href="https://subq.ai" target="_blank" rel="noopener">SubQ Savant</a> request reads all 174 documents together. Every quote is checked word for word against the snapshot before it is shown; quotes that fail are dropped and counted.</p>
  <div class="field"><label for="live-q">Question</label><input id="live-q" type="text" maxlength="500" autocomplete="off" style="width:100%" placeholder="Who can terminate my account and forfeit paid balances or rewards?"></div>
- <div class="field"><label for="live-code">Access code</label><input id="live-code" type="password" autocomplete="off" style="width:100%;border:2px solid var(--line);border-radius:14px;padding:11px 13px;background:#fff"></div>
  <button class="btn bghost bsmall" type="button" id="live-go" onclick="runLiveAsk()">Ask Savant</button>
  <div id="live-out" aria-live="polite" style="margin-top:16px"></div></details>
 
@@ -574,13 +573,13 @@ async function livePoll(){
   liveFail(d.error||"We could not find that question any more. Please ask it again.");
 }
 async function runLiveAsk(){
-  const q=liveEl("live-q").value.trim(),code=liveEl("live-code").value;
+  const q=liveEl("live-q").value.trim();
   const out=liveEl("live-out"),btn=liveEl("live-go");
-  if(!q||!code){out.innerHTML="<p><b>Enter a question and the access code first.</b></p>";return}
+  if(!q){out.innerHTML="<p><b>Enter a question first.</b></p>";return}
   btn.disabled=true;
   out.innerHTML='<p role="status"><b>Saving your question…</b></p>';
   let d=null;
-  try{d=await liveFetch("/api/live-ask",{code,question:q})}
+  try{d=await liveFetch("/api/live-ask",{question:q})}
   catch(_){return liveFail("Your question could not be sent. Check your connection and try again.")}
   if(!d)return liveFail("Live questions are not available right now. Please try again later.");
   if(d.error)return liveFail(d.error);

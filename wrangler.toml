@@ -11,7 +11,7 @@ run_worker_first = ["/api/live-ask", "/api/live-ask-status", "/api/live-stats", 
 [vars]
 APP_KIND = "fine-print"
 CORPUS_ASSET = "/corpus.txt.gz"
-DAILY_CAP = "10"
+DAILY_CAP = "100"
 # Secrets (wrangler secret put): SUBQ_API_KEY, JUDGE_CODE (judges), TOOL_CODE (owner/admin+stats)
 # Code values live only as Cloudflare secrets, never in this repo.
 [[kv_namespaces]]
